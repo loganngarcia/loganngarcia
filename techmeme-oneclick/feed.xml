@@ -5,8 +5,50 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 12:14:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 20:15:11 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)</title>
+<link>https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3fgvcrnki2w</guid>
+<pubDate>Sat, 28 Nov 2026 19:30:44 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Trump-backed World Liberty&#x27;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)</title>
+<link>https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3f7wbuesd2j</guid>
+<pubDate>Sat, 28 Nov 2026 17:26:01 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)</title>
+<link>https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&amp;sharetype=gift&amp;token=838699d9-46f1-4d5e-8012-243438eac6c0</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3f3z7nv4o25</guid>
+<pubDate>Sat, 28 Nov 2026 16:16:04 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Q&amp;A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)</title>
+<link>https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ewousnlg25</guid>
+<pubDate>Sat, 28 Nov 2026 14:40:48 +0000</pubDate>
+<description>German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.</description>
+<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b073e1d34813a006d725bef/191:100/w_1280,c_limit/QANT-CEO-QandA-Business.jpg" alt="" /></p><p>German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.</p>]]></content:encoded>
+<media:content url="https://media.wired.com/photos/6b073e1d34813a006d725bef/191:100/w_1280,c_limit/QANT-CEO-QandA-Business.jpg" medium="image" />
+<media:thumbnail url="https://media.wired.com/photos/6b073e1d34813a006d725bef/191:100/w_1280,c_limit/QANT-CEO-QandA-Business.jpg" />
+</item>
+<item>
+<title>Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)</title>
+<link>https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3epynmud42w</guid>
+<pubDate>Sat, 28 Nov 2026 12:41:00 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
 <item>
 <title>A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia&#x27;s CEO (Erich Schwartzel/Wall Street Journal)</title>
 <link>https://www.wsj.com/business/jensen-huang-nvidia-ping-pong-rise-and-fall-bfd13000?st=NG91Cq</link>
@@ -20,8 +62,10 @@
 <link>https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3e45dctg42u</guid>
 <pubDate>Sat, 28 Nov 2026 06:45:42 +0000</pubDate>
-<description>From tech.eu</description>
-<content:encoded><![CDATA[<p>From tech.eu</p>]]></content:encoded>
+<description>Trustly has raised the funds from existing investors.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.tech.eu/uploads/2025/06/trustly-733.png" alt="" /></p><p>Trustly has raised the funds from existing investors.</p>]]></content:encoded>
+<media:content url="https://cdn.tech.eu/uploads/2025/06/trustly-733.png" medium="image" />
+<media:thumbnail url="https://cdn.tech.eu/uploads/2025/06/trustly-733.png" />
 </item>
 <item>
 <title>COO Jen Wong says 80%+ of Reddit&#x27;s monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five (Eleanor Pringle/Fortune)</title>
@@ -58,10 +102,8 @@
 <link>https://lithowar.com/lithography-war/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3dmaratoc2u</guid>
 <pubDate>Sat, 28 Nov 2026 02:01:18 +0000</pubDate>
-<description>At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a fab can make. The opening shots were a series of US export controls meant to keep the most…</description>
-<content:encoded><![CDATA[<p><img src="https://lithowar.com/lithography-war/og.png" alt="" /></p><p>At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a fab can make. The opening shots were a series of US export controls meant to keep the most…</p>]]></content:encoded>
-<media:content url="https://lithowar.com/lithography-war/og.png" medium="image" />
-<media:thumbnail url="https://lithowar.com/lithography-war/og.png" />
+<description>From lithowar.com</description>
+<content:encoded><![CDATA[<p>From lithowar.com</p>]]></content:encoded>
 </item>
 <item>
 <title>US insurance giant Allstate has been suffering an outage since November 23, affecting its website and app; the company hasn&#x27;t said what is causing the outage (Jean Eaglesham/Wall Street Journal)</title>
@@ -848,50 +890,6 @@
 <content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108372027-1790964949550-gettyimages-2296314757-META_CONNECT.jpeg?v=1790964985&amp;w=1920&amp;h=1080" alt="" /></p><p>Meta doesn&#x27;t serve ads in its Muse personal agent, but the tool is already boosting the company&#x27;s ad business, a senior executive told CNBC.</p>]]></content:encoded>
 <media:content url="https://image.cnbcfm.com/api/v1/image/108372027-1790964949550-gettyimages-2296314757-META_CONNECT.jpeg?v=1790964985&amp;w=1920&amp;h=1080" medium="image" />
 <media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108372027-1790964949550-gettyimages-2296314757-META_CONNECT.jpeg?v=1790964985&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Sources: US intelligence officials told congressional aides Alice Huang wasn&#x27;t directed by China&#x27;s MSS on Jensen Huang affair, but may have passed intel to MSS (New York Times)</title>
-<link>https://www.nytimes.com/2026/11/24/us/politics/intelligence-nvidia-affair-congressional-briefing.html?unlocked_article_code=1.TFE.MS4i.jx4l5m-ldOYd&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n34cesbdwh25</guid>
-<pubDate>Wed, 25 Nov 2026 04:15:58 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Nutanix CEO Rajiv Ramaswami announces plans to step down and become a senior adviser, but will remain as CEO until a successor is named; he joined in late 2020 (Mike Wheatley/SiliconANGLE)</title>
-<link>https://siliconangle.com/2026/11/24/rajiv-ramaswami-to-step-down-as-nutanix-begins-hunt-for-its-next-ceo/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n346zjnuny2q</guid>
-<pubDate>Wed, 25 Nov 2026 03:15:58 +0000</pubDate>
-<description>Rajiv Ramaswami to step down as Nutanix begins hunt for its next CEO - SiliconANGLE</description>
-<content:encoded><![CDATA[<p><img src="https://images.siliconangle.com/blogs.dir/1/files/2026/11/Rajiv-Ramaswami-president-and-CEO-of-Nutanix-Nutanix-.NEXT-2026.jpg" alt="" /></p><p>Rajiv Ramaswami to step down as Nutanix begins hunt for its next CEO - SiliconANGLE</p>]]></content:encoded>
-<media:content url="https://images.siliconangle.com/blogs.dir/1/files/2026/11/Rajiv-Ramaswami-president-and-CEO-of-Nutanix-Nutanix-.NEXT-2026.jpg" medium="image" />
-<media:thumbnail url="https://images.siliconangle.com/blogs.dir/1/files/2026/11/Rajiv-Ramaswami-president-and-CEO-of-Nutanix-Nutanix-.NEXT-2026.jpg" />
-</item>
-<item>
-<title>HP reports Q4 revenue up 9.3% YoY to $16B, above $15.3B est., gives &quot;prudent&quot; fiscal 2027 guidance above estimates, and says AI PCs reached ~60% of shipments (Dina Bass/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-24/hp-gives-profit-forecast-signaling-better-handle-on-memory-costs</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n344j7nszf2m</guid>
-<pubDate>Wed, 25 Nov 2026 02:31:03 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A history professor says GPT-6.2 Astra solved a historical mystery in 22 minutes by identifying the creator of an anonymous 1808 sketchbook held at Yale (Mark Humphries/Generative History)</title>
-<link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n342usz5ax2u</guid>
-<pubDate>Wed, 25 Nov 2026 02:01:45 +0000</pubDate>
-<description>From generativehistory.substack.com</description>
-<content:encoded><![CDATA[<p>From generativehistory.substack.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The US Treasury&#x27;s FinCEN says it&#x27;s investigating a cybersecurity incident that &quot;resulted in unauthorized access to a limited subset of its systems&quot; (Lauren Feiner/The Verge)</title>
-<link>https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n33ymafirm2y</guid>
-<pubDate>Wed, 25 Nov 2026 01:21:10 +0000</pubDate>
-<description>Americans have been on high alert after a series of outages earlier this month.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_B.png?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200" alt="" /></p><p>Americans have been on high alert after a series of outages earlier this month.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_B.png?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_B.png?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200" />
 </item>
 </channel>
 </rss>
