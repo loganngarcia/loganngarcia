@@ -5,7 +5,7 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 21:19:02 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 02:18:30 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)</title>
@@ -155,11 +155,11 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://lithowar.com/lithography-war/" rel="related" type="text/html" />
-<description>At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a fab can make. The opening shots were a series of US export controls meant to keep the mostâ¦</description>
-<content:encoded><![CDATA[<p><img src="https://lithowar.com/lithography-war/og.png" alt="" /></p><p>At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a fab can make. The opening shots were a series of US export controls meant to keep the mostâ¦</p><p><a href="https://lithowar.com/lithography-war/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://lithowar.com/lithography-war/og.png" medium="image" type="image/png" />
-<media:thumbnail url="https://lithowar.com/lithography-war/og.png" />
-<enclosure url="https://lithowar.com/lithography-war/og.png" type="image/png" length="0" />
+<description>At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Flithowar.com%2Flithography-war%2Fog.png" alt="" /></p><p>At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under way that few outsiders understand: chip lithography, which sets the ceiling on what a...</p><p><a href="https://lithowar.com/lithography-war/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Flithowar.com%2Flithography-war%2Fog.png" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Flithowar.com%2Flithography-war%2Fog.png" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Flithowar.com%2Flithography-war%2Fog.png" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>US insurance giant Allstate has been suffering an outage since November 23, affecting its website and app; the company hasn't said what is causing the outage (Jean Eaglesham/Wall Street Journal)</title>
