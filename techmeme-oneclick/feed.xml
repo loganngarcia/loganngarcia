@@ -5,8 +5,52 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 23:21:32 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 04:24:34 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>South Korea&#x27;s President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% (Yi Whan-woo/The Korea Times)</title>
+<link>https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3iuon7xc223</guid>
+<pubDate>Mon, 30 Nov 2026 04:15:32 +0000</pubDate>
+<description>President Lee Jae Myung defended a greater government role in industrial development on Sunday, after the United States cited Korea’s plans to buil...</description>
+<content:encoded><![CDATA[<p><img src="https://newsimg.koreatimes.co.kr/2026/11/29/57ace100-e4ee-4691-9cc9-317319ce0a19.jpg" alt="" /></p><p>President Lee Jae Myung defended a greater government role in industrial development on Sunday, after the United States cited Korea’s plans to buil...</p>]]></content:encoded>
+<media:content url="https://newsimg.koreatimes.co.kr/2026/11/29/57ace100-e4ee-4691-9cc9-317319ce0a19.jpg" medium="image" />
+<media:thumbnail url="https://newsimg.koreatimes.co.kr/2026/11/29/57ace100-e4ee-4691-9cc9-317319ce0a19.jpg" />
+</item>
+<item>
+<title>Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)</title>
+<link>https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3isqj4rsx2s</guid>
+<pubDate>Mon, 30 Nov 2026 03:40:47 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO (Kelcee Griffis/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ir2jtuek2f</guid>
+<pubDate>Mon, 30 Nov 2026 03:10:36 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)</title>
+<link>https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?accessToken=zwAAAaImT7gFkc8cbDHZjQ9Bu9OH1w2GvQS64w.MEQCIAsuTEZaMpvNgxaVmn-2qvNZsHdSi283qhUKULmtmeMiAiAcrKXBsSWQWmGABn3lFINJKDlzGBG_l5msXQ1PuU4rmA&amp;sharetype=gift&amp;token=0c59b2c4-1278-4d0d-acdf-590f9f3a2848</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3iokpla362g</guid>
+<pubDate>Mon, 30 Nov 2026 02:25:58 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO&#x27;s illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)</title>
+<link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ijasmcwl2k</guid>
+<pubDate>Mon, 30 Nov 2026 00:50:57 +0000</pubDate>
+<description>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800" alt="" /></p><p>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800" />
+</item>
 <item>
 <title>21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&#x27;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)</title>
 <link>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/</link>
@@ -850,46 +894,6 @@
 <pubDate>Wed, 25 Nov 2026 15:56:04 +0000</pubDate>
 <description>From www.wsj.com</description>
 <content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>US tech stocks fall, pushing the Nasdaq 100 down 4%+, as the AI trade continues to unwind; Nvidia and Anthropic fall 9%+, Broadcom drops 7%, and Micron 11% (Financial Times)</title>
-<link>https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n35gyghsv324</guid>
-<pubDate>Wed, 25 Nov 2026 15:11:11 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Source: President Trump is scheduled to lead a December 4 groundbreaking ceremony for TSMC&#x27;s Phoenix plant expansion, deepening his chip sector involvement (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-25/trump-to-lead-tsmc-groundbreaking-in-arizona-after-nvidia-gambit</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n35dduhxht2j</guid>
-<pubDate>Wed, 25 Nov 2026 14:06:00 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Tether and Circle freezing $2B+ in crypto after Binance&#x27;s $6.3B hack shows their centralized control and a shift from Circle&#x27;s reliance on slow court orders (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-24/behind-binance-hack-a-reckoning-over-who-controls-crypto</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n35bofbrku2b</guid>
-<pubDate>Wed, 25 Nov 2026 13:36:05 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Chinese vendors in Shenzhen&#x27;s Huaqiangbei market still sell US-restricted Nvidia hardware, quoting $3M+ for Blackwell B300 servers, up from $2M two months ago (Joshua Yang/Washington Post)</title>
-<link>https://www.washingtonpost.com/world/2026/11/25/top-nvidia-chips-are-still-offer-china-despite-us-ban/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk1NTgyODAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk2OTY1MTk5LCJpYXQiOjE3OTU1ODI4MDAsImp0aSI6ImRjN2IwMDllLWFkMzEtNDViZC1hNDBlLTdiZTZkY2QyYjgyOSIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS93b3JsZC8yMDI2LzExLzI1L3RvcC1udmlkaWEtY2hpcHMtYXJlLXN0aWxsLW9mZmVyLWNoaW5hLWRlc3BpdGUtdXMtYmFuLyJ9.jF3hc_e28ZcCrJ5Y8OmlgXSYteCO7jDAMSZ9yQp6kJg&amp;itid=gfta</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n357rdujkq24</guid>
-<pubDate>Wed, 25 Nov 2026 13:01:57 +0000</pubDate>
-<description>From www.washingtonpost.com</description>
-<content:encoded><![CDATA[<p>From www.washingtonpost.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Walmart-backed Indian fintech PhonePe resumes its IPO preparations, targeting a Q1 2027 debut at a $12B to $15B valuation and raising $1.2B to $1.5B (Reuters)</title>
-<link>https://www.reuters.com/world/india/walmart-backed-phonepe-restarts-ipo-process-eyes-up-15-billion-valuation-market-2026-11-25/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3575wicnc25</guid>
-<pubDate>Wed, 25 Nov 2026 12:51:06 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
