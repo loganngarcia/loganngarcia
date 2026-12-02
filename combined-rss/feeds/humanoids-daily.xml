@@ -5,8 +5,36 @@
 <link>https://www.humanoidsdaily.com/</link>
 <description>Humanoids Daily with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 11:34:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 09:23:52 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/humanoids-daily.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>This Week in Humanoids: XPENG’s IRON at Work, China’s Robot Export Controls and Tesla’s EMAG Deal</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/fc9e43b2c83db1f85c01.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1</guid>
+<pubDate>Tue, 01 Dec 2026 20:32:16 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1" rel="related" type="text/html" />
+<description>Our December 1 newsletter reports from Guangzhou on XPENG’s production IRON at AI Day and the Auto Show, plus China’s legged-robot export controls, Tesla and EMAG, and Samsung and LG at CES.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-01-collage-ShlyOBIRpZ8TRUWtGKi2MZHmNzbdSi.webp" alt="" /></p><p>Our December 1 newsletter reports from Guangzhou on XPENG’s production IRON at AI Day and the Auto Show, plus China’s legged-robot export controls, Tesla and EMAG, and Samsung and LG at CES.</p><p><a href="https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-01-collage-ShlyOBIRpZ8TRUWtGKi2MZHmNzbdSi.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-01-collage-ShlyOBIRpZ8TRUWtGKi2MZHmNzbdSi.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-01-collage-ShlyOBIRpZ8TRUWtGKi2MZHmNzbdSi.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Lute Raises $20 Million to Train Robot Models That Use Touch</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e65a224de88f31d457f3.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/lute-20-million-seed-tactile-robot-models</guid>
+<pubDate>Tue, 01 Dec 2026 12:39:51 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/lute-20-million-seed-tactile-robot-models" rel="related" type="text/html" />
+<description>The Warsaw and San Mateo startup, led by K-Scale Labs co-founder Paweł Budzianowski, builds its own tactile sensors to collect touch data. Its first video-action model, Lute-0, beat π0.5 on five retail tasks in internal tests and already runs at a large European parts distributor.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lute-0-video-action-model-architecture-2ww75Kdo1xzuRi60dltRjElN4xLLMP.webp" alt="" /></p><p>The Warsaw and San Mateo startup, led by K-Scale Labs co-founder Paweł Budzianowski, builds its own tactile sensors to collect touch data. Its first video-action model, Lute-0, beat π0.5 on five retail tasks in internal tests and already runs at a large European parts distributor.</p><p><a href="https://www.humanoidsdaily.com/news/lute-20-million-seed-tactile-robot-models">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lute-0-video-action-model-architecture-2ww75Kdo1xzuRi60dltRjElN4xLLMP.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lute-0-video-action-model-architecture-2ww75Kdo1xzuRi60dltRjElN4xLLMP.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lute-0-video-action-model-architecture-2ww75Kdo1xzuRi60dltRjElN4xLLMP.webp" type="image/webp" length="0" />
+</item>
 <item>
 <title>UBTECH Unveils Walker S3: 59.3 kg Industrial Humanoid With 2,070 TOPS and 30-Second Battery Swaps</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/fcaae8c7cced2b488580.html</link>
@@ -43,8 +71,8 @@
 <source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
 <category>Humanoids Daily</category>
 <atom:link href="https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree" rel="related" type="text/html" />
-<description>China will require export licences for certain legged robots, the joints that drive them and a broad set of legged-robot software and technology, starting December 29. The Ministry of Commerce and the General Administration of Customs announced the measures late on Monday in a joint notice, Announcement No. 63 of 2026, which [cites national security and…</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" alt="" /></p><p>China will require export licences for certain legged robots, the joints that drive them and a broad set of legged-robot software and technology, starting December 29. The Ministry of Commerce and the General Administration of Customs announced the measures late on Monday in a joint notice, Announcement No. 63 of 2026, which [cites national security and…</p><p><a href="https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree">Open Original Article</a></p>]]></content:encoded>
+<description>From December 29, exporters will need licences for fast, heavy or rugged legged robots, high-torque joints, and legged-robot software and technology. Most humanoid hardware is exempt.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" alt="" /></p><p>From December 29, exporters will need licences for fast, heavy or rugged legged robots, high-torque joints, and legged-robot software and technology. Most humanoid hardware is exempt.</p><p><a href="https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" type="image/webp" length="0" />
@@ -468,34 +496,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asus-gallop-humanoid-packing-station-Nx2XAScGSSgOlRozB54B3sJQNsBY9X.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asus-gallop-humanoid-packing-station-Nx2XAScGSSgOlRozB54B3sJQNsBY9X.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asus-gallop-humanoid-packing-station-Nx2XAScGSSgOlRozB54B3sJQNsBY9X.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Andy Rubin's Genki Robotics Shows Its Humanoid to Japan's Prime Minister</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a16b8038de036f2c9697.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/genki-robotics-humanoid-debut-takaichi-kantei</guid>
-<pubDate>Fri, 13 Nov 2026 14:26:29 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/genki-robotics-humanoid-debut-takaichi-kantei" rel="related" type="text/html" />
-<description>Genki Robotics, the Tokyo startup founded by Android creator Andy Rubin, showed its humanoid for the first time at Prime Minister Sanae Takaichi's physical AI meeting. The unit walked for the first time three days earlier, and Genki plans an open Android-style platform built on Japanese hardware.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/genki-robotics-humanoid-takaichi-kantei-f3QZ6x0ekyom2rPYpFbsOMZvVbFcRr.webp" alt="" /></p><p>Genki Robotics, the Tokyo startup founded by Android creator Andy Rubin, showed its humanoid for the first time at Prime Minister Sanae Takaichi's physical AI meeting. The unit walked for the first time three days earlier, and Genki plans an open Android-style platform built on Japanese hardware.</p><p><a href="https://www.humanoidsdaily.com/news/genki-robotics-humanoid-debut-takaichi-kantei">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/genki-robotics-humanoid-takaichi-kantei-f3QZ6x0ekyom2rPYpFbsOMZvVbFcRr.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/genki-robotics-humanoid-takaichi-kantei-f3QZ6x0ekyom2rPYpFbsOMZvVbFcRr.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/genki-robotics-humanoid-takaichi-kantei-f3QZ6x0ekyom2rPYpFbsOMZvVbFcRr.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>J.P. Morgan Forecasts 300,000 to 400,000 US-Made Humanoids by 2030</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/98fe8e554e0d307f75d0.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/jp-morgan-us-humanoid-production-400000-2030-forecast</guid>
-<pubDate>Thu, 12 Nov 2026 17:56:33 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/jp-morgan-us-humanoid-production-400000-2030-forecast" rel="related" type="text/html" />
-<description>The bank says supply, not demand, limits the pace, puts humanoid costs near labor parity and favors component suppliers such as Timken, ROBOTIS and Orbbec.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/figure-03-humanoids-campus-adcock-video-QKGwC4QTEwytw1nEVjWsQe1zDtM9Oo.webp" alt="" /></p><p>The bank says supply, not demand, limits the pace, puts humanoid costs near labor parity and favors component suppliers such as Timken, ROBOTIS and Orbbec.</p><p><a href="https://www.humanoidsdaily.com/news/jp-morgan-us-humanoid-production-400000-2030-forecast">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/figure-03-humanoids-campus-adcock-video-QKGwC4QTEwytw1nEVjWsQe1zDtM9Oo.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/figure-03-humanoids-campus-adcock-video-QKGwC4QTEwytw1nEVjWsQe1zDtM9Oo.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/figure-03-humanoids-campus-adcock-video-QKGwC4QTEwytw1nEVjWsQe1zDtM9Oo.webp" type="image/webp" length="0" />
 </item>
 </channel>
 </rss>
