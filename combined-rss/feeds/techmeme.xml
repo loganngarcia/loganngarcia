@@ -5,8 +5,106 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 04:36:52 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 13:43:48 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a67d3f3af19eb19d766f.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vtv65pae24</guid>
+<pubDate>Sat, 05 Dec 2026 08:05:54 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review" rel="related" type="text/html" />
+<description>Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reac...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiPfkYMN3My5I%2Fv0%2F1200x800.jpg" alt="" /></p><p>Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reac...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiPfkYMN3My5I%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiPfkYMN3My5I%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiPfkYMN3My5I%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A deep dive into Amazon's Re:Invent 2026 hardware announcements, including Trainium4, Trn3SR, and Graviton5, as Amazon gets ready to sell its chips externally (SemiAnalysis)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/df2854059fc7b8314afd.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vs7ix34q2f</guid>
+<pubDate>Sat, 05 Dec 2026 07:35:53 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna" rel="related" type="text/html" />
+<description>AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!kJID!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb47e4c8-6b5b-4b84-bf61-4c4c8f7c375c_1672x941.png" alt="" /></p><p>AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo</p><p><a href="https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!kJID!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb47e4c8-6b5b-4b84-bf61-4c4c8f7c375c_1672x941.png" medium="image" type="image/png" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!kJID!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb47e4c8-6b5b-4b84-bf61-4c4c8f7c375c_1672x941.png" />
+<enclosure url="https://substackcdn.com/image/fetch/$s_!kJID!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb47e4c8-6b5b-4b84-bf61-4c4c8f7c375c_1672x941.png" type="image/png" length="0" />
+</item>
+<item>
+<title>SensorTower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined (Moses Sternstein/a16z)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ac52d28492b4ac763e4f.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vqk4g25a2b</guid>
+<pubDate>Sat, 05 Dec 2026 07:06:02 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring" rel="related" type="text/html" />
+<description>Midterms (And Data Centers) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming (and Ads); Did A New Game Drop? I Hadn’t Hea</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!znXq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png" alt="" /></p><p>Midterms (And Data Centers) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming (and Ads); Did A New Game Drop? I Hadn’t Hea</p><p><a href="https://www.a16z.news/p/charts-of-the-week-situation-monitoring">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!znXq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png" medium="image" type="image/png" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!znXq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png" />
+<enclosure url="https://substackcdn.com/image/fetch/$s_!znXq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2acb2faa7d8c74a86c2f.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vpoym3yr2r</guid>
+<pubDate>Sat, 05 Dec 2026 06:50:52 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity" rel="related" type="text/html" />
+<description>Japan manufacturer to construct 4 buildings as it races to meet strong demand</description>
+<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F7%2F0%2F13510786-1-eng-GB%2Ff7fc15f6b5b7-2a.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" alt="" /></p><p>Japan manufacturer to construct 4 buildings as it races to meet strong demand</p><p><a href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F7%2F0%2F13510786-1-eng-GB%2Ff7fc15f6b5b7-2a.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F7%2F0%2F13510786-1-eng-GB%2Ff7fc15f6b5b7-2a.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" />
+<enclosure url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F7%2F0%2F13510786-1-eng-GB%2Ff7fc15f6b5b7-2a.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c8cf3a6233809040c331.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vol6ohqr24</guid>
+<pubDate>Sat, 05 Dec 2026 06:30:50 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html?unlocked_article_code=1.VlE.1GqV.tga-W4OI6kCX&amp;smid=url-share" rel="related" type="text/html" />
+<description>In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F02%2Fmultimedia%2F02biz-jensen-transcript-cjqh%2F02biz-jensen-transcript-cjqh-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.</p><p><a href="https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html?unlocked_article_code=1.VlE.1GqV.tga-W4OI6kCX&amp;smid=url-share">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F02%2Fmultimedia%2F02biz-jensen-transcript-cjqh%2F02biz-jensen-transcript-cjqh-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F02%2Fmultimedia%2F02biz-jensen-transcript-cjqh%2F02biz-jensen-transcript-cjqh-facebookJumbo.jpg%3Fgift%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F02%2Fmultimedia%2F02biz-jensen-transcript-cjqh%2F02biz-jensen-transcript-cjqh-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/df7ec576ff8757886d28.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vnzn4o2y2x</guid>
+<pubDate>Sat, 05 Dec 2026 06:21:01 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript" rel="related" type="text/html" />
+<description>The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fixe4S6Pb_92Q%2Fv0%2F1200x800.jpg" alt="" /></p><p>The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fixe4S6Pb_92Q%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fixe4S6Pb_92Q%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fixe4S6Pb_92Q%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e0cba4f0f0c6d28bfb87.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3vnhgwg6j2f</guid>
+<pubDate>Sat, 05 Dec 2026 06:10:51 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales" rel="related" type="text/html" />
+<description>President Donald Trump initially asked for a 50% share of Nvidia’s chip sales in China, and Jensen Huang initiated his intimate relationship with Alice Huang, the Nvidia CEO told lawmakers in a closed-door hearing earlier this week. Those were among the details in a 253-page transcript of the Tuesday hearing that the House Foreign Affairs and China Select Committees released Friday evening.</description>
+<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/global/defaults/article_image_unavailable.jpg" alt="" /></p><p>President Donald Trump initially asked for a 50% share of Nvidia’s chip sales in China, and Jensen Huang initiated his intimate relationship with Alice Huang, the Nvidia CEO told lawmakers in a closed-door hearing earlier this week. Those were among the details in a 253-page transcript of the Tuesday hearing that the House Foreign Affairs and China Select Committees released Friday evening.</p><p><a href="https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://tii.imgix.net/global/defaults/article_image_unavailable.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://tii.imgix.net/global/defaults/article_image_unavailable.jpg" />
+<enclosure url="https://tii.imgix.net/global/defaults/article_image_unavailable.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/abda87fd795a592cb5e0.html</link>
@@ -99,8 +197,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/" rel="related" type="text/html" />
-<description>Trump Media &amp; Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin call from its crypto lender Blockchain.com and ​transferred $25 million...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FOAUR7ZJEUFPZHBKWQBWFBAMMIU.jpg%3Fauth%3Df3289fe85dd98e52479151fef1ed1fb5739c3e18b1ffea4c0d654033715c2277%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Trump Media &amp; Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin call from its crypto lender Blockchain.com and ​transferred $25 million...</p><p><a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">Open Original Article</a></p>]]></content:encoded>
+<description>Trump ​Media stock has lost about 70% of its value so far this year, ​through Friday's close.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FOAUR7ZJEUFPZHBKWQBWFBAMMIU.jpg%3Fauth%3Df3289fe85dd98e52479151fef1ed1fb5739c3e18b1ffea4c0d654033715c2277%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Trump ​Media stock has lost about 70% of its value so far this year, ​through Friday's close.</p><p><a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FOAUR7ZJEUFPZHBKWQBWFBAMMIU.jpg%3Fauth%3Df3289fe85dd98e52479151fef1ed1fb5739c3e18b1ffea4c0d654033715c2277%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FOAUR7ZJEUFPZHBKWQBWFBAMMIU.jpg%3Fauth%3Df3289fe85dd98e52479151fef1ed1fb5739c3e18b1ffea4c0d654033715c2277%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FOAUR7ZJEUFPZHBKWQBWFBAMMIU.jpg%3Fauth%3Df3289fe85dd98e52479151fef1ed1fb5739c3e18b1ffea4c0d654033715c2277%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
@@ -734,104 +832,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-23653435%2Fsocial" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-23653435%2Fsocial" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-23653435%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/53e14ea9303a422398ac.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ssx7jhkg24</guid>
-<pubDate>Fri, 04 Dec 2026 03:11:10 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia" rel="related" type="text/html" />
-<description>DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access the physical addresses and contact information of its users across the US, Canada, Australia and New Zealan...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fiz_TOUGqXBN8%2Fv0%2F1200x800.jpg" alt="" /></p><p>DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access the physical addresses and contact information of its users across the US, Canada, Australia and New Zealan...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fiz_TOUGqXBN8%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fiz_TOUGqXBN8%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fiz_TOUGqXBN8%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Nvidia says Jensen Huang's Thursday testimony demonstrates the company's "broad commitment" to "promote national security and American technology leadership" (Shikhar Gupta/CNBC)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a0db19ea9685b8246699.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3srkkbq7b2r</guid>
-<pubDate>Fri, 04 Dec 2026 02:46:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html" rel="related" type="text/html" />
-<description>Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108564203-1796337621931-gettyimages-2308121151-090a2106_cd3kimrt.jpeg?v=1796337701&amp;w=1920&amp;h=1080" alt="" /></p><p>Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.</p><p><a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108564203-1796337621931-gettyimages-2308121151-090a2106_cd3kimrt.jpeg?v=1796337701&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108564203-1796337621931-gettyimages-2308121151-090a2106_cd3kimrt.jpeg?v=1796337701&amp;w=1920&amp;h=1080" />
-<enclosure url="https://image.cnbcfm.com/api/v1/image/108564203-1796337621931-gettyimages-2308121151-090a2106_cd3kimrt.jpeg?v=1796337701&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ebefb7b83f41bb7a494a.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3sqgw6xjw2f</guid>
-<pubDate>Fri, 04 Dec 2026 02:26:15 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review" rel="related" type="text/html" />
-<description>Anthropic PBC is set to join the Nasdaq 100, cementing AI’s grip on global equity markets and setting the stage for billions of dollars in buying from funds tracking one of the world’s most influentia...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fip17MhmMlO9I%2Fv0%2F1200x800.jpg" alt="" /></p><p>Anthropic PBC is set to join the Nasdaq 100, cementing AI’s grip on global equity markets and setting the stage for billions of dollars in buying from funds tracking one of the world’s most influentia...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fip17MhmMlO9I%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fip17MhmMlO9I%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fip17MhmMlO9I%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave (Rohan Goswami/Semafor)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/eeecc1b4e5fa66afb19d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3so7afis32b</guid>
-<pubDate>Fri, 04 Dec 2026 01:46:10 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign" rel="related" type="text/html" />
-<description>Nvidia CEO testified he stepped down on his own.</description>
-<content:encoded><![CDATA[<p><img src="https://img.semafor.com/e6a1949504b2c328171e168518de349a06773495-3600x2400.jpg?rect=0,255,3600,1890&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>Nvidia CEO testified he stepped down on his own.</p><p><a href="https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.semafor.com/e6a1949504b2c328171e168518de349a06773495-3600x2400.jpg?rect=0,255,3600,1890&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://img.semafor.com/e6a1949504b2c328171e168518de349a06773495-3600x2400.jpg?rect=0,255,3600,1890&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
-<enclosure url="https://img.semafor.com/e6a1949504b2c328171e168518de349a06773495-3600x2400.jpg?rect=0,255,3600,1890&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/32eeb438d7f4fae4f949.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3smtbnjqd2f</guid>
-<pubDate>Fri, 04 Dec 2026 01:21:35 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs" rel="related" type="text/html" />
-<description>The group added heft to the White House’s nonbinding pledge with major companies.</description>
-<content:encoded><![CDATA[<p><img src="https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>The group added heft to the White House’s nonbinding pledge with major companies.</p><p><a href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
-<enclosure url="https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/aba984733988ad7c234b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3seplct7x2r</guid>
-<pubDate>Thu, 03 Dec 2026 22:56:21 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout" rel="related" type="text/html" />
-<description>Nvidia Corp. is issuing one-time stock grants to some employees that vest in two years, an unusually short period for such programs, people familiar with the situation said, following a dramatic slide...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FizWWY4.x4biI%2Fv0%2F1200x800.jpg" alt="" /></p><p>Nvidia Corp. is issuing one-time stock grants to some employees that vest in two years, an unusually short period for such programs, people familiar with the situation said, following a dramatic slide...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FizWWY4.x4biI%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FizWWY4.x4biI%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FizWWY4.x4biI%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9043f9f1a6f95e5d1ea2.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3sbvzetoj2r</guid>
-<pubDate>Thu, 03 Dec 2026 22:06:16 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer" rel="related" type="text/html" />
-<description>Alphabet Inc.’s Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion, according to people familiar with the matter.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi17uHIIW4vls%2Fv1%2F1200x800.jpg" alt="" /></p><p>Alphabet Inc.’s Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion, according to people familiar with the matter.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi17uHIIW4vls%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi17uHIIW4vls%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi17uHIIW4vls%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
