@@ -5,8 +5,32 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 19:51:03 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 01:27:33 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3xfmkapeq2b</guid>
+<pubDate>Sat, 05 Dec 2026 22:55:52 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)</title>
+<link>https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3xav5jpeo2f</guid>
+<pubDate>Sat, 05 Dec 2026 21:31:12 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Lawyers see Jensen Huang&#x27;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3x3kqewhq2b</guid>
+<pubDate>Sat, 05 Dec 2026 19:55:54 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Anthropic and OpenAI confirm their researchers found &quot;weaknesses in some of the cryptography that protects the internet&quot;, but the findings don&#x27;t affect NIST PQC (Anthropic)</title>
 <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
@@ -852,32 +876,6 @@
 <pubDate>Thu, 03 Dec 2026 15:06:06 +0000</pubDate>
 <description>From www.youtube.com</description>
 <content:encoded><![CDATA[<p>From www.youtube.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A live blog of Jensen Huang&#x27;s testimony to the Senate Banking Committee (Steven T. Dennis/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/live-blog/2026-12-03/nvidia-ceo-jensen-huang-testifies-before-senate-live-updates?taid=6b1182cb2edcab00010d2ba2</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rkdh5q222t</guid>
-<pubDate>Thu, 03 Dec 2026 15:04:17 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Method Security, whose forward deployed engineers secure critical institutions using AI, raised a $140M Series B led by Thrive and Elad Gil at a $1.4B valuation (Belle Lin/Wall Street Journal)</title>
-<link>https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?st=nJJqfF&amp;reflink=desktopwebshare_permalink</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rjd4fm4n25</guid>
-<pubDate>Thu, 03 Dec 2026 14:46:12 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Ford plans to equip its $28,350 Fathom electric truck with its hands-free BlueCruise system, powered by Latitude AI, aiming to democratize Level 2 autonomy (Andrew J. Hawkins/The Verge)</title>
-<link>https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rj2acdbx2b</guid>
-<pubDate>Thu, 03 Dec 2026 14:41:14 +0000</pubDate>
-<description>Ford has historically lagged behind rivals like Tesla, but it hopes to compete on upfront pricing.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Ford has historically lagged behind rivals like Tesla, but it hopes to compete on upfront pricing.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
 </item>
 </channel>
 </rss>
