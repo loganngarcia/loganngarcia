@@ -5,8 +5,62 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 17:59:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:03:51 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)</title>
+<link>https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zzgltv6j22</guid>
+<pubDate>Sun, 06 Dec 2026 23:55:46 +0000</pubDate>
+<description>The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.</description>
+<content:encoded><![CDATA[<p><img src="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" alt="" /></p><p>The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.</p>]]></content:encoded>
+<media:content url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" medium="image" />
+<media:thumbnail url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" />
+</item>
+<item>
+<title>AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)</title>
+<link>https://snscratchpad.com/posts/two-frontiers-of-intelligence/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ztkttlzh2r</guid>
+<pubDate>Sun, 06 Dec 2026 22:10:47 +0000</pubDate>
+<description>There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence.</description>
+<content:encoded><![CDATA[<p><img src="https://snscratchpad.com/images/social.jpg?v=3" alt="" /></p><p>There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence.</p>]]></content:encoded>
+<media:content url="https://snscratchpad.com/images/social.jpg?v=3" medium="image" />
+<media:thumbnail url="https://snscratchpad.com/images/social.jpg?v=3" />
+</item>
+<item>
+<title>Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)</title>
+<link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zokjb6x22u</guid>
+<pubDate>Sun, 06 Dec 2026 20:41:07 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco Standard)</title>
+<link>https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zkxbve7p2f</guid>
+<pubDate>Sun, 06 Dec 2026 19:36:40 +0000</pubDate>
+<description>The legendary tech investor helped bankroll the blue wave. Will it win him any friends in Washington?</description>
+<content:encoded><![CDATA[<p><img src="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" alt="" /></p><p>The legendary tech investor helped bankroll the blue wave. Will it win him any friends in Washington?</p>]]></content:encoded>
+<media:content url="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" medium="image" />
+<media:thumbnail url="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" />
+</item>
+<item>
+<title>Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)</title>
+<link>https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zhlckdjz2r</guid>
+<pubDate>Sun, 06 Dec 2026 18:36:17 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>AI labs profit from panics like the one over Anthropic&#x27;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB&amp;smid=nytcore-ios-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zgqksgoj2b</guid>
+<pubDate>Sun, 06 Dec 2026 18:21:20 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
 <item>
 <title>UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&#x27;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)</title>
 <link>https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai</link>
@@ -828,58 +882,6 @@
 <pubDate>Thu, 03 Dec 2026 18:31:47 +0000</pubDate>
 <description>From www.nytimes.com</description>
 <content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Jensen Huang blames a &quot;complicated supply chain&quot; for Nvidia chips reaching China, says &quot;leakages&quot; happen &quot;down the road from our customers&#x27; customer&#x27;s customer&quot; (Rashi Shrivastava/Forbes)</title>
-<link>http://www.forbes.com/sites/rashishrivastava/2026/12/03/nvidias-jensen-huang-finally-admits-how-its-advanced-ai-chips-ended-up-in-china/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rvmt7hto2r</guid>
-<pubDate>Thu, 03 Dec 2026 18:26:23 +0000</pubDate>
-<description>From www.forbes.com</description>
-<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Meta CTO Andrew Bosworth says Meta envisions a &quot;constellation&quot; of devices as part of an overhaul centered on Muse and is open to developing a phone-like device (Mark Gurman/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjMxMjQ2OCwiZXhwIjoxNzk2OTE3MjY4LCJhcnRpY2xlSWQiOiJUUEdFWUJLSVAzSVkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.kDZnvhR4fU1mTQAL6txKWO7TaWfYMhAzyQX4xg9qqhs</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rt4kn4ff2n</guid>
-<pubDate>Thu, 03 Dec 2026 17:41:29 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sen. John Kennedy asks Jensen Huang, who awkwardly termed his affair &quot;sex with Alice&quot;, if he saw any &quot;red flags&quot; when a young Chinese woman wanted sex (Steven Nelson/New York Post)</title>
-<link>https://nypost.com/2026/12/03/us-news/gop-senator-rips-jensen-huang-63-for-not-seeing-red-flag-when-young-chinese-woman-wanted-sex/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rst3gb6f2n</guid>
-<pubDate>Thu, 03 Dec 2026 17:36:11 +0000</pubDate>
-<description>“Do you think you could land on the sun if you land at night?” the senator exclaimed. “You’re brilliant. How could you possibly not suspect?”</description>
-<content:encoded><![CDATA[<p><img src="https://nypost.com/wp-content/uploads/sites/2/2026/12/kennedy-huang-spy-red-flag-comp.jpg?quality=75&amp;strip=all&amp;w=1200" alt="" /></p><p>“Do you think you could land on the sun if you land at night?” the senator exclaimed. “You’re brilliant. How could you possibly not suspect?”</p>]]></content:encoded>
-<media:content url="https://nypost.com/wp-content/uploads/sites/2/2026/12/kennedy-huang-spy-red-flag-comp.jpg?quality=75&amp;strip=all&amp;w=1200" medium="image" />
-<media:thumbnail url="https://nypost.com/wp-content/uploads/sites/2/2026/12/kennedy-huang-spy-red-flag-comp.jpg?quality=75&amp;strip=all&amp;w=1200" />
-</item>
-<item>
-<title>Jensen Huang says his affair with Alice Huang lasted from the second half of 2024 until early 2026, and Kimberly Powell&#x27;s employment status &quot;hasn&#x27;t changed&quot; (Nick Turner/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-03/nvidia-ceo-says-alice-huang-affair-lasted-till-around-early-2026</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rskexo7t2f</guid>
-<pubDate>Thu, 03 Dec 2026 17:31:19 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Activision says Raleigh-based Methodical Games, founded in 2022 by Fortnite, Apex, and COD veterans, is joining as a dedicated studio to lead Halo development (Tom Warren/The Verge)</title>
-<link>https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IkF2QTBFSTZIbkQiLCJwIjoiL25ld3MvMTA0OTI2Ny9hY3RpdmlzaW9uLW5leHQtaGFsby1nYW1lLW1ldGhvZGljYWwtZ2FtZXMteGJveCIsImV4cCI6MTc5Njc0OTUyMiwiaWF0IjoxNzk2MzE3NTIyfQ.ENXOCsbPh3DN9HvTQZAG31BqeotgVTHY9P_8lyFtVxk&amp;utm_medium=gift-link</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rsbg6n5i2f</guid>
-<pubDate>Thu, 03 Dec 2026 17:26:19 +0000</pubDate>
-<description>Methodical Games is joining Activision as its dedicated Halo studio.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Methodical Games is joining Activision as its dedicated Halo studio.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>An interview with Meta CTO Andrew Bosworth and designer Alan Dye, who joined from Apple, on Meta&#x27;s &quot;thawing&quot; relationship with Apple, AI transition, and more (Mark Gurman/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjMxNTI5MiwiZXhwIjoxNzk2OTIwMDkyLCJhcnRpY2xlSWQiOiJUUEc5WklLR0lGUUwwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.LTpws9EK47L-yrlNUOa-yzSpmfwkqciE-jrSGDDHEVo</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3rrywmwyc2b</guid>
-<pubDate>Thu, 03 Dec 2026 17:21:34 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
