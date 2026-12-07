@@ -5,8 +5,92 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 19:04:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 01:08:57 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf1ae65ada996bf038df.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zzgltv6j22</guid>
+<pubDate>Sun, 06 Dec 2026 23:55:46 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/" rel="related" type="text/html" />
+<description>The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.</description>
+<content:encoded><![CDATA[<p><img src="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" alt="" /></p><p>The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.</p><p><a href="https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" />
+<enclosure url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/29/4fd9ce58-b091-41c2-ac57-a04c5d4f4ba3/thumbnail/1200x630/492e5ba411047e5388bab5aa1a977b73/jensen-huang-and-alice-huang-1280.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/27adf5197b5392f27f2e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ztkttlzh2r</guid>
+<pubDate>Sun, 06 Dec 2026 22:10:47 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/" rel="related" type="text/html" />
+<description>There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence.</description>
+<content:encoded><![CDATA[<p><img src="https://snscratchpad.com/images/social.jpg?v=3" alt="" /></p><p>There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence.</p><p><a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://snscratchpad.com/images/social.jpg?v=3" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://snscratchpad.com/images/social.jpg?v=3" />
+<enclosure url="https://snscratchpad.com/images/social.jpg?v=3" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2fd1b547f226cc833adb.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zokjb6x22u</guid>
+<pubDate>Sun, 06 Dec 2026 20:41:07 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" rel="related" type="text/html" />
+<description>The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FAHO5JX2TCVL7DKSEUJR527EHXQ.jpg%3Fauth%3D93313fd04b161bf4463803fe0bf4b9f92cfe5567e52f91094694f049685f7876%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ...</p><p><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FAHO5JX2TCVL7DKSEUJR527EHXQ.jpg%3Fauth%3D93313fd04b161bf4463803fe0bf4b9f92cfe5567e52f91094694f049685f7876%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FAHO5JX2TCVL7DKSEUJR527EHXQ.jpg%3Fauth%3D93313fd04b161bf4463803fe0bf4b9f92cfe5567e52f91094694f049685f7876%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FAHO5JX2TCVL7DKSEUJR527EHXQ.jpg%3Fauth%3D93313fd04b161bf4463803fe0bf4b9f92cfe5567e52f91094694f049685f7876%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco Standard)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/cc529e54c1350f60d5a4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zkxbve7p2f</guid>
+<pubDate>Sun, 06 Dec 2026 19:36:40 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/" rel="related" type="text/html" />
+<description>The legendary tech investor helped bankroll the blue wave. Will it win him any friends in Washington?</description>
+<content:encoded><![CDATA[<p><img src="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" alt="" /></p><p>The legendary tech investor helped bankroll the blue wave. Will it win him any friends in Washington?</p><p><a href="https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" />
+<enclosure url="https://assets2.sfstandard.com/image/994911177489/image_9a5g03daul4t72t14qld7rva0j/-S1200x630-FPNG" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b8d3ffd3731434950bae.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zhlckdjz2r</guid>
+<pubDate>Sun, 06 Dec 2026 18:36:17 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" rel="related" type="text/html" />
+<description>In some ways, it's like a secret regulatory regime.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2Ff6FdwfIVzVqijGw4b-0IRyVGCdU%3D%2F0x0%3A1280x720%2F1366x768%2F2026%2F12%2F05%2F1796509850391.jpg" alt="" /></p><p>In some ways, it's like a secret regulatory regime.</p><p><a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2Ff6FdwfIVzVqijGw4b-0IRyVGCdU%3D%2F0x0%3A1280x720%2F1366x768%2F2026%2F12%2F05%2F1796509850391.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2Ff6FdwfIVzVqijGw4b-0IRyVGCdU%3D%2F0x0%3A1280x720%2F1366x768%2F2026%2F12%2F05%2F1796509850391.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2Ff6FdwfIVzVqijGw4b-0IRyVGCdU%3D%2F0x0%3A1280x720%2F1366x768%2F2026%2F12%2F05%2F1796509850391.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8c8147867b2f68a3f1f0.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3zgqksgoj2b</guid>
+<pubDate>Sun, 06 Dec 2026 18:21:20 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB&amp;smid=nytcore-ios-share" rel="related" type="text/html" />
+<description>Imminent A.I. apocalypse may not be real, but the profits sure are.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F06%2Fmultimedia%2F05Tufekci-lfgw%2F05Tufekci-lfgw-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>Imminent A.I. apocalypse may not be real, but the profits sure are.</p><p><a href="https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB&amp;smid=nytcore-ios-share">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F06%2Fmultimedia%2F05Tufekci-lfgw%2F05Tufekci-lfgw-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F06%2Fmultimedia%2F05Tufekci-lfgw%2F05Tufekci-lfgw-facebookJumbo.jpg%3Fgift%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F06%2Fmultimedia%2F05Tufekci-lfgw%2F05Tufekci-lfgw-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e9bbf077d115feb5fc9d.html</link>
@@ -72,10 +156,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da?accessToken=zwAAAaJFMoNRkc80Zq-8qAFFE9OOOr8FaQzX2g.MEUCIQD_aIdjfkV5XyXREfIaq_J1i_YS4D8TcfuX-JFLF4SGqwIgSw2CltV9pym14Dttb655mTuMTPMCS8EjhboCMY4t6EA&amp;sharetype=gift&amp;token=b0de2f5c-a557-4d19-86c6-234abb53d4cc" rel="related" type="text/html" />
 <description>Soft skills that cannot be replicated by technology may become more important in economics teaching</description>
-<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" alt="" /></p><p>Soft skills that cannot be replicated by technology may become more important in economics teaching</p><p><a href="https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da?accessToken=zwAAAaJFMoNRkc80Zq-8qAFFE9OOOr8FaQzX2g.MEUCIQD_aIdjfkV5XyXREfIaq_J1i_YS4D8TcfuX-JFLF4SGqwIgSw2CltV9pym14Dttb655mTuMTPMCS8EjhboCMY4t6EA&amp;sharetype=gift&amp;token=b0de2f5c-a557-4d19-86c6-234abb53d4cc">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" />
-<enclosure url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Soft skills that cannot be replicated by technology may become more important in economics teaching</p><p><a href="https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da?accessToken=zwAAAaJFMoNRkc80Zq-8qAFFE9OOOr8FaQzX2g.MEUCIQD_aIdjfkV5XyXREfIaq_J1i_YS4D8TcfuX-JFLF4SGqwIgSw2CltV9pym14Dttb655mTuMTPMCS8EjhboCMY4t6EA&amp;sharetype=gift&amp;token=b0de2f5c-a557-4d19-86c6-234abb53d4cc">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F432cf1ed-41c4-42b3-bdf0-f4aecbc85722.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)</title>
@@ -750,20 +834,6 @@
 <enclosure url="https://pbs.twimg.com/media/HYqQBgwa8AAy9KG?format=webp&amp;name=large" type="image/jpeg" length="0" />
 </item>
 <item>
-<title>Sources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth (The Information)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/dfb3edf991f22f5ba38d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3u74bqmyx24</guid>
-<pubDate>Fri, 04 Dec 2026 16:21:24 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo" rel="related" type="text/html" />
-<description>For more than a decade, YouTube has required advertisers to buy and manage ad space using the tools of Google, YouTube’s parent, rather than from outside firms. Now, facing slowing ad growth, YouTube is considering a change of course. YouTube executives have been meeting regularly with ...</description>
-<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/production/articles/18306/75dfd939-223f-496d-96d7-2aea73efa9c6.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" alt="" /></p><p>For more than a decade, YouTube has required advertisers to buy and manage ad space using the tools of Google, YouTube’s parent, rather than from outside firms. Now, facing slowing ad growth, YouTube is considering a change of course. YouTube executives have been meeting regularly with ...</p><p><a href="https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://tii.imgix.net/production/articles/18306/75dfd939-223f-496d-96d7-2aea73efa9c6.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://tii.imgix.net/production/articles/18306/75dfd939-223f-496d-96d7-2aea73efa9c6.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" />
-<enclosure url="https://tii.imgix.net/production/articles/18306/75dfd939-223f-496d-96d7-2aea73efa9c6.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" type="image/jpeg" length="0" />
-</item>
-<item>
 <title>Foundation CEO Fires Co-Founder Mike LeBlanc, Who Sues Over $4.6 Million Loan</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9ae97fc06de4867f2e0b.html</link>
 <guid isPermaLink="false">https://www.humanoidsdaily.com/news/foundation-pathak-fires-mike-leblanc-lawsuit</guid>
@@ -776,76 +846,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e280bf9d7068401488a6.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3u5h3k42i24</guid>
-<pubDate>Fri, 04 Dec 2026 15:51:39 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/" rel="related" type="text/html" />
-<description>Chinese AI startups StepFun and Infinigence have halted plans to list in Hong Kong following the downfall of Shanghai Communist Party chief Chen Jining, two people with knowledge of the matter said, a...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FXKTI43G3JJN6XIRGIRARICLJPQ.jpg%3Fauth%3D8d6b5749819a9f8ad26bc6236bfa2ff20575d868a14a6840c1b7a46a8390cbc4%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Chinese AI startups StepFun and Infinigence have halted plans to list in Hong Kong following the downfall of Shanghai Communist Party chief Chen Jining, two people with knowledge of the matter said, a...</p><p><a href="https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FXKTI43G3JJN6XIRGIRARICLJPQ.jpg%3Fauth%3D8d6b5749819a9f8ad26bc6236bfa2ff20575d868a14a6840c1b7a46a8390cbc4%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FXKTI43G3JJN6XIRGIRARICLJPQ.jpg%3Fauth%3D8d6b5749819a9f8ad26bc6236bfa2ff20575d868a14a6840c1b7a46a8390cbc4%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FXKTI43G3JJN6XIRGIRARICLJPQ.jpg%3Fauth%3D8d6b5749819a9f8ad26bc6236bfa2ff20575d868a14a6840c1b7a46a8390cbc4%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Trump says he saw "nothing criminal" in Jensen Huang's testimony and wants the hearings to end, but whether Huang stays as CEO is "up largely to the senators" (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/1f787cd533b72dbd8098.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3u36kstz42x</guid>
-<pubDate>Fri, 04 Dec 2026 15:11:06 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony" rel="related" type="text/html" />
-<description>President Donald Trump stood by Nvidia Corp.’s Jensen Huang following a bruising public hearing in which senators assailed the chief executive officer’s handling of export controls on AI chips.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiwmcrzrLt8s0%2Fv2%2F1200x800.jpg" alt="" /></p><p>President Donald Trump stood by Nvidia Corp.’s Jensen Huang following a bruising public hearing in which senators assailed the chief executive officer’s handling of export controls on AI chips.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiwmcrzrLt8s0%2Fv2%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiwmcrzrLt8s0%2Fv2%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiwmcrzrLt8s0%2Fv2%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/249107feebacec474ac8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tzj2w27g2n</guid>
-<pubDate>Fri, 04 Dec 2026 14:41:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/" rel="related" type="text/html" />
-<description>The principles are fairly philosophical, but acknowledge anxieties about AI.</description>
-<content:encoded><![CDATA[<p><img src="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" alt="" /></p><p>The principles are fairly philosophical, but acknowledge anxieties about AI.</p><p><a href="https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" />
-<enclosure url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates (Google)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9cef87e0fc908a5adb46.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tyep6umt2f</guid>
-<pubDate>Fri, 04 Dec 2026 14:20:51 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" rel="related" type="text/html" />
-<description>Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace t…</description>
-<content:encoded><![CDATA[<p><img src="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" alt="" /></p><p>Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace t…</p><p><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" medium="image" type="image/png" />
-<media:thumbnail url="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" />
-<enclosure url="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" type="image/png" length="0" />
-</item>
-<item>
-<title>Sources: SK Hynix subsidiary Solidigm drops a plan to build a NAND flash memory chip factory in upstate New York; Gov. Kathy Hochul's office confirms withdrawal (Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5876d8e54eecc071a36c.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3twfyooh52b</guid>
-<pubDate>Fri, 04 Dec 2026 13:45:47 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/" rel="related" type="text/html" />
-<description>South Korean ​chipmaker SK Hynix's US subsidiary dropped plans to build a memory chip factory complex in upstate New York, state officials said on Friday, after the company struggled to ‌win Washingto...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQLXOVZHTBJMGRJSWXQWHB2D25A.jpg%3Fauth%3Da5f692730a0af882b588a4e81702b7c5191f9f9e2fb7c2886353093a8c0ecb08%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>South Korean ​chipmaker SK Hynix's US subsidiary dropped plans to build a memory chip factory complex in upstate New York, state officials said on Friday, after the company struggled to ‌win Washingto...</p><p><a href="https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQLXOVZHTBJMGRJSWXQWHB2D25A.jpg%3Fauth%3Da5f692730a0af882b588a4e81702b7c5191f9f9e2fb7c2886353093a8c0ecb08%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQLXOVZHTBJMGRJSWXQWHB2D25A.jpg%3Fauth%3Da5f692730a0af882b588a4e81702b7c5191f9f9e2fb7c2886353093a8c0ecb08%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQLXOVZHTBJMGRJSWXQWHB2D25A.jpg%3Fauth%3Da5f692730a0af882b588a4e81702b7c5191f9f9e2fb7c2886353093a8c0ecb08%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Musk: Optimus Will Be 80% of Tesla's Revenue, Useful at Scale by Q4 2027</title>
