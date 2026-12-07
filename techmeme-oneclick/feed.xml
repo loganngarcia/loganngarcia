@@ -5,8 +5,366 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 07:55:10 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:22:24 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>JD Vance says Jensen Huang was told he isn&#x27;t under DOJ investigation, &quot;and he hasn&#x27;t been&quot;, and Huang&#x27;s testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4447wsxqv2f</guid>
+<pubDate>Mon, 07 Dec 2026 19:51:04 +0000</pubDate>
+<description>The Trump administration&#x27;s handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796673976&amp;w=1920&amp;h=1080" alt="" /></p><p>The Trump administration&#x27;s handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796673976&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108565823-1796670170993-gettyimages-2308718353-2r1_4046_ids7jo37.jpeg?v=1796673976&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>MiniMax&#x27;s AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)</title>
+<link>https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n442bsnn732f</guid>
+<pubDate>Mon, 07 Dec 2026 19:16:19 +0000</pubDate>
+<description>MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg?itok=liPZebNg&amp;v=1796648289" alt="" /></p><p>MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology.</p>]]></content:encoded>
+<media:content url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg?itok=liPZebNg&amp;v=1796648289" medium="image" />
+<media:thumbnail url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg?itok=liPZebNg&amp;v=1796648289" />
+</item>
+<item>
+<title>NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area&#x27;s largest firms, squeezing out emerging managers (Jacob Robbins/PitchBook)</title>
+<link>https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43yu4px7d25</guid>
+<pubDate>Mon, 07 Dec 2026 18:50:46 +0000</pubDate>
+<description>From pitchbook.com</description>
+<content:encoded><![CDATA[<p>From pitchbook.com</p>]]></content:encoded>
+</item>
+<item>
+<title>California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training (Maxwell Zeff/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43wmm35eb2f</guid>
+<pubDate>Mon, 07 Dec 2026 18:10:46 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Have I Been Pwned: DoorDash&#x27;s data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43we6t7ki22</guid>
+<pubDate>Mon, 07 Dec 2026 18:06:04 +0000</pubDate>
+<description>Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912" alt="" /></p><p>Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912" />
+</item>
+<item>
+<title>Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers&#x27; Chase cards to make purchases on their behalf (Yueqi Yang/The Information)</title>
+<link>https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43w3posa42u</guid>
+<pubDate>Mon, 07 Dec 2026 18:01:20 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>London-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A (John Reynolds/Tech.eu)</title>
+<link>https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43ux6ucdd2u</guid>
+<pubDate>Mon, 07 Dec 2026 17:40:54 +0000</pubDate>
+<description>Arondite has won several contracts with the UK government.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.tech.eu/uploads/2026/12/smart-1-920.jpg" alt="" /></p><p>Arondite has won several contracts with the UK government.</p>]]></content:encoded>
+<media:content url="https://cdn.tech.eu/uploads/2026/12/smart-1-920.jpg" medium="image" />
+<media:thumbnail url="https://cdn.tech.eu/uploads/2026/12/smart-1-920.jpg" />
+</item>
+<item>
+<title>Israel-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43u43ghtg24</guid>
+<pubDate>Mon, 07 Dec 2026 17:25:44 +0000</pubDate>
+<description>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639" alt="" /></p><p>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639" />
+</item>
+<item>
+<title>Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents (Dina Bass/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43sqsxip42b</guid>
+<pubDate>Mon, 07 Dec 2026 17:01:33 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Chinese filings detail Nvidia&#x27;s 2020 &quot;secret agreement&quot; with China&#x27;s government to secure its Mellanox acquisition, including supplying Nvidia chips to China (Josh Boswell/CBS News)</title>
+<link>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43rlnqcxe2f</guid>
+<pubDate>Mon, 07 Dec 2026 16:40:46 +0000</pubDate>
+<description>The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.</description>
+<content:encoded><![CDATA[<p><img src="https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/25b5fafd-c215-42d8-960e-2fb34f7866ae/thumbnail/1200x630/27c2cfb5e3aaea64f6203dac7c6db322/gettyimages-2308180085.jpg" alt="" /></p><p>The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.</p>]]></content:encoded>
+<media:content url="https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/25b5fafd-c215-42d8-960e-2fb34f7866ae/thumbnail/1200x630/27c2cfb5e3aaea64f6203dac7c6db322/gettyimages-2308180085.jpg" medium="image" />
+<media:thumbnail url="https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/25b5fafd-c215-42d8-960e-2fb34f7866ae/thumbnail/1200x630/27c2cfb5e3aaea64f6203dac7c6db322/gettyimages-2308180085.jpg" />
+</item>
+<item>
+<title>OpenAI Chief Scientist Jakub Pachocki proposes AI labs establish a mutual, enforceable stopping point for pretraining by using in-house &quot;perplexity&quot; scores (Will Douglas Heaven/MIT Technology Review)</title>
+<link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43oj7o4gm2x</guid>
+<pubDate>Mon, 07 Dec 2026 15:45:43 +0000</pubDate>
+<description>A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.</description>
+<content:encoded><![CDATA[<p><img src="https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600" alt="" /></p><p>A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.</p>]]></content:encoded>
+<media:content url="https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600" medium="image" />
+<media:thumbnail url="https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600" />
+</item>
+<item>
+<title>Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes)</title>
+<link>https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43noj4j4t2f</guid>
+<pubDate>Mon, 07 Dec 2026 15:30:46 +0000</pubDate>
+<description>From www.forbes.com</description>
+<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker (Tim Keary/Forbes)</title>
+<link>https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43mu6ul7o25</guid>
+<pubDate>Mon, 07 Dec 2026 15:16:03 +0000</pubDate>
+<description>From www.forbes.com</description>
+<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Verizon agrees to acquire PE-owned broadband operator Fidium for ~$6.5B and mid-band wireless spectrum licenses across 98 US markets from Array for $1.5B (Kelcee Griffis/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43lzub6gn2b</guid>
+<pubDate>Mon, 07 Dec 2026 15:01:20 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Nasdaq and NYSE Arca launch 23/5 trading, with an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities (Tanaya Macheel/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43l5wqjox22</guid>
+<pubDate>Mon, 07 Dec 2026 14:45:43 +0000</pubDate>
+<description>Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/107352730-1703868801733-gettyimages-1892494355-lastday145845_j5gyl9sr.jpeg?v=1730998929&amp;w=1920&amp;h=1080" alt="" /></p><p>Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/107352730-1703868801733-gettyimages-1892494355-lastday145845_j5gyl9sr.jpeg?v=1730998929&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/107352730-1703868801733-gettyimages-1892494355-lastday145845_j5gyl9sr.jpeg?v=1730998929&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, with plans to expand to Meta&#x27;s AI glasses in the coming months (Meta Newsroom)</title>
+<link>https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43kvx27xp2x</guid>
+<pubDate>Mon, 07 Dec 2026 14:41:15 +0000</pubDate>
+<description>From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas</description>
+<content:encoded><![CDATA[<p><img src="https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200" alt="" /></p><p>From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas</p>]]></content:encoded>
+<media:content url="https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200" medium="image" />
+<media:thumbnail url="https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200" />
+</item>
+<item>
+<title>Jensen Huang&#x27;s ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement &quot;did the dirty work by spreading rumors&quot; (Eric S. Raymond/@esrtweet)</title>
+<link>https://x.com/esrtweet/status/2129681978777600207</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43i3kw42p2r</guid>
+<pubDate>Mon, 07 Dec 2026 13:50:42 +0000</pubDate>
+<description>The secret is that taking down Jensen Huang wasn&#x27;t about national security or chips smuggling at all. That was a blind. Credentials, since you almost certainly don&#x27;t know who I am. I&#x27;m one of the few people who is famous for being a programmer - co-founder of the open source movement, well known…</description>
+<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/profile_images/925069606/ecsllogo2_400x400.png" alt="" /></p><p>The secret is that taking down Jensen Huang wasn&#x27;t about national security or chips smuggling at all. That was a blind. Credentials, since you almost certainly don&#x27;t know who I am. I&#x27;m one of the few people who is famous for being a programmer - co-founder of the open source movement, well known…</p>]]></content:encoded>
+<media:content url="https://pbs.twimg.com/profile_images/925069606/ecsllogo2_400x400.png" medium="image" />
+<media:thumbnail url="https://pbs.twimg.com/profile_images/925069606/ecsllogo2_400x400.png" />
+</item>
+<item>
+<title>Alphabet&#x27;s Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, Philadelphia in 2027 (Esther Fung/Wall Street Journal)</title>
+<link>https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=wgTeNe&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43hsnwpvu2f</guid>
+<pubDate>Mon, 07 Dec 2026 13:45:43 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Jane Street invests an additional $3B in CoreWeave to fund its backlog of operations through 2027-end, after investing $1B in April; CoreWeave also raises $650M (Aaron Weinman/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43hara5bb2u</guid>
+<pubDate>Mon, 07 Dec 2026 13:35:43 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Polish game maker CD Projekt RED plans to grow its developer workforce by 20%+ to 1,300+ by the end of 2027 and is targeting a 2028 release for The Witcher 4 (Adrianna Ebert/Reuters)</title>
+<link>https://www.reuters.com/technology/cd-projekt-red-plans-boost-developer-workforce-over-1300-by-end-2027-2026-12-07/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43gou7amy2f</guid>
+<pubDate>Mon, 07 Dec 2026 13:25:42 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43ftvv3yg2b</guid>
+<pubDate>Mon, 07 Dec 2026 13:10:38 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: AI video startup Higgsfield nears an extension to its $400M Series B that takes the round to $1.5B+ and values it at ~$15B, up from $5.4B in August (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43e6eblne2b</guid>
+<pubDate>Mon, 07 Dec 2026 12:40:41 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?unlocked_article_code=1.WFE.6aXr.DdMidT3O2bVm&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43ddrx5tp2r</guid>
+<pubDate>Mon, 07 Dec 2026 12:25:49 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>WPP raises its 2026 global ad revenue growth forecast to 11%, up from 8.9% in June, and expects AI search ads to expand from $9.8B in 2026 to $22.9B in 2027 (Megan Graham/Wall Street Journal)</title>
+<link>https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?st=HLT5qp&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43cruymjl2n</guid>
+<pubDate>Mon, 07 Dec 2026 12:15:49 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+ (Elisabeth Behrmann/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43c3e7di722</guid>
+<pubDate>Mon, 07 Dec 2026 12:03:13 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Datology, which curates and generates AI training data inside customers&#x27; private clouds to cut compute needs, raised a $100M Series B at a $1B valuation (Reuters)</title>
+<link>https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43bf4bftj2b</guid>
+<pubDate>Mon, 07 Dec 2026 11:50:46 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The UK&#x27;s Network Rail is using a converted train to collect data on its high-speed network and find defects, generating ~7TB of data over daily 450-mile runs (Financial Times)</title>
+<link>https://www.ft.com/content/ebdc6568-daed-4529-a297-d5a9938970ab</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43aszvbnp2r</guid>
+<pubDate>Mon, 07 Dec 2026 11:40:40 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy&#x27;s have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n43ab7yumz2b</guid>
+<pubDate>Mon, 07 Dec 2026 11:30:42 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Turkish conglomerate Koc agrees to acquire a 75% stake in German data center cooling systems maker Güntner, in a deal valuing it at €1.69B, closing in H1 2027 (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n437pblges2f</guid>
+<pubDate>Mon, 07 Dec 2026 11:20:40 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>GTA VI&#x27;s massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers; PS5 Pro secondary market prices are as high as $1,600 (Emmett Lindner/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html?unlocked_article_code=1.V1E.HfG1.ZsKWR00_Y3UO&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4375e56as2f</guid>
+<pubDate>Mon, 07 Dec 2026 11:10:39 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Blue Origin raised $10B+ from Amazon, Coatue, Accel, OpenAI, and Nvidia in its first external round at a $140B+ valuation; sources say Jeff Bezos invested $2B (Rafe Rosner-Uddin/Financial Times)</title>
+<link>https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n435hyb2z525</guid>
+<pubDate>Mon, 07 Dec 2026 10:40:48 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)</title>
+<link>https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n432fgqhjc2u</guid>
+<pubDate>Mon, 07 Dec 2026 09:45:41 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Healthcare&#x27;s adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)</title>
+<link>https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42zkjrx2j24</guid>
+<pubDate>Mon, 07 Dec 2026 09:30:38 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42yzi5lty2u</guid>
+<pubDate>Mon, 07 Dec 2026 09:21:06 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)</title>
+<link>https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?st=3Tng9t&amp;reflink=article_copyURL_share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42yh32kkn2x</guid>
+<pubDate>Mon, 07 Dec 2026 09:10:48 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times)</title>
+<link>https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42xwkbzwi2f</guid>
+<pubDate>Mon, 07 Dec 2026 09:01:34 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Nvidia&#x27;s AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes (Greg Ip/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42xdewfhd2n</guid>
+<pubDate>Mon, 07 Dec 2026 08:50:51 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Analysis: neocloud capex forecast for 2027-2030 revised down from $1.27T to $754.8B amid data center financing, permitting, and construction challenges (Dina Bass/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42wrgqsds2r</guid>
+<pubDate>Mon, 07 Dec 2026 08:40:49 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals (Kana Inagaki/Financial Times)</title>
+<link>https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42w7boqaa2f</guid>
+<pubDate>Mon, 07 Dec 2026 08:30:39 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Latin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources (Samantha Pearson/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42vnfxbyz2f</guid>
+<pubDate>Mon, 07 Dec 2026 08:20:40 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Bankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected (Financial Times)</title>
+<link>https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42v3hhrvu22</guid>
+<pubDate>Mon, 07 Dec 2026 08:10:37 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute (Damon Binder/Defenses in Depth)</title>
+<link>https://defensesindepth.bio/quantifying-the-mathocalypse/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42um3uwce2u</guid>
+<pubDate>Mon, 07 Dec 2026 08:02:02 +0000</pubDate>
+<description>A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.</description>
+<content:encoded><![CDATA[<p><img src="https://defensesindepth.bio/assets/img/08-social-preview.png" alt="" /></p><p>A blog focused on protecting humanity against biological threats and exploring the offense/defense balance of the physical world.</p>]]></content:encoded>
+<media:content url="https://defensesindepth.bio/assets/img/08-social-preview.png" medium="image" />
+<media:thumbnail url="https://defensesindepth.bio/assets/img/08-social-preview.png" />
+</item>
 <item>
 <title>A profile of Gojek co-founder Nadiem Makarim, the ex-education minister of Indonesia sentenced to 9 years in prison for power abuses over a Chromebook contract (Bloomberg)</title>
 <link>https://www.bloomberg.com/news/features/2026-12-04/how-gojek-founder-nadiem-makarim-went-from-ceo-to-indonesian-prison?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM5OTU3NSwiZXhwIjoxNzk3MDA0Mzc1LCJhcnRpY2xlSWQiOiJUUEk4S1BUM0JaTTEwMCIsImJjb25uZWN0SWQiOiJDQjhERDAxRjBGMEU0MkE1QkUyREM4NEU5MUUyRDAwRSJ9.U52fpMKuNP46OfhQipLfc0xXB-weXrtT86KTxk8Fl_U</link>
@@ -165,9 +523,9 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n42c3qnxt52f</guid>
 <pubDate>Mon, 07 Dec 2026 02:30:46 +0000</pubDate>
 <description>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.</description>
-<content:encoded><![CDATA[<p><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg" alt="" /></p><p>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.</p>]]></content:encoded>
-<media:content url="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg" medium="image" />
-<media:thumbnail url="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg" />
+<content:encoded><![CDATA[<p><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54067394.jpg" alt="" /></p><p>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.</p>]]></content:encoded>
+<media:content url="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54067394.jpg" medium="image" />
+<media:thumbnail url="https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54067394.jpg" />
 </item>
 <item>
 <title>Micron CEO Sanjay Mehrotra says the company is &quot;pretty much out of&quot; NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs (Anton Shilov/Tom&#x27;s Hardware)</title>
@@ -518,376 +876,6 @@
 <pubDate>Fri, 04 Dec 2026 23:55:56 +0000</pubDate>
 <description>From www.ft.com</description>
 <content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3uwtdwlci2x</guid>
-<pubDate>Fri, 04 Dec 2026 23:25:54 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: internal disagreements at Nvidia over the language being used in 10-Q and Huang&#x27;s testimony Thursday contributed to the decision to delay the filing (Rohan Goswami/Semafor)</title>
-<link>https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3uv7ghfpb2f</guid>
-<pubDate>Fri, 04 Dec 2026 22:56:52 +0000</pubDate>
-<description>Nvidia’s advisers had still not finalized the filing as of late last night despite a Dec. 4 deadline to file with the Securities and Exchange Commission, according to people familiar with the matter.</description>
-<content:encoded><![CDATA[<p><img src="https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>Nvidia’s advisers had still not finalized the filing as of late last night despite a Dec. 4 deadline to file with the Securities and Exchange Commission, according to people familiar with the matter.</p>]]></content:encoded>
-<media:content url="https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" />
-<media:thumbnail url="https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
-</item>
-<item>
-<title>The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)</title>
-<link>https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3uti2orvl2f</guid>
-<pubDate>Fri, 04 Dec 2026 22:25:54 +0000</pubDate>
-<description>Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108563546-17963105322026-12-03t150642z_974977801_rc2e0pah02iy_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796423713&amp;w=1920&amp;h=1080" alt="" /></p><p>Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108563546-17963105322026-12-03t150642z_974977801_rc2e0pah02iy_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796423713&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108563546-17963105322026-12-03t150642z_974977801_rc2e0pah02iy_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796423713&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Nvidia didn&#x27;t file 10-Q after identifying &quot;material weaknesses in its internal control over financial reporting&quot;; it is investigating Ajay Puri&#x27;s relationship (Anissa Gardizy/Wall Street Journal)</title>
-<link>https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=WcNT8a</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3utaxkktf24</guid>
-<pubDate>Fri, 04 Dec 2026 22:21:56 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Jensen Huang&#x27;s Q-level clearance was rescinded by the Energy Department&#x27;s National Nuclear Security Agency shortly after he resigned as CEO (Jennifer Jacobs/CBS News)</title>
-<link>https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3uswdn4p42t</guid>
-<pubDate>Fri, 04 Dec 2026 22:16:00 +0000</pubDate>
-<description>Although Jensen Huang was reinstated as Nvidia CEO on Nov. 23, as of Friday — 11 days later — his security clearance had not been restored, according to three sources.</description>
-<content:encoded><![CDATA[<p><img src="https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/5476734f-017c-4565-a930-5f7b679430cd/thumbnail/1200x630g2/4f39935d8dd7d0b1bc4d461f5a9d7cca/gettyimages-2308080376.jpg" alt="" /></p><p>Although Jensen Huang was reinstated as Nvidia CEO on Nov. 23, as of Friday — 11 days later — his security clearance had not been restored, according to three sources.</p>]]></content:encoded>
-<media:content url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/5476734f-017c-4565-a930-5f7b679430cd/thumbnail/1200x630g2/4f39935d8dd7d0b1bc4d461f5a9d7cca/gettyimages-2308080376.jpg" medium="image" />
-<media:thumbnail url="https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/5476734f-017c-4565-a930-5f7b679430cd/thumbnail/1200x630g2/4f39935d8dd7d0b1bc4d461f5a9d7cca/gettyimages-2308080376.jpg" />
-</item>
-<item>
-<title>Nvidia says it can&#x27;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&#x27;s relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)</title>
-<link>https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ushpvrrr2u</guid>
-<pubDate>Fri, 04 Dec 2026 22:07:49 +0000</pubDate>
-<description>Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&amp;w=1920&amp;h=1080" alt="" /></p><p>Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &quot;low-effort music&quot; that is pulling &quot;money away from human artists&quot; (Anna Nicolaou/Financial Times)</title>
-<link>https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3urarp3mi25</guid>
-<pubDate>Fri, 04 Dec 2026 21:46:03 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>India clarifies its rules for overseas investors&#x27; tax claims, after Tiger Global lost a Supreme Court case over the sale of its $1.6B Flipkart stake in January (Jagmeet Singh/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3upkucipn2f</guid>
-<pubDate>Fri, 04 Dec 2026 21:15:53 +0000</pubDate>
-<description>Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024" alt="" /></p><p>Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024" />
-</item>
-<item>
-<title>Nine Bitcoin Core developers say they are working to draft Bitcoin Improvement Proposals by the end of January to include a post-quantum signature scheme (Kyle Baird/The Block)</title>
-<link>https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3unvfpker25</guid>
-<pubDate>Fri, 04 Dec 2026 20:46:00 +0000</pubDate>
-<description>From www.theblock.co</description>
-<content:encoded><![CDATA[<p>From www.theblock.co</p>]]></content:encoded>
-</item>
-<item>
-<title>TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips in 2024 (CNBC)</title>
-<link>https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3unevzmdu2x</guid>
-<pubDate>Fri, 04 Dec 2026 20:36:46 +0000</pubDate>
-<description>President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&amp;w=1920&amp;h=1080" alt="" /></p><p>President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108564991-1796417525009-gettyimages-2308304197-aw1a9492_z355lnx4.jpeg?v=1796417569&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.F9A1.uDTis9Mj9gtK&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3un2nhf7g2r</guid>
-<pubDate>Fri, 04 Dec 2026 20:31:02 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Responding to OpenAI releasing its models&#x27; &quot;perplexity&quot;, Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing (Jared Kaplan/Anthropic)</title>
-<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3um7svyzr2t</guid>
-<pubDate>Fri, 04 Dec 2026 20:16:02 +0000</pubDate>
-<description>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png" alt="" /></p><p>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png" medium="image" />
-<media:thumbnail url="https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png" />
-</item>
-<item>
-<title>Internal memo: OpenAI plans to shift from user numbers to &quot;time-discounted revenue&quot; as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjQxMjE1MiwiZXhwIjoxNzk3MDE2OTUyLCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFODA3NUYyRkZGMjA0NUI2QTlEQzA5M0EyQTdEQTE4NiJ9.koR15TdIOISc4hHkIkmHhjaFKX0GrnKdaW6HOq-aE28</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ujz4jmmz2b</guid>
-<pubDate>Fri, 04 Dec 2026 19:36:29 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>An Anthropic co-founder says people overestimate Claude&#x27;s training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)</title>
-<link>https://x.com/sam_mccandlish/status/2128885908955160845</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3uidknaxr2b</guid>
-<pubDate>Fri, 04 Dec 2026 19:06:32 +0000</pubDate>
-<description>People tend to overestimate how much compute goes into training Anthropic’s models. Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many…</description>
-<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg" alt="" /></p><p>People tend to overestimate how much compute goes into training Anthropic’s models. Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many…</p>]]></content:encoded>
-<media:content url="https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg" medium="image" />
-<media:thumbnail url="https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_400x400.jpg" />
-</item>
-<item>
-<title>Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its &quot;largest capitulation day ever&quot;, with $4B in losses (Arjun Kharpal/CNBC)</title>
-<link>https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ugwdohlu24</guid>
-<pubDate>Fri, 04 Dec 2026 18:41:15 +0000</pubDate>
-<description>Bitcoin saw its &quot;largest capitulation day ever,&quot; on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&amp;w=1920&amp;h=1080" alt="" /></p><p>Bitcoin saw its &quot;largest capitulation day ever,&quot; on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>The Netherlands rejects Match Act concessions that let ASML service its machines already in China with a US license, saying it wants the bill &quot;off the table&quot; (Patrick Van Oosterom/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ugdwmxrl2t</guid>
-<pubDate>Fri, 04 Dec 2026 18:30:57 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>TikTok says it began removing migration content that broke its rules, after Senegal&#x27;s police said the app was used to promote deadly boat crossings to Europe (Reuters)</title>
-<link>https://www.reuters.com/business/media-telecom/tiktok-removes-some-migrant-boat-content-response-senegal-complaint-2026-12-04/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ug2ylqgn24</guid>
-<pubDate>Fri, 04 Dec 2026 18:25:57 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October (Gian Volpicelli/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ufswapnj2b</guid>
-<pubDate>Fri, 04 Dec 2026 18:21:26 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>F5 plans to acquire Israeli cybersecurity company Zenity for $750M in cash and $150M in stock; PitchBook: Zenity raised $185M and was valued at $500M in August (Assaf Gilead/Globes)</title>
-<link>https://en.globes.co.il/en/article-f5-to-acquire-israeli-cybersecurity-co-zenity-for-900m-1001566344</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ue53d5dg2b</guid>
-<pubDate>Fri, 04 Dec 2026 17:51:20 +0000</pubDate>
-<description>&amp;nbsp;</description>
-<content:encoded><![CDATA[<p><img src="https://res.cloudinary.com/globes/image/upload/t_800X392/v1744201667/Digital/16204/photos/Zenity_-_800x392_odjjqx.jpg" alt="" /></p><p>&amp;nbsp;</p>]]></content:encoded>
-<media:content url="https://res.cloudinary.com/globes/image/upload/t_800X392/v1744201667/Digital/16204/photos/Zenity_-_800x392_odjjqx.jpg" medium="image" />
-<media:thumbnail url="https://res.cloudinary.com/globes/image/upload/t_800X392/v1744201667/Digital/16204/photos/Zenity_-_800x392_odjjqx.jpg" />
-</item>
-<item>
-<title>Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (Rohan Goswami/Semafor)</title>
-<link>https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ubw2r2272n</guid>
-<pubDate>Fri, 04 Dec 2026 17:11:37 +0000</pubDate>
-<description>Nvidia’s advisers had still not finalized the filing as of late last night despite a Dec. 4 deadline to file with the Securities and Exchange Commission, according to people familiar with the matter.</description>
-<content:encoded><![CDATA[<p><img src="https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>Nvidia’s advisers had still not finalized the filing as of late last night despite a Dec. 4 deadline to file with the Securities and Exchange Commission, according to people familiar with the matter.</p>]]></content:encoded>
-<media:content url="https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" />
-<media:thumbnail url="https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
-</item>
-<item>
-<title>Investigation: VSTECS, a self-described Nvidia &quot;core strategic partner&quot; in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (Josh Boswell/CBS News)</title>
-<link>https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ubnk4i6w2f</guid>
-<pubDate>Fri, 04 Dec 2026 17:06:51 +0000</pubDate>
-<description>Nvidia &quot;core&quot; partner works with four blacklisted Chinese entities, a CBS News investigation reveals.</description>
-<content:encoded><![CDATA[<p><img src="https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg" alt="" /></p><p>Nvidia &quot;core&quot; partner works with four blacklisted Chinese entities, a CBS News investigation reveals.</p>]]></content:encoded>
-<media:content url="https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg" medium="image" />
-<media:thumbnail url="https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg" />
-</item>
-<item>
-<title>Alibaba launches Qwen4-35B-A3B, an open 35B-parameter multimodal model with 3B active parameters, saying it matches Qwen3.8-Flash-Next at ~1/3 the size (@alibaba_qwen)</title>
-<link>https://x.com/alibaba_qwen/status/2128672205282435077</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ubgvfmy624</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:08 +0000</pubDate>
-<description>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. - Enhanced agentic capabil…</description>
-<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/media/HYqQBgwa8AAy9KG?format=webp&amp;name=large" alt="" /></p><p>Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. - Enhanced agentic capabil…</p>]]></content:encoded>
-<media:content url="https://pbs.twimg.com/media/HYqQBgwa8AAy9KG?format=webp&amp;name=large" medium="image" />
-<media:thumbnail url="https://pbs.twimg.com/media/HYqQBgwa8AAy9KG?format=webp&amp;name=large" />
-</item>
-<item>
-<title>Sources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth (The Information)</title>
-<link>https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3u74bqmyx24</guid>
-<pubDate>Fri, 04 Dec 2026 16:21:24 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)</title>
-<link>https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3u5h3k42i24</guid>
-<pubDate>Fri, 04 Dec 2026 15:51:39 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Trump says he saw &quot;nothing criminal&quot; in Jensen Huang&#x27;s testimony and wants the hearings to end, but whether Huang stays as CEO is &quot;up largely to the senators&quot; (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3u36kstz42x</guid>
-<pubDate>Fri, 04 Dec 2026 15:11:06 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)</title>
-<link>https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tzj2w27g2n</guid>
-<pubDate>Fri, 04 Dec 2026 14:41:11 +0000</pubDate>
-<description>The principles are fairly philosophical, but acknowledge anxieties about AI.</description>
-<content:encoded><![CDATA[<p><img src="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" alt="" /></p><p>The principles are fairly philosophical, but acknowledge anxieties about AI.</p>]]></content:encoded>
-<media:content url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" medium="image" />
-<media:thumbnail url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/GettyImages-2307290337-scaled.jpg" />
-</item>
-<item>
-<title>Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates (Google)</title>
-<link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tyep6umt2f</guid>
-<pubDate>Fri, 04 Dec 2026 14:20:51 +0000</pubDate>
-<description>Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace t…</description>
-<content:encoded><![CDATA[<p><img src="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" alt="" /></p><p>Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace t…</p>]]></content:encoded>
-<media:content url="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" medium="image" />
-<media:thumbnail url="https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024" />
-</item>
-<item>
-<title>Sources: SK Hynix subsidiary Solidigm drops a plan to build a NAND flash memory chip factory in upstate New York; Gov. Kathy Hochul&#x27;s office confirms withdrawal (Reuters)</title>
-<link>https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3twfyooh52b</guid>
-<pubDate>Fri, 04 Dec 2026 13:45:47 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses (Reuters)</title>
-<link>https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tvl5dhro24</guid>
-<pubDate>Fri, 04 Dec 2026 13:30:45 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A profile of Kang Wei, a financier who repeatedly tested China&#x27;s securities laws; US officials say he had deeper ties to China&#x27;s MSS than his wife Alice Huang (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tvccbv2m2b</guid>
-<pubDate>Fri, 04 Dec 2026 13:25:49 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang&#x27;s credibility and could be impeached (Axios)</title>
-<link>https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ttzm36ew24</guid>
-<pubDate>Fri, 04 Dec 2026 13:03:03 +0000</pubDate>
-<description>From www.axios.com</description>
-<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand (Mauro Orru/Wall Street Journal)</title>
-<link>https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3ttduhchh2r</guid>
-<pubDate>Fri, 04 Dec 2026 12:50:54 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The US says it is &quot;concerned&quot; with the UK&#x27;s proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users (The Times)</title>
-<link>https://www.thetimes.com/uk/politics/article/andy-burnham-putin-weakened-bbc-licence-fee-38s7c9t3n</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tr4tdcds2f</guid>
-<pubDate>Fri, 04 Dec 2026 12:11:10 +0000</pubDate>
-<description>The president would oppose measures that ‘discriminate’ against US companies such as Netflix. It comes as the BBC’s director-general warned of a ‘spiral of decline’</description>
-<content:encoded><![CDATA[<p><img src="https://www.thetimes.com/imageserver/image/fd6292a3-a9d1-4ba0-b07a-d204796efbd9.jpg?strip=all&amp;format=webp&amp;crop=8256px%2C4644px%2C0px%2C430px&amp;resize=1200" alt="" /></p><p>The president would oppose measures that ‘discriminate’ against US companies such as Netflix. It comes as the BBC’s director-general warned of a ‘spiral of decline’</p>]]></content:encoded>
-<media:content url="https://www.thetimes.com/imageserver/image/fd6292a3-a9d1-4ba0-b07a-d204796efbd9.jpg?strip=all&amp;format=webp&amp;crop=8256px%2C4644px%2C0px%2C430px&amp;resize=1200" medium="image" />
-<media:thumbnail url="https://www.thetimes.com/imageserver/image/fd6292a3-a9d1-4ba0-b07a-d204796efbd9.jpg?strip=all&amp;format=webp&amp;crop=8256px%2C4644px%2C0px%2C430px&amp;resize=1200" />
-</item>
-<item>
-<title>Jensen Huang&#x27;s grilling from US lawmakers drew sympathy from China, where it is seen as politically motivated punishment for doing business with the country (Reuters)</title>
-<link>https://www.reuters.com/world/china/under-fire-washington-nvidias-huang-finds-sympathy-china-2026-12-04/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tnr3ptln24</guid>
-<pubDate>Fri, 04 Dec 2026 11:10:55 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Filing: NAND maker Kioxia says it plans to buy back up to ~$13.7B of shares to offset possible dilution from its forthcoming American depositary shares listing (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/japan-s-kioxia-to-buy-back-up-to-2-2-trillion-of-shares</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tncyleuz2n</guid>
-<pubDate>Fri, 04 Dec 2026 11:03:02 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more (Ina Fried/Axios)</title>
-<link>https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tm4e43ea25</guid>
-<pubDate>Fri, 04 Dec 2026 10:41:26 +0000</pubDate>
-<description>From www.axios.com</description>
-<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Filing: Elon Musk was the 2026 midterms&#x27; top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3tbj5dwg42r</guid>
-<pubDate>Fri, 04 Dec 2026 07:31:44 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)</title>
-<link>https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3t65zqao62f</guid>
-<pubDate>Fri, 04 Dec 2026 06:31:50 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Australia&#x27;s AirTrunk plans to invest ~$19B in new data centers in Japan, targeting ~900MW of additional compute capacity across Tokyo, Osaka, and regional Japan (Mayumi Negishi/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3t52gv23322</guid>
-<pubDate>Fri, 04 Dec 2026 06:11:55 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3t3mrlzgb2f</guid>
-<pubDate>Fri, 04 Dec 2026 05:46:23 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)</title>
-<link>https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?st=9beQqw</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3szau2b7q24</guid>
-<pubDate>Fri, 04 Dec 2026 05:03:56 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Jensen Huang held the Energy Department&#x27;s Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)</title>
-<link>https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n3swd7w3g62n</guid>
-<pubDate>Fri, 04 Dec 2026 04:11:34 +0000</pubDate>
-<description>Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him access to the nation’s nuclear secrets, and maintained a top-secret clearance as recently as March of this year when he was named to President Donald Trump’s Council of Advisors on Science and Technology, according to multiple sources familiar with the matter.</description>
-<content:encoded><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2307483624.jpg?c=16x9&amp;q=w_800,c_fill" alt="" /></p><p>Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him access to the nation’s nuclear secrets, and maintained a top-secret clearance as recently as March of this year when he was named to President Donald Trump’s Council of Advisors on Science and Technology, according to multiple sources familiar with the matter.</p>]]></content:encoded>
-<media:content url="https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2307483624.jpg?c=16x9&amp;q=w_800,c_fill" medium="image" />
-<media:thumbnail url="https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2307483624.jpg?c=16x9&amp;q=w_800,c_fill" />
 </item>
 </channel>
 </rss>
