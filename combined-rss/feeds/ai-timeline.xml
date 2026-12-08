@@ -5,8 +5,22 @@
 <link>https://mail.bycloud.ai/</link>
 <description>The AI Timeline by bycloud with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 08:25:52 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 20:43:47 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/ai-timeline.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Platonic JEPA: Multimodal AI Without Multimodal Training</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ba2afa31bdff28968a90.html</link>
+<guid isPermaLink="false">combined:2dda66d479e0898fe78efcedc1fb88066d233178</guid>
+<pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
+<source url="https://mail.bycloud.ai/">The AI Timeline</source>
+<category>The AI Timeline</category>
+<atom:link href="https://mail.bycloud.ai/p/platonic-jepa-multimodal-ai-without-multimodal-training" rel="related" type="text/html" />
+<description>Plus more about End-to-End LeVJEPA Pretraining, Mixture of Looped Modalities, and Freehand</description>
+<content:encoded><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" alt="" /></p><p>Plus more about End-to-End LeVJEPA Pretraining, Mixture of Looped Modalities, and Freehand</p><p><a href="https://mail.bycloud.ai/p/platonic-jepa-multimodal-ai-without-multimodal-training">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" />
+<enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Mixture-of-Loops Transformer: Loop More, Compute Less</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e962a8296935d8441421.html</link>
@@ -244,20 +258,6 @@
 <media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" />
 <enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Explorative Modeling: Third Pre-training Axis?</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/54889794c929df2a3968.html</link>
-<guid isPermaLink="false">combined:8ac3f267bf70e6c6ca12a36a0a3631ae096a7ca3</guid>
-<pubDate>Tue, 04 Aug 2026 18:41:00 +0000</pubDate>
-<source url="https://mail.bycloud.ai/">The AI Timeline</source>
-<category>The AI Timeline</category>
-<atom:link href="https://mail.bycloud.ai/p/explorative-modeling-third-pre-training-axis" rel="related" type="text/html" />
-<description>Plus more about Memory Foundation Model, Weak-to-Strong OPD, and LeRoPE</description>
-<content:encoded><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/8663bd22-43ab-4566-b290-eaf78da11896/issue_119.jpg?t=1785866114" alt="" /></p><p>Plus more about Memory Foundation Model, Weak-to-Strong OPD, and LeRoPE</p><p><a href="https://mail.bycloud.ai/p/explorative-modeling-third-pre-training-axis">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/8663bd22-43ab-4566-b290-eaf78da11896/issue_119.jpg?t=1785866114" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/8663bd22-43ab-4566-b290-eaf78da11896/issue_119.jpg?t=1785866114" />
-<enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/8663bd22-43ab-4566-b290-eaf78da11896/issue_119.jpg?t=1785866114" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>AI Research Roundup: Diffusion Duality &amp; Text Generation Insights</title>
