@@ -5,8 +5,312 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 18:02:26 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:33:11 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn&#x27;t reliably remove them (Anthropic)</title>
+<link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4cebj66tp2t</guid>
+<pubDate>Thu, 10 Dec 2026 07:31:05 +0000</pubDate>
+<description>We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.</description>
+<content:encoded><![CDATA[<p><img src="https://alignment.anthropic.com/2026/pretraining-misalignment/og.png" alt="" /></p><p>We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.</p>]]></content:encoded>
+<media:content url="https://alignment.anthropic.com/2026/pretraining-misalignment/og.png" medium="image" />
+<media:thumbnail url="https://alignment.anthropic.com/2026/pretraining-misalignment/og.png" />
+</item>
+<item>
+<title>Nvidia&#x27;s stock rally after Jensen Huang&#x27;s reinstatement was driven by Trump&#x27;s backing rather than Huang&#x27;s return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)</title>
+<link>https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ccupqyox2r</guid>
+<pubDate>Thu, 10 Dec 2026 07:06:02 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating (Harsh Upadhyay/Entrackr)</title>
+<link>https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4cbzv6eb222</guid>
+<pubDate>Thu, 10 Dec 2026 06:51:02 +0000</pubDate>
+<description>The latest funding comes eight months after Oolka raised $14 million in a Series A round led by Accel in April 2026. Existing investors Lightspeed and Z47 also participated in the round.</description>
+<content:encoded><![CDATA[<p><img src="https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/09/24/oolka-2025-09-24-16-42-37.png" alt="" /></p><p>The latest funding comes eight months after Oolka raised $14 million in a Series A round led by Accel in April 2026. Existing investors Lightspeed and Z47 also participated in the round.</p>]]></content:encoded>
+<media:content url="https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/09/24/oolka-2025-09-24-16-42-37.png" medium="image" />
+<media:thumbnail url="https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/09/24/oolka-2025-09-24-16-42-37.png" />
+</item>
+<item>
+<title>EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times)</title>
+<link>https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c7sw3nzt2t</guid>
+<pubDate>Thu, 10 Dec 2026 06:11:20 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon&#x27;s hiring of delivery workers in the city (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c6ys3n3x2f</guid>
+<pubDate>Thu, 10 Dec 2026 05:56:43 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia (Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?st=dsy71p&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c6pen6iz2n</guid>
+<pubDate>Thu, 10 Dec 2026 05:51:27 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Auterion, which develops software and avionics for autonomous systems including drone swarms, raised $150M led by Valor Equity Partners at a $1.75B valuation (Sylvia Pfeifer/Financial Times)</title>
+<link>https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c663sip72b</guid>
+<pubDate>Thu, 10 Dec 2026 05:41:48 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Australian eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban (Angus Whitley/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c4iooccy2f</guid>
+<pubDate>Thu, 10 Dec 2026 05:11:56 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products (Jared Perlo/NBC News)</title>
+<link>https://www.nbcnews.com/tech/tech-news/ai-toys-mattel-openai-sale-buy-rcna613479</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c3naub7t25</guid>
+<pubDate>Thu, 10 Dec 2026 04:56:35 +0000</pubDate>
+<description>The Barbie and Hot Wheels maker had planned to unveil its first AI-powered product by the end of 2025. Meanwhile, major retailers are restricting sales of AI toys amid concerns.</description>
+<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-mattel-mn-1307-705279.jpg" alt="" /></p><p>The Barbie and Hot Wheels maker had planned to unveil its first AI-powered product by the end of 2025. Meanwhile, major retailers are restricting sales of AI toys amid concerns.</p>]]></content:encoded>
+<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-mattel-mn-1307-705279.jpg" medium="image" />
+<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-mattel-mn-1307-705279.jpg" />
+</item>
+<item>
+<title>An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query (Molly Taft/Wired)</title>
+<link>https://www.wired.com/story/openai-power-users-water-and-energy-use/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c3enkncp2b</guid>
+<pubDate>Thu, 10 Dec 2026 04:51:46 +0000</pubDate>
+<description>A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.</description>
+<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b18168cfb467321a63eb98b/191:100/w_1280,c_limit/120826-OpenAI%20Water%20Usage.jpg" alt="" /></p><p>A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.</p>]]></content:encoded>
+<media:content url="https://media.wired.com/photos/6b18168cfb467321a63eb98b/191:100/w_1280,c_limit/120826-OpenAI%20Water%20Usage.jpg" medium="image" />
+<media:thumbnail url="https://media.wired.com/photos/6b18168cfb467321a63eb98b/191:100/w_1280,c_limit/120826-OpenAI%20Water%20Usage.jpg" />
+</item>
+<item>
+<title>Researchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress: 1,500+ servers at 1,400+ orgs have been impacted (David Jones/Cybersecurity Dive)</title>
+<link>https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c2s7x5fz2b</guid>
+<pubDate>Thu, 10 Dec 2026 04:41:28 +0000</pubDate>
+<description>From www.cybersecuritydive.com</description>
+<content:encoded><![CDATA[<p>From www.cybersecuritydive.com</p>]]></content:encoded>
+</item>
+<item>
+<title>NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their combined stake to 19.9% (Keira Wright/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4c2a6qksf2b</guid>
+<pubDate>Thu, 10 Dec 2026 04:31:23 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>World Mechanics, an AI lab and public benefit corporation focused on interpretability for physical AI models, launches with a $30M pre-seed led by a16z (Tim Fernholz/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bzeyakey2r</guid>
+<pubDate>Thu, 10 Dec 2026 04:16:10 +0000</pubDate>
+<description>A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800" alt="" /></p><p>A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800" />
+</item>
+<item>
+<title>Xage, which provides identity security in critical environments, raised a $65M Series C led by GI Partners with participation from Piva, SAIC, Aramco, and more (Chris Metinko/Axios)</title>
+<link>https://www.axios.com/pro/enterprise-software-deals/2026/12/09/xage-security-identity-funding</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bytu5k632f</guid>
+<pubDate>Thu, 10 Dec 2026 04:06:35 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university (Gretchen Morgenson/NBC News)</title>
+<link>https://www.nbcnews.com/tech/security/super-micro-fired-employee-flagged-china-chip-deal-lawsuit-alleges-rcna613480</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bybjoq342f</guid>
+<pubDate>Thu, 10 Dec 2026 03:56:20 +0000</pubDate>
+<description>A former sales director says he warned executives in 2023 that a deal with a Chinese university could violate export controls.</description>
+<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-nvidia-supermicro-vl-1034a-c2f3a2.jpg" alt="" /></p><p>A former sales director says he warned executives in 2023 that a deal with a Chinese university could violate export controls.</p>]]></content:encoded>
+<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-nvidia-supermicro-vl-1034a-c2f3a2.jpg" medium="image" />
+<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-nvidia-supermicro-vl-1034a-c2f3a2.jpg" />
+</item>
+<item>
+<title>10-Q: Nvidia faces three class-action lawsuits and five shareholder lawsuits filed in the last month over Jensen Huang, Megaspeed, and its public disclosures (Ayah Ali-Ahmad/The Washington Sun)</title>
+<link>https://www.washingtonsun.com/influence/nvidia-jensen-huang-pay-securities-disclosure-report-federal-scrutiny</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bwdkqxki2f</guid>
+<pubDate>Thu, 10 Dec 2026 03:21:41 +0000</pubDate>
+<description>The company’s delayed quarterly report also discloses a grand jury subpoena over Megaspeed and a review of its security clearance reporting.</description>
+<content:encoded><![CDATA[<p><img src="https://static.washingtonsun.com/dims4/default/b84faf1/2147483647/strip/true/crop/5842x3286+0+304/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F56%2F86ca309346ce98d7561335caf869%2Fap26294359032955.jpg" alt="" /></p><p>The company’s delayed quarterly report also discloses a grand jury subpoena over Megaspeed and a review of its security clearance reporting.</p>]]></content:encoded>
+<media:content url="https://static.washingtonsun.com/dims4/default/b84faf1/2147483647/strip/true/crop/5842x3286+0+304/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F56%2F86ca309346ce98d7561335caf869%2Fap26294359032955.jpg" medium="image" />
+<media:thumbnail url="https://static.washingtonsun.com/dims4/default/b84faf1/2147483647/strip/true/crop/5842x3286+0+304/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F56%2F86ca309346ce98d7561335caf869%2Fap26294359032955.jpg" />
+</item>
+<item>
+<title>Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise (Ivan Mehta/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bvzxyoz22u</guid>
+<pubDate>Thu, 10 Dec 2026 03:16:20 +0000</pubDate>
+<description>Anthropic is also releasing a curated page of public artifacts.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675" alt="" /></p><p>Anthropic is also releasing a curated page of public artifacts.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675" />
+</item>
+<item>
+<title>A US official says 17+ states&#x27; unemployment sites have been hit by AI-enabled attacks since December 4, with at least seven states taking their portals offline (Geoff Mulvihill/Associated Press)</title>
+<link>https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bvcgnnih2t</guid>
+<pubDate>Thu, 10 Dec 2026 03:03:10 +0000</pubDate>
+<description>From apnews.com</description>
+<content:encoded><![CDATA[<p>From apnews.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Senator Josh Hawley introduces legislation imposing a one-year moratorium on data center construction, the first one introduced by a Republican senator (Amanda Silberling/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4buebx2cn2f</guid>
+<pubDate>Thu, 10 Dec 2026 02:46:18 +0000</pubDate>
+<description>Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" alt="" /></p><p>Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800" />
+</item>
+<item>
+<title>AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued at $2.75B last year (Stephen Council/Business Insider)</title>
+<link>https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4brl4ut5l2f</guid>
+<pubDate>Thu, 10 Dec 2026 01:56:26 +0000</pubDate>
+<description>Magic CEO Eric Steinberger shares why he cut staff, turned down a $10 billion valuation, and shifted resources to AI safety research.</description>
+<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b19dffbefeedefff8b7b31f?width=1200&amp;format=jpeg" alt="" /></p><p>Magic CEO Eric Steinberger shares why he cut staff, turned down a $10 billion valuation, and shifted resources to AI safety research.</p>]]></content:encoded>
+<media:content url="https://i.insider.com/6b19dffbefeedefff8b7b31f?width=1200&amp;format=jpeg" medium="image" />
+<media:thumbnail url="https://i.insider.com/6b19dffbefeedefff8b7b31f?width=1200&amp;format=jpeg" />
+</item>
+<item>
+<title>10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines &quot;could be material&quot; (Wired)</title>
+<link>https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bok4bw2w24</guid>
+<pubDate>Thu, 10 Dec 2026 01:02:11 +0000</pubDate>
+<description>In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.</description>
+<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/191:100/w_1280,c_limit/NVIDIA-10Q-Business-2307458941.jpg" alt="" /></p><p>In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.</p>]]></content:encoded>
+<media:content url="https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/191:100/w_1280,c_limit/NVIDIA-10Q-Business-2307458941.jpg" medium="image" />
+<media:thumbnail url="https://media.wired.com/photos/6b183ffc8e1b198b706e2a12/191:100/w_1280,c_limit/NVIDIA-10Q-Business-2307458941.jpg" />
+</item>
+<item>
+<title>Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing (Brody Ford/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bnno4fwj2f</guid>
+<pubDate>Thu, 10 Dec 2026 00:46:17 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI details new ChatGPT interventions to help prevent violence-related harm, including in-chat warnings, ending conversations, and restricting account access (Ashley Capoot/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bl767iqn2f</guid>
+<pubDate>Thu, 10 Dec 2026 00:02:23 +0000</pubDate>
+<description>OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108554212-1795015099350-gettyimages-2305717997-6k4a2900_7io3qdr0.jpeg?v=1796851594&amp;w=1920&amp;h=1080" alt="" /></p><p>OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108554212-1795015099350-gettyimages-2305717997-6k4a2900_7io3qdr0.jpeg?v=1796851594&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108554212-1795015099350-gettyimages-2305717997-6k4a2900_7io3qdr0.jpeg?v=1796851594&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>OpenAI says it&#x27;s testing, with a small group, the ability for its Dots agents to place outbound phone calls on users&#x27; behalf; the agents disclose they&#x27;re AI (Natalie Lung/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bjh7ay4c2f</guid>
+<pubDate>Wed, 09 Dec 2026 23:31:05 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Adobe reports Q4 revenue up 11% YoY to $6.87B, vs. $6.83B est., adjusted EPS above est., and forecasts FY 2027 revenue below est.; ADBE drops 5%+ after hours (Brody Ford/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bivdoyog2f</guid>
+<pubDate>Wed, 09 Dec 2026 23:21:05 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Nvidia 8-K: Jensen Huang&#x27;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint (Russell Brandom/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bg3ueaxg22</guid>
+<pubDate>Wed, 09 Dec 2026 22:31:03 +0000</pubDate>
+<description>In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang&#x27;s salary would be reduced to $1 through the end of the fiscal year.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800" alt="" /></p><p>In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang&#x27;s salary would be reduced to $1 through the end of the fiscal year.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800" />
+</item>
+<item>
+<title>10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang&#x27;s relationships, and board decisions (Kif Leswing/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bfxnearc2n</guid>
+<pubDate>Wed, 09 Dec 2026 22:28:41 +0000</pubDate>
+<description>The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796859056&amp;w=1920&amp;h=1080" alt="" /></p><p>The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796859056&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796859056&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>Nvidia files its 10-Q before the SEC&#x27;s final deadline, days after saying it would miss the initial one and citing &quot;material weaknesses&quot; in reporting safeguards (Nicola M White/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4belplwvb2u</guid>
+<pubDate>Wed, 09 Dec 2026 22:04:07 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates (Ari Levy/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bdlfvbc72u</guid>
+<pubDate>Wed, 09 Dec 2026 21:46:03 +0000</pubDate>
+<description>Broadcom&#x27;s earnings report lands as AI buildout concerns continue to spark an extended selloff.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&amp;w=1920&amp;h=1080" alt="" /></p><p>Broadcom&#x27;s earnings report lands as AI buildout concerns continue to spark an extended selloff.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads (Aisha Malik/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4bc6r2l4y2b</guid>
+<pubDate>Wed, 09 Dec 2026 21:21:05 +0000</pubDate>
+<description>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800" alt="" /></p><p>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800" />
+</item>
+<item>
+<title>Sources: at a December 2 briefing, Anthropic said cracking ECC would cost hundreds of millions to billions and China was likely close to finding ECC weaknesses (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html?unlocked_article_code=1.WlE.U8Pv.dECK0Hid2bbL&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4baj2dzr62r</guid>
+<pubDate>Wed, 09 Dec 2026 20:51:03 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Tencent will invest €448M in Ubisoft, mostly in Vantage Studios at a €3.8B pre-money valuation, as Ubisoft must repay €675M to its creditors in November 2027 (Benoit Berthelot/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4b3r7e6if2n</guid>
+<pubDate>Wed, 09 Dec 2026 19:26:08 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access (Upmanyu Trivedi/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4b37dkhvu2r</guid>
+<pubDate>Wed, 09 Dec 2026 19:16:08 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Anduril has been selected to build autonomous &quot;wingman&quot; drones for the British Army&#x27;s Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)</title>
+<link>https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4b2ftqjmp2f</guid>
+<pubDate>Wed, 09 Dec 2026 19:01:53 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst (Jagmeet Singh/TechCrunch)</title>
 <link>https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/</link>
@@ -52,18 +356,16 @@
 <link>https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4aurl7z7t2f</guid>
 <pubDate>Wed, 09 Dec 2026 17:21:04 +0000</pubDate>
-<description>Existing Odoo investors General Atlantic and Summit Partners are investing in the secondary share sale.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.tech.eu/uploads/2026/12/smart-1-804.jpg" alt="" /></p><p>Existing Odoo investors General Atlantic and Summit Partners are investing in the secondary share sale.</p>]]></content:encoded>
-<media:content url="https://cdn.tech.eu/uploads/2026/12/smart-1-804.jpg" medium="image" />
-<media:thumbnail url="https://cdn.tech.eu/uploads/2026/12/smart-1-804.jpg" />
+<description>From tech.eu</description>
+<content:encoded><![CDATA[<p>From tech.eu</p>]]></content:encoded>
 </item>
 <item>
 <title>Miami-based Karta, which offers US-issued credit cards to foreigners with assets in the US, raised a $50M Series B led by Norwest (Ram Iyer/TechCrunch)</title>
 <link>https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4au7r7p3p2b</guid>
 <pubDate>Wed, 09 Dec 2026 17:11:07 +0000</pubDate>
-<description>The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Freddy-Juez-and-Orlando-Espinoza.jpg?resize=900,1200" alt="" /></p><p>The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.</p>]]></content:encoded>
+<description>The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Freddy-Juez-and-Orlando-Espinoza.jpg?resize=900,1200" alt="" /></p><p>The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.</p>]]></content:encoded>
 <media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Freddy-Juez-and-Orlando-Espinoza.jpg?resize=900,1200" medium="image" />
 <media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Freddy-Juez-and-Orlando-Espinoza.jpg?resize=900,1200" />
 </item>
@@ -194,10 +496,10 @@
 <link>https://www.bbc.com/news/articles/c64gn0jqnp09o</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4abj6o2of2r</guid>
 <pubDate>Wed, 09 Dec 2026 11:36:21 +0000</pubDate>
-<description>The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.</description>
-<content:encoded><![CDATA[<p><img src="https://ichef.bbci.co.uk/news/1024/branded_news/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg" alt="" /></p><p>The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.</p>]]></content:encoded>
-<media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg" medium="image" />
-<media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg" />
+<description>More children reported using eight out of ten platforms than they did before the ban came into effect.</description>
+<content:encoded><![CDATA[<p><img src="https://ichef.bbci.co.uk/news/1024/branded_news/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg" alt="" /></p><p>More children reported using eight out of ten platforms than they did before the ban came into effect.</p>]]></content:encoded>
+<media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg" medium="image" />
+<media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg" />
 </item>
 <item>
 <title>The EU General Court rules against Meta in its challenge to a privacy order that barred it from using some user data to target Facebook and Instagram ads (Samuel Stolton/Bloomberg)</title>
@@ -590,320 +892,6 @@
 <content:encoded><![CDATA[<p><img src="https://variety.com/wp-content/uploads/2026/12/GettyImages-2275514660.jpg?w=1000&amp;h=563&amp;crop=1" alt="" /></p><p>YouTube CEO Neal Mohan urges lawmakers to extend production tax incentive programs to help digital-first media entrepreneurs, in a guest column.</p>]]></content:encoded>
 <media:content url="https://variety.com/wp-content/uploads/2026/12/GettyImages-2275514660.jpg?w=1000&amp;h=563&amp;crop=1" medium="image" />
 <media:thumbnail url="https://variety.com/wp-content/uploads/2026/12/GettyImages-2275514660.jpg?w=1000&amp;h=563&amp;crop=1" />
-</item>
-<item>
-<title>The Department of Labor finalizes a rule allowing crypto to be added among other new alternative investments to existing employer-provided 401(k) options (Jesse Hamilton/CoinDesk)</title>
-<link>https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46kpzi44u24</guid>
-<pubDate>Tue, 08 Dec 2026 19:15:55 +0000</pubDate>
-<description>From www.coindesk.com</description>
-<content:encoded><![CDATA[<p>From www.coindesk.com</p>]]></content:encoded>
-</item>
-<item>
-<title>State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)</title>
-<link>https://openrouter.ai/state-of-ai/2026</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46kh36yu224</guid>
-<pubDate>Tue, 08 Dec 2026 19:10:55 +0000</pubDate>
-<description>A study of 3.1 quadrillion tokens</description>
-<content:encoded><![CDATA[<p><img src="https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2" alt="" /></p><p>A study of 3.1 quadrillion tokens</p>]]></content:encoded>
-<media:content url="https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2" medium="image" />
-<media:thumbnail url="https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2" />
-</item>
-<item>
-<title>Reddit expands age prediction to the US and &quot;most other countries&quot;, restricting users it estimates are 13 to 17, after EU, UK, Australia, and Brazil rollouts (Stevie Bonifield/The Verge)</title>
-<link>https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46jwqtlog2f</guid>
-<pubDate>Tue, 08 Dec 2026 19:01:47 +0000</pubDate>
-<description>Parental controls coming soon.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Parental controls coming soon.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>Vevo will wind down after 17 years, moving sales and video operations to co-owners UMG and Sony Music through Q1 2027; artists&#x27; videos will stay on YouTube (Murray Stassen/Music Business Worldwide)</title>
-<link>https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46j2kc6ye2t</guid>
-<pubDate>Tue, 08 Dec 2026 18:46:01 +0000</pubDate>
-<description>Online estimates suggest Vevo has somewhere in the region of 400 staff.</description>
-<content:encoded><![CDATA[<p><img src="https://www.musicbusinessworldwide.com/files/2026/12/Screenshot-2026-12-08-at-17.26.52.jpg" alt="" /></p><p>Online estimates suggest Vevo has somewhere in the region of 400 staff.</p>]]></content:encoded>
-<media:content url="https://www.musicbusinessworldwide.com/files/2026/12/Screenshot-2026-12-08-at-17.26.52.jpg" medium="image" />
-<media:thumbnail url="https://www.musicbusinessworldwide.com/files/2026/12/Screenshot-2026-12-08-at-17.26.52.jpg" />
-</item>
-<item>
-<title>Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Series B at $460M (Kurt Schlosser/GeekWire)</title>
-<link>https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46irgisd42f</guid>
-<pubDate>Tue, 08 Dec 2026 18:40:55 +0000</pubDate>
-<description>The Seattle-based UW spinout, whose self-driving vehicles are used by the Army and Marine Corps, plans to more than double its output.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg" alt="" /></p><p>The Seattle-based UW spinout, whose self-driving vehicles are used by the Army and Marine Corps, plans to more than double its output.</p>]]></content:encoded>
-<media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg" medium="image" />
-<media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg" />
-</item>
-<item>
-<title>Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva&#x27;s AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46iihjtrw24</guid>
-<pubDate>Tue, 08 Dec 2026 18:35:54 +0000</pubDate>
-<description>Canva is hoping to attract more users with its Cora assistant after growth slowdown</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675" alt="" /></p><p>Canva is hoping to attract more users with its Cora assistant after growth slowdown</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675" />
-</item>
-<item>
-<title>Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security (Claude)</title>
-<link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46hl65crk25</guid>
-<pubDate>Tue, 08 Dec 2026 18:19:31 +0000</pubDate>
-<description>We&#x27;re expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" alt="" /></p><p>We&#x27;re expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" medium="image" />
-<media:thumbnail url="https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&amp;h=1260&amp;fit=crop" />
-</item>
-<item>
-<title>NSA says it is working with AI labs to fend off foreign intelligence services &quot;actively targeting&quot; them, denies reports it asked labs to pause cryptography work (Financial Times)</title>
-<link>https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46gb23bjc2f</guid>
-<pubDate>Tue, 08 Dec 2026 17:55:58 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Formal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z (Julie Bort/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46f5fgxxl2f</guid>
-<pubDate>Tue, 08 Dec 2026 17:36:02 +0000</pubDate>
-<description>Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818" alt="" /></p><p>Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818" />
-</item>
-<item>
-<title>Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via its API as Nano Banana 2.1 (David Gewirtz/ZDNET)</title>
-<link>https://www.zdnet.com/innovation/google-nano-banana-3-release/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46eerw6en2f</guid>
-<pubDate>Tue, 08 Dec 2026 17:22:16 +0000</pubDate>
-<description>Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.</description>
-<content:encoded><![CDATA[<p><img src="https://www.zdnet.com/wp-content/uploads/sites/3/MOVE-ITEM.png" alt="" /></p><p>Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.</p>]]></content:encoded>
-<media:content url="https://www.zdnet.com/wp-content/uploads/sites/3/MOVE-ITEM.png" medium="image" />
-<media:thumbnail url="https://www.zdnet.com/wp-content/uploads/sites/3/MOVE-ITEM.png" />
-</item>
-<item>
-<title>The UK AISI says Kimi K3.1 Pro matches Claude Mythos 5 on three new cyber ranges, the first time an open-weight model hit this level of offensive capability (AI Security Institute)</title>
-<link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46dzkiyno2n</guid>
-<pubDate>Tue, 08 Dec 2026 17:15:59 +0000</pubDate>
-<description>Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png" alt="" /></p><p>Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.</p>]]></content:encoded>
-<media:content url="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png" medium="image" />
-<media:thumbnail url="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png" />
-</item>
-<item>
-<title>Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once (Google)</title>
-<link>https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46dmi64cs2b</guid>
-<pubDate>Tue, 08 Dec 2026 17:08:40 +0000</pubDate>
-<description>Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.</description>
-<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.width-1300.png" alt="" /></p><p>Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.</p>]]></content:encoded>
-<media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.width-1300.png" medium="image" />
-<media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.width-1300.png" />
-</item>
-<item>
-<title>Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M (Mike Wheatley/SiliconANGLE)</title>
-<link>https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46cvvwppq2f</guid>
-<pubDate>Tue, 08 Dec 2026 16:56:03 +0000</pubDate>
-<description>Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed - SiliconANGLE</description>
-<content:encoded><![CDATA[<p><img src="https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-06-09-52-41-800x520.png" alt="" /></p><p>Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed - SiliconANGLE</p>]]></content:encoded>
-<media:content url="https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-06-09-52-41-800x520.png" medium="image" />
-<media:thumbnail url="https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-06-09-52-41-800x520.png" />
-</item>
-<item>
-<title>Nothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year (Igor Bonifacic/Engadget)</title>
-<link>https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46cdtmqsg2u</guid>
-<pubDate>Tue, 08 Dec 2026 16:45:57 +0000</pubDate>
-<description>Nothing will also offer subscription bundles with additional minutes.</description>
-<content:encoded><![CDATA[<p><img src="https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg" alt="" /></p><p>Nothing will also offer subscription bundles with additional minutes.</p>]]></content:encoded>
-<media:content url="https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg" medium="image" />
-<media:thumbnail url="https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg" />
-</item>
-<item>
-<title>Unsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecution alleging $2.5B in Nvidia-powered servers were diverted to China on Megaspeed&#x27;s behalf (Associated Press)</title>
-<link>https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46c2wl2yn2x</guid>
-<pubDate>Tue, 08 Dec 2026 16:40:58 +0000</pubDate>
-<description>From apnews.com</description>
-<content:encoded><![CDATA[<p>From apnews.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0 (Meta AI Research)</title>
-<link>https://research.meta.ai/blog/muse-ember-1-1</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n46azc2y4a2x</guid>
-<pubDate>Tue, 08 Dec 2026 16:22:09 +0000</pubDate>
-<description>Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work</description>
-<content:encoded><![CDATA[<p><img src="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" alt="" /></p><p>Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work</p>]]></content:encoded>
-<media:content url="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" medium="image" />
-<media:thumbnail url="https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg" />
-</item>
-<item>
-<title>Israel-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its total funding to ~$40M (Meir Orbach/CTech)</title>
-<link>https://www.calcalistech.com/ctechnews/article/r1x50drgql</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n467vrjofr2f</guid>
-<pubDate>Tue, 08 Dec 2026 16:02:17 +0000</pubDate>
-<description>The Israeli company uses computer vision and artificial intelligence to identify swimmers at risk and alert pool operators in real time. The new funding will support expansion in the U.S. and other markets, as the company seeks to grow beyond its existing network of 1,500 pools.</description>
-<content:encoded><![CDATA[<p><img src="https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/SkPPerBx7l/SkPPerBx7l_0_0_2844_1601_0_large.jpg" alt="" /></p><p>The Israeli company uses computer vision and artificial intelligence to identify swimmers at risk and alert pool operators in real time. The new funding will support expansion in the U.S. and other markets, as the company seeks to grow beyond its existing network of 1,500 pools.</p>]]></content:encoded>
-<media:content url="https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/SkPPerBx7l/SkPPerBx7l_0_0_2844_1601_0_large.jpg" medium="image" />
-<media:thumbnail url="https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/08/SkPPerBx7l/SkPPerBx7l_0_0_2844_1601_0_large.jpg" />
-</item>
-<item>
-<title>Sources: Blackstone and Coatue passed on investing in Lambda&#x27;s pre-IPO round, which the WSJ reported in October they would lead at a $14.5B pre-money valuation (Dakin Campbell/The Information)</title>
-<link>https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n466plgajx2n</guid>
-<pubDate>Tue, 08 Dec 2026 15:40:56 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Epana, which uses AI and proprietary data to search for &quot;durable remissions&quot; for autoimmune and inflammatory conditions, raised a $118M Series A (Brian Gormley/Wall Street Journal)</title>
-<link>https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n465d6jf7b2t</guid>
-<pubDate>Tue, 08 Dec 2026 15:16:06 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>US officials: multiple current and former Megaspeed execs besides Alice Huang maintained contact with China&#x27;s MSS, and some may have been working as its assets (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?unlocked_article_code=1.WVE.zu88.KfFj0ktxvlkT&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n464swgyfj2f</guid>
-<pubDate>Tue, 08 Dec 2026 15:07:00 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Inco AI, which runs customers&#x27; AI workloads on its servers and optimizes them as a service, processing 4T tokens per day, raised a $45M seed (Ram Iyer/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n463xsk6342t</guid>
-<pubDate>Tue, 08 Dec 2026 14:51:50 +0000</pubDate>
-<description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it&#x27;s betting that its hard-earned engineering know-how will keep it ahead.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800" alt="" /></p><p>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it&#x27;s betting that its hard-earned engineering know-how will keep it ahead.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800" />
-</item>
-<item>
-<title>Amazon expands same-day fresh grocery delivery to 3,000+ US cities and towns, with one- and three-hour windows in select areas, to better compete with Walmart (Connor Hart/Wall Street Journal)</title>
-<link>https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?st=6kG14s&amp;reflink=desktopwebshare_permalink</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n463n4757d24</guid>
-<pubDate>Tue, 08 Dec 2026 14:45:51 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Amazon is favored over Google and OpenAI to build the UK&#x27;s largest data center, in Teesside with 1.4GW by 2029, after Anthropic exited exclusive talks (Robert Peston/ITV News)</title>
-<link>https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n462sbcxen2t</guid>
-<pubDate>Tue, 08 Dec 2026 14:30:51 +0000</pubDate>
-<description>From www.itv.com</description>
-<content:encoded><![CDATA[<p>From www.itv.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Amazon signs a multiyear deal with Twitch&#x27;s top streamer Kai Cenat, covering livestreams, ad sales, Prime Video titles, an Amazon MGM first-look deal, and more (Todd Spangler/Variety)</title>
-<link>https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n462jgq6yj25</guid>
-<pubDate>Tue, 08 Dec 2026 14:25:54 +0000</pubDate>
-<description>Amazon landed a multiyear agreement with Kai Cenat, who ranks as Twitch’s No. 1 most-followed streamer, spanning exclusive Twitch livestreams, Prime Video series and more.</description>
-<content:encoded><![CDATA[<p><img src="https://variety.com/wp-content/uploads/2026/12/Kai-Cenat.jpg?w=1000&amp;h=563&amp;crop=1" alt="" /></p><p>Amazon landed a multiyear agreement with Kai Cenat, who ranks as Twitch’s No. 1 most-followed streamer, spanning exclusive Twitch livestreams, Prime Video series and more.</p>]]></content:encoded>
-<media:content url="https://variety.com/wp-content/uploads/2026/12/Kai-Cenat.jpg?w=1000&amp;h=563&amp;crop=1" medium="image" />
-<media:thumbnail url="https://variety.com/wp-content/uploads/2026/12/Kai-Cenat.jpg?w=1000&amp;h=563&amp;crop=1" />
-</item>
-<item>
-<title>Roblox rolls out Build, its mobile AI game creation tool, in the US for age-verified players aged 9+; 1.3M+ players have used it to publish 300K+ games so far (Jay Peters/The Verge)</title>
-<link>https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n462cn7qsl2b</guid>
-<pubDate>Tue, 08 Dec 2026 14:22:06 +0000</pubDate>
-<description>A global rollout is coming in 2027.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>A global rollout is coming in 2027.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>Atom Computing, which is developing fault-tolerant, neutral-atom quantum systems, raised $355M at a $5.9B post-money valuation, after a $100M Series C in June (Harshita Mary Varghese/Reuters)</title>
-<link>https://www.reuters.com/technology/quantum-computing-firm-atom-valued-6-billion-latest-funding-round-2026-12-08/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45uwgvtvn2f</guid>
-<pubDate>Tue, 08 Dec 2026 12:45:48 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Microsoft urges Congress to pass AI laws in H1 2027: government power to halt frontier AI releases, limits on &quot;dangerous&quot; capabilities like RSI, KYC, and more (Brad Smith/Microsoft)</title>
-<link>https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45ug636if2u</guid>
-<pubDate>Tue, 08 Dec 2026 12:36:42 +0000</pubDate>
-<description>AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From...</description>
-<content:encoded><![CDATA[<p><img src="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-1024x683.jpg" alt="" /></p><p>AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From...</p>]]></content:encoded>
-<media:content url="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-1024x683.jpg" medium="image" />
-<media:thumbnail url="https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-1024x683.jpg" />
-</item>
-<item>
-<title>Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips (Wall Street Journal)</title>
-<link>https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=FeZtV7&amp;reflink=desktopwebshare_permalink</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45r2qxz6o24</guid>
-<pubDate>Tue, 08 Dec 2026 11:36:38 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings (Timmy Shen/The Block)</title>
-<link>https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45q7yplvd2f</guid>
-<pubDate>Tue, 08 Dec 2026 11:21:40 +0000</pubDate>
-<description>From www.theblock.co</description>
-<content:encoded><![CDATA[<p>From www.theblock.co</p>]]></content:encoded>
-</item>
-<item>
-<title>Survey: 15% of Americans report getting news from AI chatbots at least sometimes, up from 9% in 2025; only 1% identify chatbots as their preferred news source (Joanne Haner/Pew Research Center)</title>
-<link>https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45pfkdifc2b</guid>
-<pubDate>Tue, 08 Dec 2026 11:06:53 +0000</pubDate>
-<description>More than half of Americans who ever get news from AI chatbots say they encounter information that’s inaccurate at least sometimes (57%).</description>
-<content:encoded><![CDATA[<p><img src="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png?w=1200&amp;h=628&amp;crop=1" alt="" /></p><p>More than half of Americans who ever get news from AI chatbots say they encounter information that’s inaccurate at least sometimes (57%).</p>]]></content:encoded>
-<media:content url="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png?w=1200&amp;h=628&amp;crop=1" medium="image" />
-<media:thumbnail url="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png?w=1200&amp;h=628&amp;crop=1" />
-</item>
-<item>
-<title>White Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation (Isabella Ward/Wired)</title>
-<link>https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45okfafvz2r</guid>
-<pubDate>Tue, 08 Dec 2026 10:51:41 +0000</pubDate>
-<description>Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.</description>
-<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg" alt="" /></p><p>Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.</p>]]></content:encoded>
-<media:content url="https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg" medium="image" />
-<media:thumbnail url="https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg" />
-</item>
-<item>
-<title>The European Commission designates AWS and Azure as DMA gatekeepers, giving them six months to update services to comply with mandates like interoperability (Samuel Stolton/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45npuupo42b</guid>
-<pubDate>Tue, 08 Dec 2026 10:36:52 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A look at Utopai Studios, which raised $60M at a $1B valuation in October and combines its Utopai X AI video generation model with human creatives to make films (Variety)</title>
-<link>https://variety.com/2026/biz/news/utopai-studios-inside-billion-dollar-studio-betting-on-more-movies-more-hollywood-jobs-1236963668/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45kmctvqa2u</guid>
-<pubDate>Tue, 08 Dec 2026 09:41:11 +0000</pubDate>
-<description>Utopai Studios is building a global film and television slate around filmmakers and artists, with plans to create approximately 500 production roles in 2027</description>
-<content:encoded><![CDATA[<p><img src="https://variety.com/wp-content/uploads/2026/12/Cecilia-on-Stage.png?w=1000&amp;h=563&amp;crop=1" alt="" /></p><p>Utopai Studios is building a global film and television slate around filmmakers and artists, with plans to create approximately 500 production roles in 2027</p>]]></content:encoded>
-<media:content url="https://variety.com/wp-content/uploads/2026/12/Cecilia-on-Stage.png?w=1000&amp;h=563&amp;crop=1" medium="image" />
-<media:thumbnail url="https://variety.com/wp-content/uploads/2026/12/Cecilia-on-Stage.png?w=1000&amp;h=563&amp;crop=1" />
-</item>
-<item>
-<title>A comparison of Jensen Huang&#x27;s and Tim Teter&#x27;s congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more (Bloomberg)</title>
-<link>https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjcxMDE1NiwiZXhwIjoxNzk3MzE0OTU2LCJhcnRpY2xlSWQiOiJUUFBOOEdLSVVQU0owMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.nPw5EOH_1y9j6dxWGzQkyn6l7vJD-FDi4Zbrq7STcYs</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n45de2ujqw2b</guid>
-<pubDate>Tue, 08 Dec 2026 07:31:18 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
