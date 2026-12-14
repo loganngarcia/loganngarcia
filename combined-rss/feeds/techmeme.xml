@@ -5,8 +5,176 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 13:50:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 04:41:08 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to nearly $17B in assets, then fell 80%+, prompting new rules in South Korea and Hong Kong (Charlotte Yang/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/96e7e10a424f9a77eebe.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ltg46px32r</guid>
+<pubDate>Mon, 14 Dec 2026 01:56:03 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning" rel="related" type="text/html" />
+<description>Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dxRvcSghrM%2Fv1%2F1200x800.jpg" alt="" /></p><p>Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dxRvcSghrM%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dxRvcSghrM%2Fv1%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dxRvcSghrM%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it "found no evidence of a cybersecurity event" (Simon Sharwood/The Register)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b44a9bacc2f2465c97df.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4lqr7mioz2f</guid>
+<pubDate>Mon, 14 Dec 2026 01:08:34 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267" rel="related" type="text/html" />
+<description>Looks like a bad update is the cause rather than an AI-powered cyberattack</description>
+<content:encoded><![CDATA[<p><img src="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt="" /></p><p>Looks like a bad update is the cause rather than an AI-powered cyberattack</p><p><a href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" />
+<enclosure url="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/02b0bb927b59395d49d4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4lnaufvvr2f</guid>
+<pubDate>Mon, 14 Dec 2026 00:05:44 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://unemploymentlabs.com/checkpoint-forensics-2" rel="related" type="text/html" />
+<description>Our forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai.</description>
+<content:encoded><![CDATA[<p><img src="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" alt="" /></p><p>Our forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai.</p><p><a href="https://unemploymentlabs.com/checkpoint-forensics-2">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" medium="image" type="image/png" />
+<media:thumbnail url="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" />
+<enclosure url="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" type="image/png" length="0" />
+</item>
+<item>
+<title>OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2e4e90f6b667a75f5f40.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ljgddf5x22</guid>
+<pubDate>Sun, 13 Dec 2026 22:57:13 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.businessinsider.com/openai-math-solutions-list-2026-12" rel="related" type="text/html" />
+<description>OpenAI's said Saturday its models had solved some longstanding math questions, including the extended Riemann Hypothesis and number-theory riddles.</description>
+<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" alt="" /></p><p>OpenAI's said Saturday its models had solved some longstanding math questions, including the extended Riemann Hypothesis and number-theory riddles.</p><p><a href="https://www.businessinsider.com/openai-math-solutions-list-2026-12">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" />
+<enclosure url="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3891db7fb44a2756968d.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4lfqd74kj25</guid>
+<pubDate>Sun, 13 Dec 2026 21:51:13 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://en.yna.co.kr/view/AEN20261213001800320" rel="related" type="text/html" />
+<description>SEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of ...</description>
+<content:encoded><![CDATA[<p><img src="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" alt="" /></p><p>SEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of ...</p><p><a href="https://en.yna.co.kr/view/AEN20261213001800320">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" />
+<enclosure url="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story "the tip of the iceberg" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a53e858f3d3411f4e15c.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4laziumev2b</guid>
+<pubDate>Sun, 13 Dec 2026 20:26:53 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/" rel="related" type="text/html" />
+<description>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" alt="" /></p><p>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</p><p><a href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" />
+<enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/763701e12e9a9859ced5.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4l3ychbl32b</guid>
+<pubDate>Sun, 13 Dec 2026 18:56:44 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us" rel="related" type="text/html" />
+<description>Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi.LhXAqzDWWA%2Fv1%2F1200x800.jpg" alt="" /></p><p>Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi.LhXAqzDWWA%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi.LhXAqzDWWA%2Fv1%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi.LhXAqzDWWA%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7ea3c03cbc67c5461b90.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kx6r5yvy22</guid>
+<pubDate>Sun, 13 Dec 2026 17:30:52 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06" rel="related" type="text/html" />
+<description>Rules from Washington on access to chips and Nvidia scandal are complicating talks</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4e990247-ac8c-4402-9d93-ef0e8e59194e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Rules from Washington on access to chips and Nvidia scandal are complicating talks</p><p><a href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4e990247-ac8c-4402-9d93-ef0e8e59194e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4e990247-ac8c-4402-9d93-ef0e8e59194e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4e990247-ac8c-4402-9d93-ef0e8e59194e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A look at Apple's 2027 roadmap: a record number of new products, a focus on Siri AI, a major Watch and watchOS redesign, a multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d9790f605b4dd9a65e0d.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ktbyhjpi24</guid>
+<pubDate>Sun, 13 Dec 2026 16:21:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k" rel="related" type="text/html" />
+<description>Also: The company is working on a multitasking rethink for iOS 28.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FixpFwGa15PuU%2Fv8%2F1200x800.jpg" alt="" /></p><p>Also: The company is working on a multitasking rethink for iOS 28.</p><p><a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FixpFwGa15PuU%2Fv8%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FixpFwGa15PuU%2Fv8%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FixpFwGa15PuU%2Fv8%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Researchers: planting "game lures" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/eb2a7f886e20d335f035.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kqrgotld22</guid>
+<pubDate>Sun, 13 Dec 2026 15:36:02 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/" rel="related" type="text/html" />
+<description>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.</description>
+<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" alt="" /></p><p>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.</p><p><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" />
+<enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7fa2aad265fda6be4bc9.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kk2lyp6424</guid>
+<pubDate>Sun, 13 Dec 2026 13:35:53 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06" rel="related" type="text/html" />
+<description>Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb2feb207-840a-44a0-93d9-ab263917a8d6.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK</p><p><a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb2feb207-840a-44a0-93d9-ab263917a8d6.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb2feb207-840a-44a0-93d9-ab263917a8d6.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb2feb207-840a-44a0-93d9-ab263917a8d6.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ae1835ef70f45c2b5d14.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kdel7jk52n</guid>
+<pubDate>Sun, 13 Dec 2026 11:36:12 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
+<description>A notoriously difficult class at Harvard has never been more popular. Now its students are left confronting the ‘mathocalypse.’</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-04695421%2Fsocial" alt="" /></p><p>A notoriously difficult class at Harvard has never been more popular. Now its students are left confronting the ‘mathocalypse.’</p><p><a href="https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-04695421%2Fsocial" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-04695421%2Fsocial" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-04695421%2Fsocial" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&amp;P 500's top 10 gainers, each up over 100% (Financial Times)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/06ad36def96bd784950a.html</link>
@@ -393,11 +561,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.taiwannews.com.tw/news/6485533" rel="related" type="text/html" />
-<description>Qualcomm to acquire all shares of Taiwan-based startup, whose eye-tracking technology is designed for smart glasses and headsets | Dec. 7, 2026 12:15</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimage.taiwannews.com.tw%2F2023%252F09%252F21%252F7c1799a43d364f94bd97206514b1bc0d.jpg" alt="" /></p><p>Qualcomm to acquire all shares of Taiwan-based startup, whose eye-tracking technology is designed for smart glasses and headsets | Dec. 7, 2026 12:15</p><p><a href="https://www.taiwannews.com.tw/news/6485533">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimage.taiwannews.com.tw%2F2023%252F09%252F21%252F7c1799a43d364f94bd97206514b1bc0d.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimage.taiwannews.com.tw%2F2023%252F09%252F21%252F7c1799a43d364f94bd97206514b1bc0d.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimage.taiwannews.com.tw%2F2023%252F09%252F21%252F7c1799a43d364f94bd97206514b1bc0d.jpg" type="image/jpeg" length="0" />
+<description>Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)</description>
+<content:encoded><![CDATA[<p>Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)</p><p><a href="https://www.taiwannews.com.tw/news/6485533">Open Original Article</a></p>]]></content:encoded>
 </item>
 <item>
 <title>Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 (Iris Deng/South China Morning Post)</title>
@@ -548,10 +713,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
 <description>Executives acknowledged poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model.</description>
-<content:encoded><![CDATA[<p><img src="https://images.wsj.net/im-34841358/social" alt="" /></p><p>Executives acknowledged poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model.</p><p><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://images.wsj.net/im-34841358/social" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://images.wsj.net/im-34841358/social" />
-<enclosure url="https://images.wsj.net/im-34841358/social" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-34841358%2Fsocial" alt="" /></p><p>Executives acknowledged poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model.</p><p><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-34841358%2Fsocial" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-34841358%2Fsocial" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-34841358%2Fsocial" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)</title>
@@ -678,174 +843,6 @@
 <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format" medium="image" type="image/png" />
 <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format" />
 <enclosure url="https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format" type="image/png" length="0" />
-</item>
-<item>
-<title>Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/1ee958c996c535232a65.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g7ssk2ju2b</guid>
-<pubDate>Fri, 11 Dec 2026 20:21:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043" rel="related" type="text/html" />
-<description>U.S. intelligence officials have been briefing members of Congress on AI and threats to encryption in recent days.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F15%252F85%252Fa52af6554911a96f5043c3e68e67%252Fap-poll-intelligence-50297.jpg" alt="" /></p><p>U.S. intelligence officials have been briefing members of Congress on AI and threats to encryption in recent days.</p><p><a href="https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F15%252F85%252Fa52af6554911a96f5043c3e68e67%252Fap-poll-intelligence-50297.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F15%252F85%252Fa52af6554911a96f5043c3e68e67%252Fap-poll-intelligence-50297.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F15%252F85%252Fa52af6554911a96f5043c3e68e67%252Fap-poll-intelligence-50297.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported (Eduard Kovacs/SecurityWeek)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/6751ced816978c618f83.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g6eaxps62f</guid>
-<pubDate>Fri, 11 Dec 2026 19:55:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/" rel="related" type="text/html" />
-<description>GitHub has notified enterprise customers whose information was found in internal repositories stolen in a May supply chain attack.</description>
-<content:encoded><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg" alt="" /></p><p>GitHub has notified enterprise customers whose information was found in internal repositories stolen in a May supply chain attack.</p><p><a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg" />
-<enclosure url="https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bfa285331287e12ad69c.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g5seithz2f</guid>
-<pubDate>Fri, 11 Dec 2026 19:45:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.axios.com/2026/12/11/anthropic-shares-trump-announts" rel="related" type="text/html" />
-<description>It comes after the tech giant's record-breaking IPO.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEaXuMS3Wr9tAu48i_eDhcOKlae0%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F10%2F26%2F1793038045621.jpeg" alt="" /></p><p>It comes after the tech giant's record-breaking IPO.</p><p><a href="https://www.axios.com/2026/12/11/anthropic-shares-trump-announts">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEaXuMS3Wr9tAu48i_eDhcOKlae0%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F10%2F26%2F1793038045621.jpeg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEaXuMS3Wr9tAu48i_eDhcOKlae0%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F10%2F26%2F1793038045621.jpeg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEaXuMS3Wr9tAu48i_eDhcOKlae0%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F10%2F26%2F1793038045621.jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Anthropic study that includes "Model 7" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 (Anthropic)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4377941bd656836828c5.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g5jjzh6g2r</guid>
-<pubDate>Fri, 11 Dec 2026 19:40:57 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.anthropic.com/research/acceleration-in-ai-capabilities" rel="related" type="text/html" />
-<description>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg" alt="" /></p><p>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?</p><p><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg" />
-<enclosure url="https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users (Carl Franzen/VentureBeat)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9915d8c4de37dd600a08.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g4yic4qw2f</guid>
-<pubDate>Fri, 11 Dec 2026 19:31:14 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" rel="related" type="text/html" />
-<description>GPT-6.3 Astra looks like a formidable course correction—combining native audio-video understanding, 24-hour Persistent mode, tripled subscriber usage, and a sharp leap in per-task economics.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F15KzHgEpg5K6OdWZsUIQZ3%2F9646a5fd7d2a3bb62e710e2d405c7f17%2FEmerald_Command_Bridge_Under_Stellar_Watch.png%3Fw%3D800%26q%3D75" alt="" /></p><p>GPT-6.3 Astra looks like a formidable course correction—combining native audio-video understanding, 24-hour Persistent mode, tripled subscriber usage, and a sharp leap in per-task economics.</p><p><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F15KzHgEpg5K6OdWZsUIQZ3%2F9646a5fd7d2a3bb62e710e2d405c7f17%2FEmerald_Command_Bridge_Under_Stellar_Watch.png%3Fw%3D800%26q%3D75" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F15KzHgEpg5K6OdWZsUIQZ3%2F9646a5fd7d2a3bb62e710e2d405c7f17%2FEmerald_Command_Bridge_Under_Stellar_Watch.png%3Fw%3D800%26q%3D75" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F15KzHgEpg5K6OdWZsUIQZ3%2F9646a5fd7d2a3bb62e710e2d405c7f17%2FEmerald_Command_Bridge_Under_Stellar_Watch.png%3Fw%3D800%26q%3D75" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c8ced130d8a4a07b729f.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g4om7aci22</guid>
-<pubDate>Fri, 11 Dec 2026 19:25:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/" rel="related" type="text/html" />
-<description>OpenAI announces GPT-6.3 Astra. Here’s what changes from GPT-6.2, how the new model fits into the Astra lineup, and who gets access.</description>
-<content:encoded><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628" alt="" /></p><p>OpenAI announces GPT-6.3 Astra. Here’s what changes from GPT-6.2, how the new model fits into the Astra lineup, and who gets access.</p><p><a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628" medium="image" type="image/webp" />
-<media:thumbnail url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628" />
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp?resize=1200,628" type="image/webp" length="0" />
-</item>
-<item>
-<title>OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze (Emma Roth/The Verge)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b981da76d36a5bc0851b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g4hebgli2n</guid>
-<pubDate>Fri, 11 Dec 2026 19:21:50 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" rel="related" type="text/html" />
-<description>GPT-6.3 Astra’s gains span coding, 3D modeling, and engineering as well.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;strip=all&amp;crop=0%2C3.9869775787268%2C100%2C92.026044842546&amp;w=1200" alt="" /></p><p>GPT-6.3 Astra’s gains span coding, 3D modeling, and engineering as well.</p><p><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;strip=all&amp;crop=0%2C3.9869775787268%2C100%2C92.026044842546&amp;w=1200" medium="image" type="image/png" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;strip=all&amp;crop=0%2C3.9869775787268%2C100%2C92.026044842546&amp;w=1200" />
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&amp;strip=all&amp;crop=0%2C3.9869775787268%2C100%2C92.026044842546&amp;w=1200" type="image/png" length="0" />
-</item>
-<item>
-<title>OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8452712ab3f1ec007503.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g3w62wyt2x</guid>
-<pubDate>Fri, 11 Dec 2026 19:12:13 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://deploymentsafety.openai.com/gpt-6-3-astra" rel="related" type="text/html" />
-<description>Explore OpenAI safety evaluations and system cards for deployed AI systems.</description>
-<content:encoded><![CDATA[<p><img src="https://deploymentsafety.openai.com/assets/deploymentsafety-social.png" alt="" /></p><p>Explore OpenAI safety evaluations and system cards for deployed AI systems.</p><p><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://deploymentsafety.openai.com/assets/deploymentsafety-social.png" medium="image" type="image/png" />
-<media:thumbnail url="https://deploymentsafety.openai.com/assets/deploymentsafety-social.png" />
-<enclosure url="https://deploymentsafety.openai.com/assets/deploymentsafety-social.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption (Politico)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e079806379e4a85a09bd.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4g2hqjov425</guid>
-<pubDate>Fri, 11 Dec 2026 18:46:15 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254" rel="related" type="text/html" />
-<description>The expected order first reported by POLITICO is intended to get ahead of advancing cyber threats and the potential for self-improving AI.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252Fa6%252Fc3%252F2c5b7b224a419eb401da8d8077d3%252Fdsc-9699.jpg" alt="" /></p><p>The expected order first reported by POLITICO is intended to get ahead of advancing cyber threats and the potential for self-improving AI.</p><p><a href="https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252Fa6%252Fc3%252F2c5b7b224a419eb401da8d8077d3%252Fdsc-9699.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252Fa6%252Fc3%252F2c5b7b224a419eb401da8d8077d3%252Fdsc-9699.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fresize%2F1200%2Fquality%2F90%2Fformat%2Fjpg%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252Fa6%252Fc3%252F2c5b7b224a419eb401da8d8077d3%252Fdsc-9699.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances (Axios)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/0b24ef655316dd4133a8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4fyimovz722</guid>
-<pubDate>Fri, 11 Dec 2026 18:10:57 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance" rel="related" type="text/html" />
-<description>Foreign ties, drug use and polyamory may bar some top AI researchers from passing federal vetting.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEYLj-T40TNY00km7VNRKPkmCwy8%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F10%2F1796939857223.jpeg" alt="" /></p><p>Foreign ties, drug use and polyamory may bar some top AI researchers from passing federal vetting.</p><p><a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEYLj-T40TNY00km7VNRKPkmCwy8%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F10%2F1796939857223.jpeg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEYLj-T40TNY00km7VNRKPkmCwy8%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F10%2F1796939857223.jpeg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FEYLj-T40TNY00km7VNRKPkmCwy8%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F10%2F1796939857223.jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 (New York Post)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/f35fbd3218bfd61f5772.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4fy2c4spq22</guid>
-<pubDate>Fri, 11 Dec 2026 18:02:56 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/" rel="related" type="text/html" />
-<description>The tie-up raises concerns that for the first time ever, fans will have to pay to watch the games.</description>
-<content:encoded><![CDATA[<p><img src="https://nypost.com/wp-content/uploads/sites/2/2026/12/151805131.jpg?quality=75&amp;strip=all&amp;w=1200" alt="" /></p><p>The tie-up raises concerns that for the first time ever, fans will have to pay to watch the games.</p><p><a href="https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://nypost.com/wp-content/uploads/sites/2/2026/12/151805131.jpg?quality=75&amp;strip=all&amp;w=1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://nypost.com/wp-content/uploads/sites/2/2026/12/151805131.jpg?quality=75&amp;strip=all&amp;w=1200" />
-<enclosure url="https://nypost.com/wp-content/uploads/sites/2/2026/12/151805131.jpg?quality=75&amp;strip=all&amp;w=1200" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats (Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9cb9aff213acccb6f9bf.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4fx4zeamh2f</guid>
-<pubDate>Fri, 11 Dec 2026 17:46:34 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6" rel="related" type="text/html" />
-<description>More than a dozen tech titans including Meta and Google are likely to be hit with the levy</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F9499b6e6-8ce5-4cc1-aa59-1dc30c5a3022.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>More than a dozen tech titans including Meta and Google are likely to be hit with the levy</p><p><a href="https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F9499b6e6-8ce5-4cc1-aa59-1dc30c5a3022.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F9499b6e6-8ce5-4cc1-aa59-1dc30c5a3022.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F9499b6e6-8ce5-4cc1-aa59-1dc30c5a3022.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
