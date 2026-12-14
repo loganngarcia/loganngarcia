@@ -5,8 +5,116 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 10:17:53 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 02:00:41 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>How CSOP&#x27;s SK Hynix 2x leveraged ETF surged 1,300%+ in six months to nearly $17B in assets, then fell 80%+, prompting new rules in South Korea and Hong Kong (Charlotte Yang/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ltg46px32r</guid>
+<pubDate>Mon, 14 Dec 2026 01:56:03 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it &quot;found no evidence of a cybersecurity event&quot; (Simon Sharwood/The Register)</title>
+<link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4lqr7mioz2f</guid>
+<pubDate>Mon, 14 Dec 2026 01:08:34 +0000</pubDate>
+<description>Looks like a bad update is the cause rather than an AI-powered cyberattack</description>
+<content:encoded><![CDATA[<p><img src="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt="" /></p><p>Looks like a bad update is the cause rather than an AI-powered cyberattack</p>]]></content:encoded>
+<media:content url="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" medium="image" />
+<media:thumbnail url="https://image.theregister.com/257741.jpg?imageId=257741&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" />
+</item>
+<item>
+<title>Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)</title>
+<link>https://unemploymentlabs.com/checkpoint-forensics-2</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4lnaufvvr2f</guid>
+<pubDate>Mon, 14 Dec 2026 00:05:44 +0000</pubDate>
+<description>Our forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai.</description>
+<content:encoded><![CDATA[<p><img src="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" alt="" /></p><p>Our forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai.</p>]]></content:encoded>
+<media:content url="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" medium="image" />
+<media:thumbnail url="https://unemploymentlabs.com/checkpoint-forensics-2/img/post1_map_v3.png?v=2" />
+</item>
+<item>
+<title>OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)</title>
+<link>https://www.businessinsider.com/openai-math-solutions-list-2026-12</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ljgddf5x22</guid>
+<pubDate>Sun, 13 Dec 2026 22:57:13 +0000</pubDate>
+<description>OpenAI&#x27;s said Saturday its models had solved some longstanding math questions, including the extended Riemann Hypothesis and number-theory riddles.</description>
+<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" alt="" /></p><p>OpenAI&#x27;s said Saturday its models had solved some longstanding math questions, including the extended Riemann Hypothesis and number-theory riddles.</p>]]></content:encoded>
+<media:content url="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" medium="image" />
+<media:thumbnail url="https://i.insider.com/6b1da028cc2b68f64e732e4d?width=1200&amp;format=jpeg" />
+</item>
+<item>
+<title>Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)</title>
+<link>https://en.yna.co.kr/view/AEN20261213001800320</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4lfqd74kj25</guid>
+<pubDate>Sun, 13 Dec 2026 21:51:13 +0000</pubDate>
+<description>SEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of ...</description>
+<content:encoded><![CDATA[<p><img src="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" alt="" /></p><p>SEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of ...</p>]]></content:encoded>
+<media:content url="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" medium="image" />
+<media:thumbnail url="https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg" />
+</item>
+<item>
+<title>C4ADS, a DC nonprofit that aided NYT&#x27;s Megaspeed reporting, calls the story &quot;the tip of the iceberg&quot; and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4laziumev2b</guid>
+<pubDate>Sun, 13 Dec 2026 20:26:53 +0000</pubDate>
+<description>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" alt="" /></p><p>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903" />
+</item>
+<item>
+<title>Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China&#x27;s exports to local government-backed data centers sitting idle (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4l3ychbl32b</guid>
+<pubDate>Sun, 13 Dec 2026 18:56:44 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)</title>
+<link>https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kx6r5yvy22</guid>
+<pubDate>Sun, 13 Dec 2026 17:30:52 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>A look at Apple&#x27;s 2027 roadmap: a record number of new products, a focus on Siri AI, a major Watch and watchOS redesign, a multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ktbyhjpi24</guid>
+<pubDate>Sun, 13 Dec 2026 16:21:05 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Researchers: planting &quot;game lures&quot; like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kqrgotld22</guid>
+<pubDate>Sun, 13 Dec 2026 15:36:02 +0000</pubDate>
+<description>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.</description>
+<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" alt="" /></p><p>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.</p>]]></content:encoded>
+<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" medium="image" />
+<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg" />
+</item>
+<item>
+<title>Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)</title>
+<link>https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kk2lyp6424</guid>
+<pubDate>Sun, 13 Dec 2026 13:35:53 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Harvard&#x27;s Math 55, dubbed the world&#x27;s hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4kdel7jk52n</guid>
+<pubDate>Sun, 13 Dec 2026 11:36:12 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
 <item>
 <title>A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&amp;P 500&#x27;s top 10 gainers, each up over 100% (Financial Times)</title>
 <link>https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7</link>
@@ -782,116 +890,6 @@
 <pubDate>Thu, 10 Dec 2026 19:45:49 +0000</pubDate>
 <description>From www.theinformation.com</description>
 <content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Affirm wins FDIC approval for an industrial bank to take deposits and originate loans, set to open in July 2027; rivals Klarna and Block already have banks (MacKenzie Sigalos/CNBC)</title>
-<link>https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dms2dlrt22</guid>
-<pubDate>Thu, 10 Dec 2026 19:36:09 +0000</pubDate>
-<description>Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&amp;w=1920&amp;h=1080" alt="" /></p><p>Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108027302-1724954436051-108027302-1724954167573-gettyimages-995761246-775159596.jpeg?v=1765828369&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Anthropic&#x27;s Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)</title>
-<link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dlx3vkvt2f</guid>
-<pubDate>Thu, 10 Dec 2026 19:21:05 +0000</pubDate>
-<description>Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It&#x27;s available in 150+ countries on Pro, Max, Ultra, and Team plans.</description>
-<content:encoded><![CDATA[<p><img src="https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og" alt="" /></p><p>Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It&#x27;s available in 150+ countries on Pro, Max, Ultra, and Team plans.</p>]]></content:encoded>
-<media:content url="https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og" medium="image" />
-<media:thumbnail url="https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og" />
-</item>
-<item>
-<title>Jensen Huang tells the Intelligence Committee his affair and device handling &quot;reflected poor judgment about security&quot;, and admits he held security clearances (CNBC)</title>
-<link>https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dlnwkt2w22</guid>
-<pubDate>Thu, 10 Dec 2026 19:15:57 +0000</pubDate>
-<description>Lawmakers on the House Intelligence Committee said they didn&#x27;t like what they hard from Nvidia&#x27;s Jensen Huang in his closed-door testimony.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108561448-1796132804915-gettyimages-2307680458-wm013623_hiiva4rk.jpeg?v=1796132829&amp;w=1920&amp;h=1080" alt="" /></p><p>Lawmakers on the House Intelligence Committee said they didn&#x27;t like what they hard from Nvidia&#x27;s Jensen Huang in his closed-door testimony.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108561448-1796132804915-gettyimages-2307680458-wm013623_hiiva4rk.jpeg?v=1796132829&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108561448-1796132804915-gettyimages-2307680458-wm013623_hiiva4rk.jpeg?v=1796132829&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Jensen Huang tells Congress Nvidia plans to keep ownership of systems supplied to regional clouds, rather than sell them, giving it visibility into users (Michael Acton/Financial Times)</title>
-<link>https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dl3qfdvo2u</guid>
-<pubDate>Thu, 10 Dec 2026 19:05:47 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)</title>
-<link>https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dkauowoh24</guid>
-<pubDate>Thu, 10 Dec 2026 18:50:46 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google)</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4diubcb5q22</guid>
-<pubDate>Thu, 10 Dec 2026 18:25:49 +0000</pubDate>
-<description>Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.</description>
-<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" alt="" /></p><p>Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.</p>]]></content:encoded>
-<media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" medium="image" />
-<media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg" />
-</item>
-<item>
-<title>Trump appears to confirm that the US will get a ~$10B fee from TikTok&#x27;s US investors for the US&#x27; role in brokering a deal; sources: only $2.5B was paid so far (Dan Primack/Axios)</title>
-<link>https://www.axios.com/2026/12/10/tiktok-trump-oracle-silver-lake</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dgolgsvd2f</guid>
-<pubDate>Thu, 10 Dec 2026 17:46:51 +0000</pubDate>
-<description>From www.axios.com</description>
-<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Apple rolls out iPhone purchases with Managed Financing, starting with South Africa, including a Restricted Mode that blocks most apps if users miss a payment (Andrew Orr/AppleInsider)</title>
-<link>https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4df7z7kpe25</guid>
-<pubDate>Thu, 10 Dec 2026 17:20:48 +0000</pubDate>
-<description>From appleinsider.com</description>
-<content:encoded><![CDATA[<p>From appleinsider.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: two US Cyber Command networks, used for internal purposes, were recently hacked by a foreign adversary; DoD took all software development work offline (NBC News)</title>
-<link>https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4def56xhc2t</guid>
-<pubDate>Thu, 10 Dec 2026 17:05:46 +0000</pubDate>
-<description>Hackers recently accessed two U.S. Cyber Command networks and attempted to target software platforms used by the Pentagon, sources said.</description>
-<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/200107-nsa-fort-meade-2015-ac-908p-511a95.jpg" alt="" /></p><p>Hackers recently accessed two U.S. Cyber Command networks and attempted to target software platforms used by the Pentagon, sources said.</p>]]></content:encoded>
-<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/200107-nsa-fort-meade-2015-ac-908p-511a95.jpg" medium="image" />
-<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/200107-nsa-fort-meade-2015-ac-908p-511a95.jpg" />
-</item>
-<item>
-<title>Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage (Aisha Malik/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ddkfkhzx2n</guid>
-<pubDate>Thu, 10 Dec 2026 16:50:49 +0000</pubDate>
-<description>Meta&#x27;s video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704" alt="" /></p><p>Meta&#x27;s video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704" />
-</item>
-<item>
-<title>YouTube launches a books landing page with free audiobooks, &quot;BookTube&quot; content, and direct sales via YouTube Shopping, competing with Spotify and Audible (Ashley Carman/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dddeym3d2u</guid>
-<pubDate>Thu, 10 Dec 2026 16:46:54 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Meta adds new Muse integrations with business tools from Adobe, HubSpot, and others, and will test Muse in Meta One professional plans with higher usage limits (Aisha Malik/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4dcyljiy222</guid>
-<pubDate>Thu, 10 Dec 2026 16:40:51 +0000</pubDate>
-<description>Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675" alt="" /></p><p>Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675" />
 </item>
 </channel>
 </rss>
