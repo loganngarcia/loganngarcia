@@ -5,8 +5,36 @@
 <link>https://www.humanoidsdaily.com/</link>
 <description>Humanoids Daily with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 21:43:41 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:46:48 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/humanoids-daily.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Donut Robotics Claims 6x H100 Speed for Humanoid AI Chip, Opens cinnamon 2 Leasing</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/39da128a5f8f37ff158c.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/donut-robotics-gamma-chip-cinnamon-2-lease</guid>
+<pubDate>Tue, 15 Dec 2026 08:24:13 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/donut-robotics-gamma-chip-cinnamon-2-lease" rel="related" type="text/html" />
+<description>Donut Robotics showed an FPGA prototype of its donut Gamma inference chip, benchmarked against NVIDIA's H100 and Jetson Thor, and opened a 50-unit lease of its cinnamon 2 humanoid at ¥250,000 a month.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/donut-gamma-chip-taisuke-ono-E1DZf5NfZHVLSMfBDQ7bAVNf7riQg1.webp" alt="" /></p><p>Donut Robotics showed an FPGA prototype of its donut Gamma inference chip, benchmarked against NVIDIA's H100 and Jetson Thor, and opened a 50-unit lease of its cinnamon 2 humanoid at ¥250,000 a month.</p><p><a href="https://www.humanoidsdaily.com/news/donut-robotics-gamma-chip-cinnamon-2-lease">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/donut-gamma-chip-taisuke-ono-E1DZf5NfZHVLSMfBDQ7bAVNf7riQg1.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/donut-gamma-chip-taisuke-ono-E1DZf5NfZHVLSMfBDQ7bAVNf7riQg1.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/donut-gamma-chip-taisuke-ono-E1DZf5NfZHVLSMfBDQ7bAVNf7riQg1.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Anthropic's Jared Kaplan Expects an 'Explosion in Robotics' as Amodei Tells 60 Minutes AI Is Building AI</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/f90542d8e06315884072.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/jared-kaplan-explosion-in-robotics-amodei-60-minutes</guid>
+<pubDate>Mon, 14 Dec 2026 20:37:49 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/jared-kaplan-explosion-in-robotics-amodei-60-minutes" rel="related" type="text/html" />
+<description>Kaplan predicts robots that match human manipulation in 2027, run by AI that is superhuman at engineering. On 60 Minutes, Amodei said AI now does 20 to 30% of the work of building Anthropic's next model.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/kaplan-amodei-side-by-side-hero-Ei1eaIDtl2NwdMA5RRhUhOwJDmk0S0.webp" alt="" /></p><p>Kaplan predicts robots that match human manipulation in 2027, run by AI that is superhuman at engineering. On 60 Minutes, Amodei said AI now does 20 to 30% of the work of building Anthropic's next model.</p><p><a href="https://www.humanoidsdaily.com/news/jared-kaplan-explosion-in-robotics-amodei-60-minutes">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/kaplan-amodei-side-by-side-hero-Ei1eaIDtl2NwdMA5RRhUhOwJDmk0S0.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/kaplan-amodei-side-by-side-hero-Ei1eaIDtl2NwdMA5RRhUhOwJDmk0S0.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/kaplan-amodei-side-by-side-hero-Ei1eaIDtl2NwdMA5RRhUhOwJDmk0S0.webp" type="image/webp" length="0" />
+</item>
 <item>
 <title>NEURA Documentary on 4NE1 Gen 4 Points to Several Thousand Robots in 2027</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c1ebc65dc4ab9928a04d.html</link>
@@ -468,34 +496,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ces-2027-world-premiere-invitation-fY7N5AFvNGYjOF7yDN69oaz1TNAfl4.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ces-2027-world-premiere-invitation-fY7N5AFvNGYjOF7yDN69oaz1TNAfl4.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ces-2027-world-premiere-invitation-fY7N5AFvNGYjOF7yDN69oaz1TNAfl4.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>China Adds Legged Robots to Its Export Control List, Sending Unitree Shares Down 8%</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/501cf6f226f478334100.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree</guid>
-<pubDate>Tue, 01 Dec 2026 07:54:55 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree" rel="related" type="text/html" />
-<description>From December 29, exporters will need licences for fast, heavy or rugged legged robots, high-torque joints, and legged-robot software and technology. Most humanoid hardware is exempt.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" alt="" /></p><p>From December 29, exporters will need licences for fast, heavy or rugged legged robots, high-torque joints, and legged-robot software and technology. Most humanoid hardware is exempt.</p><p><a href="https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/china-flag-legged-robot-export-controls-IZd6ZfL7RF9qNmQKPibC2Xoc48L7TJ.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Tesla Files to Buy Assets of German Gear-Machine Maker EMAG</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e383ef7f74f6af2b4fa6.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/tesla-files-to-acquire-emag-assets-optimus-gear-machines</guid>
-<pubDate>Mon, 30 Nov 2026 19:09:05 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/tesla-files-to-acquire-emag-assets-optimus-gear-machines" rel="related" type="text/html" />
-<description>Tesla has notified Germany's cartel office of an asset purchase from EMAG, whose machines make strain-wave gear parts and roller-screw nuts for humanoid joints. About 220 EMAG staff are reportedly moving to Tesla.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/emag-strain-wave-gear-components-KeiPH7SnebJErCUTWeq821ehub5cPa.webp" alt="" /></p><p>Tesla has notified Germany's cartel office of an asset purchase from EMAG, whose machines make strain-wave gear parts and roller-screw nuts for humanoid joints. About 220 EMAG staff are reportedly moving to Tesla.</p><p><a href="https://www.humanoidsdaily.com/news/tesla-files-to-acquire-emag-assets-optimus-gear-machines">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/emag-strain-wave-gear-components-KeiPH7SnebJErCUTWeq821ehub5cPa.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/emag-strain-wave-gear-components-KeiPH7SnebJErCUTWeq821ehub5cPa.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/emag-strain-wave-gear-components-KeiPH7SnebJErCUTWeq821ehub5cPa.webp" type="image/webp" length="0" />
 </item>
 </channel>
 </rss>
