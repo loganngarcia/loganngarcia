@@ -5,8 +5,22 @@
 <link>https://mail.bycloud.ai/</link>
 <description>The AI Timeline by bycloud with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:46:48 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:31:13 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/ai-timeline.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>MiniMax M4 Just Made Frontier LLM on Chinese Chips Viable</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/adf969bde41f8cfb8377.html</link>
+<guid isPermaLink="false">combined:d5d2b329040905f993d84e144c3877245adf1083</guid>
+<pubDate>Tue, 15 Dec 2026 19:53:57 +0000</pubDate>
+<source url="https://mail.bycloud.ai/">The AI Timeline</source>
+<category>The AI Timeline</category>
+<atom:link href="https://mail.bycloud.ai/p/aaa-384474bdd1664052" rel="related" type="text/html" />
+<description>Plus more about Atlas, Scaling Looped Transformers, and Training LMs to Orchestrate Their Own Exploration</description>
+<content:encoded><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" alt="" /></p><p>Plus more about Atlas, Scaling Looped Transformers, and Training LMs to Orchestrate Their Own Exploration</p><p><a href="https://mail.bycloud.ai/p/aaa-384474bdd1664052">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" medium="image" type="image/png" />
+<media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" />
+<enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" type="image/png" length="0" />
+</item>
 <item>
 <title>Platonic JEPA: Multimodal AI Without Multimodal Training</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ba2afa31bdff28968a90.html</link>
@@ -244,20 +258,6 @@
 <media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" />
 <enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>On-Policy Self-Distillation without Any Supervision</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/54a50036fa0c058ed660.html</link>
-<guid isPermaLink="false">combined:395a1444d4a5a922ccaea51eaefbb31f525ac29e</guid>
-<pubDate>Tue, 11 Aug 2026 18:41:00 +0000</pubDate>
-<source url="https://mail.bycloud.ai/">The AI Timeline</source>
-<category>The AI Timeline</category>
-<atom:link href="https://mail.bycloud.ai/p/on-policy-self-distillation-without-any-supervision" rel="related" type="text/html" />
-<description>plus more about Leanstral, Towards Physics of Multimodal Pretraining, and loss does not see the basis</description>
-<content:encoded><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" alt="" /></p><p>plus more about Leanstral, Towards Physics of Multimodal Pretraining, and loss does not see the basis</p><p><a href="https://mail.bycloud.ai/p/on-policy-self-distillation-without-any-supervision">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" />
-<enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/7d620388-7bd1-4924-9fce-4d8c432bcaaf/issue_120.jpg?t=1786465572" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>AI Research Roundup: Diffusion Duality &amp; Text Generation Insights</title>
