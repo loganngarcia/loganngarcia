@@ -5,8 +5,184 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 03:30:15 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:26:15 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar (Randall Williams/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u5forsnz2m</guid>
+<pubDate>Thu, 17 Dec 2026 09:16:04 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Microsoft says an internal security scan triggered a dormant bug that caused Sunday&#x27;s Azure outage, disrupting flights, school software, and business apps (Todd Bishop/GeekWire)</title>
+<link>https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u3yxjksq2c</guid>
+<pubDate>Thu, 17 Dec 2026 08:51:03 +0000</pubDate>
+<description>Microsoft’s preliminary review traces Sunday’s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" alt="" /></p><p>Microsoft’s preliminary review traces Sunday’s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off.</p>]]></content:encoded>
+<media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" medium="image" />
+<media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" />
+</item>
+<item>
+<title>A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)</title>
+<link>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ty4saqod2v</guid>
+<pubDate>Thu, 17 Dec 2026 07:41:37 +0000</pubDate>
+<description>From resobscura.substack.com</description>
+<content:encoded><![CDATA[<p>From resobscura.substack.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&amp;smid=nytcore-ios-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4txjzodpz2p</guid>
+<pubDate>Thu, 17 Dec 2026 07:31:07 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker&#x27;s support for the broader industry (Financial Times)</title>
+<link>https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4txcyvzte2n</guid>
+<pubDate>Thu, 17 Dec 2026 07:27:12 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4twy3deqt2w</guid>
+<pubDate>Thu, 17 Dec 2026 07:21:05 +0000</pubDate>
+<description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" alt="" /></p><p>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" />
+</item>
+<item>
+<title>Sources: Intel is working with Japan&#x27;s Toray to improve chip substrate production quality, a key constraint on Intel&#x27;s ability to expand chip packaging capacity (Cheng Ting-Fang/Nikkei Asia)</title>
+<link>https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4twp2utsv2c</guid>
+<pubDate>Thu, 17 Dec 2026 07:16:03 +0000</pubDate>
+<description>Bonding technology emerges as key enabler of increasingly powerful AI chips</description>
+<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" alt="" /></p><p>Bonding technology emerges as key enabler of increasingly powerful AI chips</p>]]></content:encoded>
+<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" medium="image" />
+<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" />
+</item>
+<item>
+<title>Howard Lutnick and South Korea&#x27;s presidential office deny an FT report that the US sought a 15% stake in Samsung ahead of the two countries&#x27; August 2025 summit (Jenny Lee/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tw5b6nly2c</guid>
+<pubDate>Thu, 17 Dec 2026 07:06:05 +0000</pubDate>
+<description>U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" alt="" /></p><p>U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>Filing: CXMT agrees to acquire a ~3% stake in ZTE for ~$340M, a sign that companies across China&#x27;s chip supply chain are forging closer ties (Lorretta Chen/Nikkei Asia)</title>
+<link>https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tuzi5h2a2p</guid>
+<pubDate>Thu, 17 Dec 2026 06:46:05 +0000</pubDate>
+<description>Memory maker&#x27;s $340mn investment could boost domestic server development</description>
+<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" alt="" /></p><p>Memory maker&#x27;s $340mn investment could boost domestic server development</p>]]></content:encoded>
+<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" medium="image" />
+<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" />
+</item>
+<item>
+<title>As of Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap &quot;Google Technical Information&quot; retention at 30 days (Aamir Siddiqui/Android Authority)</title>
+<link>https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tuhilv652m</guid>
+<pubDate>Thu, 17 Dec 2026 06:36:01 +0000</pubDate>
+<description>Google&#x27;s new Workspace AI rules enforce a 30-day data retention limit and mandatory MCP server routing for AI agents.</description>
+<content:encoded><![CDATA[<p><img src="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" alt="" /></p><p>Google&#x27;s new Workspace AI rules enforce a 30-day data retention limit and mandatory MCP server routing for AI agents.</p>]]></content:encoded>
+<media:content url="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" medium="image" />
+<media:thumbnail url="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" />
+</item>
+<item>
+<title>In written testimony for Thursday&#x27;s Senate Banking Committee hearing, Howard Lutnick says the Commerce Department &quot;augmented and enhanced&quot; chip export controls (Jasper Goodman/Politico)</title>
+<link>https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ttvqikua2d</guid>
+<pubDate>Thu, 17 Dec 2026 06:26:05 +0000</pubDate>
+<description>From www.politico.com</description>
+<content:encoded><![CDATA[<p>From www.politico.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: the UK is preparing to pause offers for grid connections to projects due to connect after 2030, dealing huge setbacks to developers of data centers (Financial Times)</title>
+<link>https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ttmoymmv2s</guid>
+<pubDate>Thu, 17 Dec 2026 06:21:02 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially (Rodrigo Ramirez/Reuters)</title>
+<link>https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ttebrz542l</guid>
+<pubDate>Thu, 17 Dec 2026 06:16:19 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tro426dr2e</guid>
+<pubDate>Thu, 17 Dec 2026 05:46:02 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Sergey Brin&#x27;s growing role in Google&#x27;s AI strategy marks a shift toward commercial goals, prompting execs including Jeff Dean and Noam Shazeer to leave (Financial Times)</title>
+<link>https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4trfztocd23</guid>
+<pubDate>Thu, 17 Dec 2026 05:41:31 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Docs: Google executives said it was too much of a &quot;boy scout&quot; in its strategy promoting Gemini to kids, telling workers to &quot;stop playing nice&quot; and go &quot;hardcore&quot; (Julia Love/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4to25rvga2s</guid>
+<pubDate>Thu, 17 Dec 2026 04:41:11 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers (Zac Hall/9to5Mac)</title>
+<link>https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tmw2y7gw2t</guid>
+<pubDate>Thu, 17 Dec 2026 04:21:00 +0000</pubDate>
+<description>X Money is now available to US users without a paid subscription. Send money from the X app on iPhone and add the X Card to Apple Wallet.</description>
+<content:encoded><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" alt="" /></p><p>X Money is now available to US users without a paid subscription. Send money from the X app on iPhone and add the X Card to Apple Wallet.</p>]]></content:encoded>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" medium="image" />
+<media:thumbnail url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" />
+</item>
+<item>
+<title>Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity (Sarah Perez/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tmn47rtv2l</guid>
+<pubDate>Thu, 17 Dec 2026 04:15:59 +0000</pubDate>
+<description>The insurance giant says it&#x27;s still investigating the scope and impact of the incident but insists that it doesn&#x27;t expect a material financial impact.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" alt="" /></p><p>The insurance giant says it&#x27;s still investigating the scope and impact of the incident but insists that it doesn&#x27;t expect a material financial impact.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" />
+</item>
+<item>
+<title>The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy (Gilad Edelman/The Atlantic)</title>
+<link>https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tm5rgmg22l</guid>
+<pubDate>Thu, 17 Dec 2026 04:07:25 +0000</pubDate>
+<description>From www.theatlantic.com</description>
+<content:encoded><![CDATA[<p>From www.theatlantic.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)</title>
+<link>https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tlu5a4ho24</guid>
+<pubDate>Thu, 17 Dec 2026 04:02:02 +0000</pubDate>
+<description>From www.forbes.com</description>
+<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune)</title>
 <link>https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/</link>
@@ -333,9 +509,9 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s6a73dxm2s</guid>
 <pubDate>Wed, 16 Dec 2026 14:25:34 +0000</pubDate>
 <description>Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.</description>
-<content:encoded><![CDATA[<p><img src="https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162323" alt="" /></p><p>Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.</p>]]></content:encoded>
-<media:content url="https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162323" medium="image" />
-<media:thumbnail url="https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162323" />
+<content:encoded><![CDATA[<p><img src="https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162321" alt="" /></p><p>Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.</p>]]></content:encoded>
+<media:content url="https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162321" medium="image" />
+<media:thumbnail url="https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162321" />
 </item>
 <item>
 <title>At the G20, President Xi courted US allies to join China&#x27;s AI body; sources say the EU and the UK are actively seeking Beijing&#x27;s cooperation on AI safeguards (Rebecca Choong Wilkins/Bloomberg)</title>
@@ -610,10 +786,8 @@
 <link>https://x.com/manifesthq/status/2132898323409646062</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rcuorply2v</guid>
 <pubDate>Wed, 16 Dec 2026 06:15:57 +0000</pubDate>
-<description>Introducing Manifest</description>
-<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/media/HZjkggXbMAA3hQF?format=webp&amp;name=large" alt="" /></p><p>Introducing Manifest</p>]]></content:encoded>
-<media:content url="https://pbs.twimg.com/media/HZjkggXbMAA3hQF?format=webp&amp;name=large" medium="image" />
-<media:thumbnail url="https://pbs.twimg.com/media/HZjkggXbMAA3hQF?format=webp&amp;name=large" />
+<description>From x.com</description>
+<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
 </item>
 <item>
 <title>At a House China committee hearing with TikTok US&#x27;s chief security officer, several lawmakers questioned whether the app is truly free of ByteDance&#x27;s influence (Elena Eisenstadt/Bloomberg)</title>
@@ -700,196 +874,6 @@
 <pubDate>Wed, 16 Dec 2026 02:26:02 +0000</pubDate>
 <description>From www.bloomberg.com</description>
 <content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay (Anthropic)</title>
-<link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qsnzuhn62c</guid>
-<pubDate>Wed, 16 Dec 2026 01:25:54 +0000</pubDate>
-<description>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg" alt="" /></p><p>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg" medium="image" />
-<media:thumbnail url="https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg" />
-</item>
-<item>
-<title>Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)</title>
-<link>https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qrta3ikp2m</guid>
-<pubDate>Wed, 16 Dec 2026 01:10:54 +0000</pubDate>
-<description>From www.forbes.com</description>
-<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M (Debby Wu/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM4MTY4NCwiZXhwIjoxNzk3OTg2NDg0LCJhcnRpY2xlSWQiOiJUUTQxVElUOTZPU0gwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.m9hXcRUl3Y3xZld813OQ4nSK_tH0OvjNWxIL-D3itOI</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qrdlxxhu2n</guid>
-<pubDate>Wed, 16 Dec 2026 01:02:10 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Jensen Huang admitted at a classified House hearing last week to having sex with more foreign nationals than he&#x27;d acknowledged, including one in Taiwan (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qqhrwno42l</guid>
-<pubDate>Wed, 16 Dec 2026 00:46:37 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Doppel, which makes an AI social engineering detection service, raised a $150M Series D led by 9Yards at a $1.25B valuation, up from $600M+ in November 2025 (Duncan Riley/SiliconANGLE)</title>
-<link>https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qpdtfz522s</guid>
-<pubDate>Wed, 16 Dec 2026 00:26:30 +0000</pubDate>
-<description>Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing - SiliconANGLE</description>
-<content:encoded><![CDATA[<p><img src="https://images.siliconangle.com/blogs.dir/1/files/2026/12/Doppel_Press_Release_Thumbnail_04-800x450.png" alt="" /></p><p>Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing - SiliconANGLE</p>]]></content:encoded>
-<media:content url="https://images.siliconangle.com/blogs.dir/1/files/2026/12/Doppel_Press_Release_Thumbnail_04-800x450.png" medium="image" />
-<media:thumbnail url="https://images.siliconangle.com/blogs.dir/1/files/2026/12/Doppel_Press_Release_Thumbnail_04-800x450.png" />
-</item>
-<item>
-<title>The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge)</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qnnxppsw2d</guid>
-<pubDate>Tue, 15 Dec 2026 23:56:23 +0000</pubDate>
-<description>The Wikipedia operator said it doesn’t expect skyrocketing costs to ease up any time soon.﻿</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>The Wikipedia operator said it doesn’t expect skyrocketing costs to ease up any time soon.﻿</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>The draft US SAFE AI Act would make developers liable for foreseeable harm from frontier models and let CAISI block open-weight releases over safety issues (Bruno Ferreira/Tom&#x27;s Hardware)</title>
-<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qn4ewozr2r</guid>
-<pubDate>Tue, 15 Dec 2026 23:46:33 +0000</pubDate>
-<description>SAFE and TRACE bills aim to offer long-awaited AI regulation — yet they may bring everything that was bargained for, but nothing that was desired</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.mos.cms.futurecdn.net/JQNYcPkfombbr8LVx3ufSF-1920-80.jpg" alt="" /></p><p>SAFE and TRACE bills aim to offer long-awaited AI regulation — yet they may bring everything that was bargained for, but nothing that was desired</p>]]></content:encoded>
-<media:content url="https://cdn.mos.cms.futurecdn.net/JQNYcPkfombbr8LVx3ufSF-1920-80.jpg" medium="image" />
-<media:thumbnail url="https://cdn.mos.cms.futurecdn.net/JQNYcPkfombbr8LVx3ufSF-1920-80.jpg" />
-</item>
-<item>
-<title>SemiAnalysis: OpenAI&#x27;s Jalapeño chip beats Nvidia&#x27;s Vera Rubin NVL72 on performance per watt running Meta&#x27;s Muse Spark Open in an agentic inference benchmark (@semianalysis_)</title>
-<link>https://x.com/semianalysis_/status/2132922319513239687</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qktvcjvy2n</guid>
-<pubDate>Tue, 15 Dec 2026 23:06:00 +0000</pubDate>
-<description>BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 To prove that it is a general-purpose chip, OpenAI submitted it on Meta’s Muse Spark Open 816B and stil…</description>
-<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/media/HZmpi-3WMAAtHw_?format=webp&amp;name=large" alt="" /></p><p>BREAKING NEWS🚨: @OpenAI submits its FIRST Jalapeño in-house AI chip to the agentic inference benchmark (AgentX), and it gets up to 17x better perf per watt than even NVIDIA Vera Rubin NVL72 🚀 To prove that it is a general-purpose chip, OpenAI submitted it on Meta’s Muse Spark Open 816B and stil…</p>]]></content:encoded>
-<media:content url="https://pbs.twimg.com/media/HZmpi-3WMAAtHw_?format=webp&amp;name=large" medium="image" />
-<media:thumbnail url="https://pbs.twimg.com/media/HZmpi-3WMAAtHw_?format=webp&amp;name=large" />
-</item>
-<item>
-<title>Anthropic details seven principles for laws requiring embedded evaluators at frontier AI companies, including letting governments act on evaluators&#x27; findings (Anthropic)</title>
-<link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qjhkl7uj2e</guid>
-<pubDate>Tue, 15 Dec 2026 22:41:13 +0000</pubDate>
-<description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg" alt="" /></p><p>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg" medium="image" />
-<media:thumbnail url="https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg" />
-</item>
-<item>
-<title>Google releases Gemini Decision 2, saying it is faster and improves multimodal and long-context accuracy; it ties for #1 on Artificial Analysis&#x27; Decision Index (Google)</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qhrfqr6p2w</guid>
-<pubDate>Tue, 15 Dec 2026 22:10:56 +0000</pubDate>
-<description>Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.</description>
-<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png" alt="" /></p><p>Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.</p>]]></content:encoded>
-<media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png" medium="image" />
-<media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png" />
-</item>
-<item>
-<title>Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot (Emma Roth/The Verge)</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qg3nsvkn2n</guid>
-<pubDate>Tue, 15 Dec 2026 21:40:52 +0000</pubDate>
-<description>What if an AI app had all your chats?</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C93.077370564282&amp;w=1200" alt="" /></p><p>What if an AI app had all your chats?</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C93.077370564282&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&amp;strip=all&amp;crop=0%2C0%2C100%2C93.077370564282&amp;w=1200" />
-</item>
-<item>
-<title>Coinbase launches perpetual futures on 55 stocks, including Apple and Nvidia, and 2 ETFs for US customers, as it seeks to reduce its reliance on crypto trading (Tanaya Macheel/CNBC)</title>
-<link>https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qeoygboh2r</guid>
-<pubDate>Tue, 15 Dec 2026 21:15:53 +0000</pubDate>
-<description>The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald&#x27;s, Berkshire Hathaway, Nvidia and Apple.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108146289-1747336602924-gettyimages-1312540542-_dsc9048.jpeg?v=1759487794&amp;w=1920&amp;h=1080" alt="" /></p><p>The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald&#x27;s, Berkshire Hathaway, Nvidia and Apple.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108146289-1747336602924-gettyimages-1312540542-_dsc9048.jpeg?v=1759487794&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108146289-1747336602924-gettyimages-1312540542-_dsc9048.jpeg?v=1759487794&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Sources: a Microsoft exec told staff that Copilot now has 80M+ weekly commercial users across paid and free tiers, more than double the figure from a year ago (Brody Ford/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qdcezpa72e</guid>
-<pubDate>Tue, 15 Dec 2026 20:50:57 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Google makes Gemini&#x27;s computer use, previously paid-only, free for English users in the US, India, Japan, and South Korea, and adds Apple app integrations (Abner Li/9to5Google)</title>
-<link>https://9to5google.com/2026/12/15/gemini-mac-messages-mail/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4qb2pze5x2v</guid>
-<pubDate>Tue, 15 Dec 2026 20:10:52 +0000</pubDate>
-<description>Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows.</description>
-<content:encoded><![CDATA[<p><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&amp;strip=all&amp;resize=1200,628" alt="" /></p><p>Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows.</p>]]></content:encoded>
-<media:content url="https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&amp;strip=all&amp;resize=1200,628" medium="image" />
-<media:thumbnail url="https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&amp;strip=all&amp;resize=1200,628" />
-</item>
-<item>
-<title>A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps&#x27; data, saying it works on 27.3 RC and Apple was notified in July (Bill Mann/CyberInsider)</title>
-<link>https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4q6bgeo3n23</guid>
-<pubDate>Tue, 15 Dec 2026 19:20:56 +0000</pubDate>
-<description>A new zero-day exploit dubbed “hotd0g” allows iOS apps to bypass restrictions and gain read and write access to data belonging to other apps.</description>
-<content:encoded><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/iOS-zero-day-lets-apps-escape-sandbox-and-access-private-data.jpg" alt="" /></p><p>A new zero-day exploit dubbed “hotd0g” allows iOS apps to bypass restrictions and gain read and write access to data belonging to other apps.</p>]]></content:encoded>
-<media:content url="https://cyberinsider.com/wp-content/uploads/2026/12/iOS-zero-day-lets-apps-escape-sandbox-and-access-private-data.jpg" medium="image" />
-<media:thumbnail url="https://cyberinsider.com/wp-content/uploads/2026/12/iOS-zero-day-lets-apps-escape-sandbox-and-access-private-data.jpg" />
-</item>
-<item>
-<title>Aurascape, which offers enterprise security tools to mitigate AI agent risks, raised a $55M Series B, taking its total funding to $100M+ in under two years (Morgan Chittum/Fortune)</title>
-<link>https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4q4uq7grg23</guid>
-<pubDate>Tue, 15 Dec 2026 18:55:56 +0000</pubDate>
-<description>&quot;We didn&#x27;t try to build AI security features like 80 other startups did,&quot; CEO Moinul Khan told Fortune.</description>
-<content:encoded><![CDATA[<p><img src="https://fortune.com/img-assets/wp-content/uploads/2026/12/umesh_and_moinul_01-e1797354703290.jpg?resize=1200,600" alt="" /></p><p>&quot;We didn&#x27;t try to build AI security features like 80 other startups did,&quot; CEO Moinul Khan told Fortune.</p>]]></content:encoded>
-<media:content url="https://fortune.com/img-assets/wp-content/uploads/2026/12/umesh_and_moinul_01-e1797354703290.jpg?resize=1200,600" medium="image" />
-<media:thumbnail url="https://fortune.com/img-assets/wp-content/uploads/2026/12/umesh_and_moinul_01-e1797354703290.jpg?resize=1200,600" />
-</item>
-<item>
-<title>Google launches Lyria 4, a music generation model that plans a timestamped song outline before rendering audio and lets users edit one section or instrument (Google)</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4q2w5yj542m</guid>
-<pubDate>Tue, 15 Dec 2026 18:20:57 +0000</pubDate>
-<description>Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.</description>
-<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" alt="" /></p><p>Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.</p>]]></content:encoded>
-<media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" medium="image" />
-<media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" />
-</item>
-<item>
-<title>Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4pzag6pcm2d</guid>
-<pubDate>Tue, 15 Dec 2026 17:50:53 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes (Frederic Lardinois/The New Stack)</title>
-<link>https://thenewstack.io/nvidia-nemotron-decision-model/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4pxtybtps2l</guid>
-<pubDate>Tue, 15 Dec 2026 17:26:02 +0000</pubDate>
-<description>Nvidia&#x27;s Nemotron 3.5 Decision is an open 8B model that makes quick routing, security, and tool calls for AI agents without having to reason through them.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2025/12/ac9a49ad-img_0477-edit-scaled.jpg" alt="" /></p><p>Nvidia&#x27;s Nemotron 3.5 Decision is an open 8B model that makes quick routing, security, and tool calls for AI agents without having to reason through them.</p>]]></content:encoded>
-<media:content url="https://cdn.thenewstack.io/media/2025/12/ac9a49ad-img_0477-edit-scaled.jpg" medium="image" />
-<media:thumbnail url="https://cdn.thenewstack.io/media/2025/12/ac9a49ad-img_0477-edit-scaled.jpg" />
-</item>
-<item>
-<title>AI interpretability startup Goodfire raised $200M led by NEA at a $2.1B post-money valuation and says it plans to spend $10M+ to reverse-engineer a Qwen model (Reed Albergotti/Semafor)</title>
-<link>https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4pxbzohdh2w</guid>
-<pubDate>Tue, 15 Dec 2026 17:16:00 +0000</pubDate>
-<description>The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the “neurons” in AI models.</description>
-<content:encoded><![CDATA[<p><img src="https://img.semafor.com/6b7308e0a2995b63f5327989db222f2c4edc2504-1920x1080.png?rect=0,36,1920,1008&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>The startup, now valued at $2.1 billion, is working with OpenAI and other frontier labs to make sense of the “neurons” in AI models.</p>]]></content:encoded>
-<media:content url="https://img.semafor.com/6b7308e0a2995b63f5327989db222f2c4edc2504-1920x1080.png?rect=0,36,1920,1008&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" />
-<media:thumbnail url="https://img.semafor.com/6b7308e0a2995b63f5327989db222f2c4edc2504-1920x1080.png?rect=0,36,1920,1008&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
 </item>
 </channel>
 </rss>
