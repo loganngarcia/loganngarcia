@@ -5,8 +5,288 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:27:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:38:57 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar (Randall Williams/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9f5c6eb6fbb2809eef74.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u5forsnz2m</guid>
+<pubDate>Thu, 17 Dec 2026 09:16:04 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round" rel="related" type="text/html" />
+<description>Teamworks, which makes operations software for the sports industry, has raised $390 million in a deal that values the company at $2.1 billion.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" alt="" /></p><p>Teamworks, which makes operations software for the sports industry, has raised $390 million in a deal that values the company at $2.1 billion.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (Todd Bishop/GeekWire)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/93c4d1c5e38462cfab8a.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u3yxjksq2c</guid>
+<pubDate>Thu, 17 Dec 2026 08:51:03 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/" rel="related" type="text/html" />
+<description>Microsoft’s preliminary review traces Sunday’s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" alt="" /></p><p>Microsoft’s preliminary review traces Sunday’s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off.</p><p><a href="https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" />
+<enclosure url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9fad1bbb4a78ea06e4b7.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ty4saqod2v</guid>
+<pubDate>Thu, 17 Dec 2026 07:41:37 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack" rel="related" type="text/html" />
+<description>Using Glyph Machina and Fable 5.2 to recover a new chapter in the life of the young William Shakespeare</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png" alt="" /></p><p>Using Glyph Machina and Fable 5.2 to recover a new chapter in the life of the young William Shakespeare</p><p><a href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21miUt%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/302a2d6837076b597ef4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4txjzodpz2p</guid>
+<pubDate>Thu, 17 Dec 2026 07:31:07 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&amp;smid=nytcore-ios-share" rel="related" type="text/html" />
+<description>They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F2026-11-20-ransomware-index%2F2026-11-20-ransomware-index-facebookJumbo-v3.png%3Fgift%3D1" alt="" /></p><p>They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.</p><p><a href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&amp;smid=nytcore-ios-share">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F2026-11-20-ransomware-index%2F2026-11-20-ransomware-index-facebookJumbo-v3.png%3Fgift%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F2026-11-20-ransomware-index%2F2026-11-20-ransomware-index-facebookJumbo-v3.png%3Fgift%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F2026-11-20-ransomware-index%2F2026-11-20-ransomware-index-facebookJumbo-v3.png%3Fgift%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5ceae9e81c7b69d2145e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4txcyvzte2n</guid>
+<pubDate>Thu, 17 Dec 2026 07:27:12 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157" rel="related" type="text/html" />
+<description>Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F07293f1f-36f2-47ca-a909-09ef533a76ae.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry</p><p><a href="https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F07293f1f-36f2-47ca-a909-09ef533a76ae.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F07293f1f-36f2-47ca-a909-09ef533a76ae.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F07293f1f-36f2-47ca-a909-09ef533a76ae.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5d5f694a882697b1dfd0.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4twy3deqt2w</guid>
+<pubDate>Thu, 17 Dec 2026 07:21:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" rel="related" type="text/html" />
+<description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" alt="" /></p><p>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</p><p><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" />
+<enclosure url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Intel is working with Japan's Toray to improve chip substrate production quality, a key constraint on Intel's ability to expand chip packaging capacity (Cheng Ting-Fang/Nikkei Asia)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/99048749c6581da3bf34.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4twp2utsv2c</guid>
+<pubDate>Thu, 17 Dec 2026 07:16:03 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck" rel="related" type="text/html" />
+<description>Bonding technology emerges as key enabler of increasingly powerful AI chips</description>
+<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" alt="" /></p><p>Bonding technology emerges as key enabler of increasingly powerful AI chips</p><p><a href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" />
+<enclosure url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F5%2F5%2F8%2F13568556-6-eng-GB%2Fd95293f93a1a-microboard.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Howard Lutnick and South Korea's presidential office deny an FT report that the US sought a 15% stake in Samsung ahead of the two countries' August 2025 summit (Jenny Lee/CNBC)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/1d53bf785e0f92fd70e2.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tw5b6nly2c</guid>
+<pubDate>Thu, 17 Dec 2026 07:06:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html" rel="related" type="text/html" />
+<description>U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" alt="" /></p><p>U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.</p><p><a href="https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" />
+<enclosure url="https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Filing: CXMT agrees to acquire a ~3% stake in ZTE for ~$340M, a sign that companies across China's chip supply chain are forging closer ties (Lorretta Chen/Nikkei Asia)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/37f84565b41642218338.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tuzi5h2a2p</guid>
+<pubDate>Thu, 17 Dec 2026 06:46:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte" rel="related" type="text/html" />
+<description>Memory maker's $340mn investment could boost domestic server development</description>
+<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" alt="" /></p><p>Memory maker's $340mn investment could boost domestic server development</p><p><a href="https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" />
+<enclosure url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F0%2F4%2F13624086-1-eng-GB%2F340a9e70972a-1.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>As of Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap "Google Technical Information" retention at 30 days (Aamir Siddiqui/Android Authority)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/024f3d8f933a564c0782.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tuhilv652m</guid>
+<pubDate>Thu, 17 Dec 2026 06:36:01 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/" rel="related" type="text/html" />
+<description>Google's new Workspace AI rules enforce a 30-day data retention limit and mandatory MCP server routing for AI agents.</description>
+<content:encoded><![CDATA[<p><img src="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" alt="" /></p><p>Google's new Workspace AI rules enforce a 30-day data retention limit and mandatory MCP server routing for AI agents.</p><p><a href="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" />
+<enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>In written testimony for Thursday's Senate Banking Committee hearing, Howard Lutnick says the Commerce Department "augmented and enhanced" chip export controls (Jasper Goodman/Politico)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/be3f9c899e375fee612a.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ttvqikua2d</guid>
+<pubDate>Thu, 17 Dec 2026 06:26:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462" rel="related" type="text/html" />
+<description>The secretary will defend his department’s handling of export restrictions Thursday, according to a copy of his written testimony obtained by POLITICO.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fb439d97%2F2147483647%2Fresize%2F1200x%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F4f%252Fe5%252F0da0e50a401e9acbb2d3f5086d31%252Fhttps-delivery-gettyimages.com%252Fdownloads%252F2308640603" alt="" /></p><p>The secretary will defend his department’s handling of export restrictions Thursday, according to a copy of his written testimony obtained by POLITICO.</p><p><a href="https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fb439d97%2F2147483647%2Fresize%2F1200x%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F4f%252Fe5%252F0da0e50a401e9acbb2d3f5086d31%252Fhttps-delivery-gettyimages.com%252Fdownloads%252F2308640603" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fb439d97%2F2147483647%2Fresize%2F1200x%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F4f%252Fe5%252F0da0e50a401e9acbb2d3f5086d31%252Fhttps-delivery-gettyimages.com%252Fdownloads%252F2308640603" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.politico.com%2Fdims4%2Fdefault%2Fb439d97%2F2147483647%2Fresize%2F1200x%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fstatic.politico.com%252F4f%252Fe5%252F0da0e50a401e9acbb2d3f5086d31%252Fhttps-delivery-gettyimages.com%252Fdownloads%252F2308640603" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: the UK is preparing to pause offers for grid connections to projects due to connect after 2030, dealing huge setbacks to developers of data centers (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/351032d04fdef3a745fe.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ttmoymmv2s</guid>
+<pubDate>Thu, 17 Dec 2026 06:21:02 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373" rel="related" type="text/html" />
+<description>Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F074b556c-40d8-48af-a3fc-2fc8ca289915.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects</p><p><a href="https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F074b556c-40d8-48af-a3fc-2fc8ca289915.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F074b556c-40d8-48af-a3fc-2fc8ca289915.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F074b556c-40d8-48af-a3fc-2fc8ca289915.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially (Rodrigo Ramirez/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/af98f02b2cc18e68daf1.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ttebrz542l</guid>
+<pubDate>Thu, 17 Dec 2026 06:16:19 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/" rel="related" type="text/html" />
+<description>Travel agency Yatra Online said on Monday it has agreed ​to sell up to 62.66% ‌stake in Yatra India to travel platform ixigo for 10.81 billion rupees ($117.27 ​million).</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Travel agency Yatra Online said on Monday it has agreed ​to sell up to 62.66% ‌stake in Yatra India to travel platform ixigo for 10.81 billion rupees ($117.27 ​million).</p><p><a href="https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5383393c0bdec8936b0a.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tro426dr2e</guid>
+<pubDate>Thu, 17 Dec 2026 05:46:02 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction" rel="related" type="text/html" />
+<description>PJM Interconnection LLC is looking to overhaul how it lines up power capacity in a bid to meet surging demand from data centers.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQximHpC.Tjw%2Fv0%2F1200x800.jpg" alt="" /></p><p>PJM Interconnection LLC is looking to overhaul how it lines up power capacity in a bid to meet surging demand from data centers.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQximHpC.Tjw%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQximHpC.Tjw%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQximHpC.Tjw%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Sergey Brin's growing role in Google's AI strategy marks a shift toward commercial goals, prompting execs including Jeff Dean and Noam Shazeer to leave (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a49aeaae9a8ab09354d3.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4trfztocd23</guid>
+<pubDate>Thu, 17 Dec 2026 05:41:31 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0" rel="related" type="text/html" />
+<description>The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F02583a97-908f-49b4-8772-512d476e4c86.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals</p><p><a href="https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F02583a97-908f-49b4-8772-512d476e4c86.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F02583a97-908f-49b4-8772-512d476e4c86.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F02583a97-908f-49b4-8772-512d476e4c86.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Docs: Google executives said it was too much of a "boy scout" in its strategy promoting Gemini to kids, telling workers to "stop playing nice" and go "hardcore" (Julia Love/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/17562ceae6e3ebd881e6.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4to25rvga2s</guid>
+<pubDate>Thu, 17 Dec 2026 04:41:11 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show" rel="related" type="text/html" />
+<description>Some Google employees were uncomfortable with the company’s aggressive plan to push its Gemini AI chatbot to kids, but they worried their superiors would frown on any safeguards that might hinder the ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi0e303vWX508%2Fv0%2F1200x800.jpg" alt="" /></p><p>Some Google employees were uncomfortable with the company’s aggressive plan to push its Gemini AI chatbot to kids, but they worried their superiors would frown on any safeguards that might hinder the ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi0e303vWX508%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi0e303vWX508%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi0e303vWX508%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>X announces that X Money is now available to all US users, after launching it in July to US Premium and Premium+ subscribers (Zac Hall/9to5Mac)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e6d0257cf0158a398864.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tmw2y7gw2t</guid>
+<pubDate>Thu, 17 Dec 2026 04:21:00 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/" rel="related" type="text/html" />
+<description>X Money is now available to US users without a paid subscription. Send money from the X app on iPhone and add the X Card to Apple Wallet.</description>
+<content:encoded><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" alt="" /></p><p>X Money is now available to US users without a paid subscription. Send money from the X app on iPhone and add the X Card to Apple Wallet.</p><p><a href="https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" medium="image" type="image/webp" />
+<media:thumbnail url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" />
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?resize=1200,628" type="image/webp" length="0" />
+</item>
+<item>
+<title>Filing: Allstate says it believes AI-driven cyberattacks beginning November 18 forced it to take applications offline after detecting suspicious activity (Sarah Perez/TechCrunch)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/244b9197c2f15eb2b115.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tmn47rtv2l</guid>
+<pubDate>Thu, 17 Dec 2026 04:15:59 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" rel="related" type="text/html" />
+<description>The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" alt="" /></p><p>The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.</p><p><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" />
+<enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy (Gilad Edelman/The Atlantic)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/46733314aaa1081446dd.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tm5rgmg22l</guid>
+<pubDate>Thu, 17 Dec 2026 04:07:25 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share" rel="related" type="text/html" />
+<description>People who claim that AI detectors don’t work are the best friends a chatbot author could ask for.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.theatlantic.com%2Fthumbor%2FJgtPoA_ZBpZbW5dLUznlZJoQsyE%3D%2F0x61%3A2876x1559%2F1200x625%2Ffilters%3Awatermark%28https%3A%2F%2Fcdn.theatlantic.com%2Fmedia%2Ffiles%2Fbadge_2x.png%2C-20%2C20%2C0%2C33%29%2Fmedia%2Fimg%2Fmt%2F2026%2F12%2F2026_12_15_pangram%2Foriginal.jpg" alt="" /></p><p>People who claim that AI detectors don’t work are the best friends a chatbot author could ask for.</p><p><a href="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.theatlantic.com%2Fthumbor%2FJgtPoA_ZBpZbW5dLUznlZJoQsyE%3D%2F0x61%3A2876x1559%2F1200x625%2Ffilters%3Awatermark%28https%3A%2F%2Fcdn.theatlantic.com%2Fmedia%2Ffiles%2Fbadge_2x.png%2C-20%2C20%2C0%2C33%29%2Fmedia%2Fimg%2Fmt%2F2026%2F12%2F2026_12_15_pangram%2Foriginal.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.theatlantic.com%2Fthumbor%2FJgtPoA_ZBpZbW5dLUznlZJoQsyE%3D%2F0x61%3A2876x1559%2F1200x625%2Ffilters%3Awatermark%28https%3A%2F%2Fcdn.theatlantic.com%2Fmedia%2Ffiles%2Fbadge_2x.png%2C-20%2C20%2C0%2C33%29%2Fmedia%2Fimg%2Fmt%2F2026%2F12%2F2026_12_15_pangram%2Foriginal.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.theatlantic.com%2Fthumbor%2FJgtPoA_ZBpZbW5dLUznlZJoQsyE%3D%2F0x61%3A2876x1559%2F1200x625%2Ffilters%3Awatermark%28https%3A%2F%2Fcdn.theatlantic.com%2Fmedia%2Ffiles%2Fbadge_2x.png%2C-20%2C20%2C0%2C33%29%2Fmedia%2Fimg%2Fmt%2F2026%2F12%2F2026_12_15_pangram%2Foriginal.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership (Richard Nieva/Forbes)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d6577330a9b0b9a3f329.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4tlu5a4ho24</guid>
+<pubDate>Thu, 17 Dec 2026 04:02:02 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/" rel="related" type="text/html" />
+<description>After a cyberattack hit Mercor late last month, Google paused its work with the startup as well, Forbes earlier reported. Anthropic’s pause is the latest setback for Mercor’s business.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b23481ef881f43bd8f93613%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" alt="" /></p><p>After a cyberattack hit Mercor late last month, Google paused its work with the startup as well, Forbes earlier reported. Anthropic’s pause is the latest setback for Mercor’s business.</p><p><a href="https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b23481ef881f43bd8f93613%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b23481ef881f43bd8f93613%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b23481ef881f43bd8f93613%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/36a07158b061a913b7bb.html</link>
@@ -29,8 +309,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html" rel="related" type="text/html" />
-<description>The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-resy%2F16xp-resy-facebookJumbo.png" alt="" /></p><p>The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.</p><p><a href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html">Open Original Article</a></p>]]></content:encoded>
+<description>The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-resy%2F16xp-resy-facebookJumbo.png" alt="" /></p><p>The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.</p><p><a href="https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-resy%2F16xp-resy-facebookJumbo.png" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-resy%2F16xp-resy-facebookJumbo.png" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-resy%2F16xp-resy-facebookJumbo.png" type="image/jpeg" length="0" />
@@ -86,10 +366,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/" rel="related" type="text/html" />
 <description>A US bankruptcy judge on Wednesday allowed Character.AI to sell its ‌app and chatbot business for $24.7 million, overruling an objection from a bidder that offered more money but was disqualified from...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>A US bankruptcy judge on Wednesday allowed Character.AI to sell its ‌app and chatbot business for $24.7 million, overruling an objection from a bidder that offered more money but was disqualified from...</p><p><a href="https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F466BJJQ7PVGY5O53NZ3KL65MHM.png%3Fauth%3Db9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTY7WK5XKYBIHPBVPYXXDTBJ3Q4.jpg%3Fauth%3Dd4d438590dd2eae2a7ce5d9e7b5be56babbafefefda8049c02d45b969b791ef6%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>A US bankruptcy judge on Wednesday allowed Character.AI to sell its ‌app and chatbot business for $24.7 million, overruling an objection from a bidder that offered more money but was disqualified from...</p><p><a href="https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTY7WK5XKYBIHPBVPYXXDTBJ3Q4.jpg%3Fauth%3Dd4d438590dd2eae2a7ce5d9e7b5be56babbafefefda8049c02d45b969b791ef6%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTY7WK5XKYBIHPBVPYXXDTBJ3Q4.jpg%3Fauth%3Dd4d438590dd2eae2a7ce5d9e7b5be56babbafefefda8049c02d45b969b791ef6%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTY7WK5XKYBIHPBVPYXXDTBJ3Q4.jpg%3Fauth%3Dd4d438590dd2eae2a7ce5d9e7b5be56babbafefefda8049c02d45b969b791ef6%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)</title>
@@ -563,283 +843,6 @@
 <media:content url="https://blog.cloudflare.com/_emdash/api/media/file/01M9XX59W4C2Y41AKC939Q99GG.png" medium="image" type="image/png" />
 <media:thumbnail url="https://blog.cloudflare.com/_emdash/api/media/file/01M9XX59W4C2Y41AKC939Q99GG.png" />
 <enclosure url="https://blog.cloudflare.com/_emdash/api/media/file/01M9XX59W4C2Y41AKC939Q99GG.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Sources: Howard Lutnick intervened in November to raise cybersecurity concerns about OpenAI's GPT-6.2 models, delaying their release by roughly a week (The Information)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d8656303d20ba4f09a60.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s5glb5zq2v</guid>
-<pubDate>Wed, 16 Dec 2026 14:11:14 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week" rel="related" type="text/html" />
-<description>In November, OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models. Lutnick raised concerns late in the review process about the models’ safeguards and their willingness to answer cyber-related queries, ...</description>
-<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/production/articles/18386/1d0fac8e-9225-4335-b179-6d7b0b327a59.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" alt="" /></p><p>In November, OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models. Lutnick raised concerns late in the review process about the models’ safeguards and their willingness to answer cyber-related queries, ...</p><p><a href="https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://tii.imgix.net/production/articles/18386/1d0fac8e-9225-4335-b179-6d7b0b327a59.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" medium="image" type="image/png" />
-<media:thumbnail url="https://tii.imgix.net/production/articles/18386/1d0fac8e-9225-4335-b179-6d7b0b327a59.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" />
-<enclosure url="https://tii.imgix.net/production/articles/18386/1d0fac8e-9225-4335-b179-6d7b0b327a59.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" type="image/png" length="0" />
-</item>
-<item>
-<title>Meta's new teen rules limit users aged 13 to 17 to a default two-hour cumulative daily scrolling cap from February and mute notifications during school hours (Mia Sato/The Verge)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4ffe440aa5cbd78f7145.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s43nmm2p2t</guid>
-<pubDate>Wed, 16 Dec 2026 13:47:14 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens" rel="related" type="text/html" />
-<description>The biggest changes will begin in February.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>The biggest changes will begin in February.</p><p><a href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Skydive hands-on: an impressive and weird experience with its own independent cursor; a few hours of spreadsheet tasks consumed 75% of the $100 Pro allowance (Allison Johnson/The Verge)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3e457bc6400d79a1e3c8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s3hxaimw2d</guid>
-<pubDate>Wed, 16 Dec 2026 13:36:13 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on" rel="related" type="text/html" />
-<description>Skydive is a surprisingly helpful silent partner.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200" alt="" /></p><p>Skydive is a surprisingly helpful silent partner.</p><p><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200" />
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Saudi Arabia's PIF plans to merge its ownership stake in EA into its Savvy Games unit, forming new entity Savvy Entertainment; EA CEO Andrew Wilson will lead it (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2a8f81090c21306590be.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s2q5wyvg2u</guid>
-<pubDate>Wed, 16 Dec 2026 13:22:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant" rel="related" type="text/html" />
-<description>Saudi Arabia’s wealth fund plans to fold its ownership stake in Electronic Arts Inc. into its Savvy Games unit, forming a global gaming giant that brings together blockbuster titles like Madden NFL an...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dQ8N667WS4%2Fv1%2F1200x800.jpg" alt="" /></p><p>Saudi Arabia’s wealth fund plans to fold its ownership stake in Electronic Arts Inc. into its Savvy Games unit, forming a global gaming giant that brings together blockbuster titles like Madden NFL an...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dQ8N667WS4%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dQ8N667WS4%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fi2dQ8N667WS4%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Internal docs: Meta faced an 847 MW shortfall against its goal to bring 2.1 GW of data center capacity online in 2026, though a source says it shrank to ~300 MW (Paresh Dave/Wired)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/07895c5580e4c666c917.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s2moksub2r</guid>
-<pubDate>Wed, 16 Dec 2026 13:20:58 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/" rel="related" type="text/html" />
-<description>Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.</description>
-<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b226c8de1d46fefaa27039a/191:100/w_1280,c_limit/GettyImages-2290400797.jpg" alt="" /></p><p>Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.</p><p><a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://media.wired.com/photos/6b226c8de1d46fefaa27039a/191:100/w_1280,c_limit/GettyImages-2290400797.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://media.wired.com/photos/6b226c8de1d46fefaa27039a/191:100/w_1280,c_limit/GettyImages-2290400797.jpg" />
-<enclosure url="https://media.wired.com/photos/6b226c8de1d46fefaa27039a/191:100/w_1280,c_limit/GettyImages-2290400797.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Databricks is raising $4B led by TPG, Clearlake, JPMorgan, and T. Rowe Price at a $236B valuation and says it crossed an $8B annual revenue run rate in Q3 (Belle Lin/Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/52a026f0e6b5ac281e0c.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4s22xfl3q2n</guid>
-<pubDate>Wed, 16 Dec 2026 13:11:03 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
-<description>The startup is raising $4 billion and has reached an annual revenue run rate of $8 billion.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-16783238%2Fsocial" alt="" /></p><p>The startup is raising $4 billion and has reached an annual revenue run rate of $8 billion.</p><p><a href="https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-16783238%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-16783238%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-16783238%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Ramp raised $3B led by Coatue, Thrive Capital, Founders Fund, and TPG at a $78B valuation, up from $60B in October, and says annualized revenue passed $2.5B (Rebecca Torrence/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/68892bfc800a1c6ea6cc.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rzucirf52d</guid>
-<pubDate>Wed, 16 Dec 2026 13:07:20 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round" rel="related" type="text/html" />
-<description>Corporate spending management platform Ramp has raised a new funding round at a $78 billion valuation, marking its third large financing deal of the year and cementing its place as one of the world’s ...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGXoI6K86RJc%2Fv1%2F1200x800.jpg" alt="" /></p><p>Corporate spending management platform Ramp has raised a new funding round at a $78 billion valuation, marking its third large financing deal of the year and cementing its place as one of the world’s ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGXoI6K86RJc%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGXoI6K86RJc%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGXoI6K86RJc%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>An open letter signed by AI researchers, engineers, and organizations urges Congress to protect open-source and open-weight AI against laws like the TRACE Act (The Open Intelligence Foundation)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8aae19edda240730bc5f.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rzrqgvp523</guid>
-<pubDate>Wed, 16 Dec 2026 13:05:54 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://openintelligence.foundation/protect-open-models/" rel="related" type="text/html" />
-<description>Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.</description>
-<content:encoded><![CDATA[<p>Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.</p><p><a href="https://openintelligence.foundation/protect-open-models/">Open Original Article</a></p>]]></content:encoded>
-</item>
-<item>
-<title>California law enforcement recovers $200M of stolen Nvidia chips from two tractor-trailers, describing the heist as sophisticated, and arrests two suspects (Yan Zhuang/New York Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/74353ad90ef0e74baf34.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rz7wgrrb2e</guid>
-<pubDate>Wed, 16 Dec 2026 12:55:56 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html?unlocked_article_code=1.YVE.fVdn.C18O4ua-NDQM&amp;smid=url-share" rel="related" type="text/html" />
-<description>The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-chips-theft-ljzq%2F16xp-chips-theft-ljzq-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.</p><p><a href="https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html?unlocked_article_code=1.YVE.fVdn.C18O4ua-NDQM&amp;smid=url-share">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-chips-theft-ljzq%2F16xp-chips-theft-ljzq-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-chips-theft-ljzq%2F16xp-chips-theft-ljzq-facebookJumbo.jpg%3Fgift%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F16%2Fmultimedia%2F16xp-chips-theft-ljzq%2F16xp-chips-theft-ljzq-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Cloud security startup Cyera raised $1B at a $20B valuation, taking its total raised to $3.7B; a source says its revenue rose 3x in three years to $150M in 2026 (Rashi Shrivastava/Forbes)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/74c41f4a098a0faac5cf.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ryf2zlvp2l</guid>
-<pubDate>Wed, 16 Dec 2026 12:40:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="http://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/" rel="related" type="text/html" />
-<description>Five-year-old startup Cyera helps companies like AT&amp;T and Chipotle keep their data safe from AI-fueled cyber attacks and data leaks. Now it’s raised $1 billion to capitalize on the booming cybersecuri...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b2197b9c62b18fea5492a57%2F0x0.jpg%3Fformat%3Djpg%26crop%3D1919%2C1079%2Cx0%2Cy0%2Csafe%26height%3D900%26width%3D1600%26fit%3Dbounds" alt="" /></p><p>Five-year-old startup Cyera helps companies like AT&amp;T and Chipotle keep their data safe from AI-fueled cyber attacks and data leaks. Now it’s raised $1 billion to capitalize on the booming cybersecuri...</p><p><a href="http://www.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b2197b9c62b18fea5492a57%2F0x0.jpg%3Fformat%3Djpg%26crop%3D1919%2C1079%2Cx0%2Cy0%2Csafe%26height%3D900%26width%3D1600%26fit%3Dbounds" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b2197b9c62b18fea5492a57%2F0x0.jpg%3Fformat%3Djpg%26crop%3D1919%2C1079%2Cx0%2Cy0%2Csafe%26height%3D900%26width%3D1600%26fit%3Dbounds" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b2197b9c62b18fea5492a57%2F0x0.jpg%3Fformat%3Djpg%26crop%3D1919%2C1079%2Cx0%2Cy0%2Csafe%26height%3D900%26width%3D1600%26fit%3Dbounds" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over "ultrahazardous activity", seeking to halt new advanced AI models (Cecilia Kang/New York Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ed19967afed1c672de0e.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rxt5vm4d2u</guid>
-<pubDate>Wed, 16 Dec 2026 12:30:54 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&amp;smid=url-share" rel="related" type="text/html" />
-<description>A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15biz-AI-SUIT-jqpm%2F15biz-AI-SUIT-jqpm-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.</p><p><a href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&amp;smid=url-share">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15biz-AI-SUIT-jqpm%2F15biz-AI-SUIT-jqpm-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15biz-AI-SUIT-jqpm%2F15biz-AI-SUIT-jqpm-facebookJumbo.jpg%3Fgift%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15biz-AI-SUIT-jqpm%2F15biz-AI-SUIT-jqpm-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Q&amp;A with Mira Murati on Thinking Machines, the "painful" exit of her co-founders, her portrayal in Artificial, Sam Altman's OpenAI ouster, AI safety, and more (Steven Levy/Wired)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/466c26b8dc63a874eb56.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rxlf3kxb2c</guid>
-<pubDate>Wed, 16 Dec 2026 12:26:33 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/" rel="related" type="text/html" />
-<description>The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.</description>
-<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg" alt="" /></p><p>The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.</p><p><a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg" />
-<enclosure url="https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Blacklight Science used AI to analyze 1M+ scientific papers, finding 500 with possible errors or fraud; Nobel laureate David Baker is investigating his work (New York Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c535786005b9a64dffa8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rwye3eve23</guid>
-<pubDate>Wed, 16 Dec 2026 12:15:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html?unlocked_article_code=1.YFE.yfSU.QsJzirWKiiPc" rel="related" type="text/html" />
-<description>Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.</p><p><a href="https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html?unlocked_article_code=1.YFE.yfSU.QsJzirWKiiPc">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf-facebookJumbo.jpg%3Fgift%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F15%2Fmultimedia%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf%2F15SCI-AI-FRAUD-DISCOVERY-01-bhzf-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Howard Lutnick faces intense scrutiny over failures to stop Nvidia chip smuggling to China; a 2025 demand for a 15% Samsung stake caused a diplomatic incident (Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ae3a4a40df672fd497fa.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rvum3dto2u</guid>
-<pubDate>Wed, 16 Dec 2026 11:55:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b" rel="related" type="text/html" />
-<description>Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Facfd6896-8136-4be7-b86c-a083f7af6b9d.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers</p><p><a href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Facfd6896-8136-4be7-b86c-a083f7af6b9d.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Facfd6896-8136-4be7-b86c-a083f7af6b9d.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Facfd6896-8136-4be7-b86c-a083f7af6b9d.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Trump officials have leaked damaging dossiers and information about Howard Lutnick to Senate offices ahead of his Senate Banking Committee hearing (Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/332792920e775dc1f4f2.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rvcqpmoa2p</guid>
-<pubDate>Wed, 16 Dec 2026 11:45:56 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8?st=6cNMR4&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
-<description>Behind-the-scenes finger-pointing over how Nvidia chips ended up in China is pervading Washington, D.C.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-90459198%2Fsocial" alt="" /></p><p>Behind-the-scenes finger-pointing over how Nvidia chips ended up in China is pervading Washington, D.C.</p><p><a href="https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8?st=6cNMR4&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-90459198%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-90459198%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-90459198%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task (@intelligence_ai)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/89ca37b63f9a75b98db8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ruhs2cvo2s</guid>
-<pubDate>Wed, 16 Dec 2026 11:30:52 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://x.com/intelligence_ai/status/2132995321836052915" rel="related" type="text/html" />
-<description>GPT-6.3 Astra can guess your phone password from a video. In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries.</description>
-<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1?format=webp&amp;name=large" alt="" /></p><p>GPT-6.3 Astra can guess your phone password from a video. In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries.</p><p><a href="https://x.com/intelligence_ai/status/2132995321836052915">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1?format=webp&amp;name=large" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1?format=webp&amp;name=large" />
-<enclosure url="https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1?format=webp&amp;name=large" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Enterprise AI output is rapidly shifting toward agentic AI tools, which accounted for 76% of enterprise output tokens in November, up from 38% in May 2026 (OpenAI)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/65469bb4e5be55cfd6a3.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rtw3ohju2m</guid>
-<pubDate>Wed, 16 Dec 2026 11:20:58 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://openai.com/signals/enterprise-data/" rel="related" type="text/html" />
-<description>OpenAI’s Enterprise Signals tracks AI adoption across industries and business functions. Explore the frontier gap, agentic work, and enterprise usage data.</description>
-<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/662imGXfZhlpR9fu0aaMMX/702fa2d4957aa8b4aa9b895199ed130a/b2b-signals_share_image.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI’s Enterprise Signals tracks AI adoption across industries and business functions. Explore the frontier gap, agentic work, and enterprise usage data.</p><p><a href="https://openai.com/signals/enterprise-data/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://images.ctfassets.net/kftzwdyauwt9/662imGXfZhlpR9fu0aaMMX/702fa2d4957aa8b4aa9b895199ed130a/b2b-signals_share_image.png?w=1600&amp;h=900&amp;fit=fill" medium="image" type="image/png" />
-<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/662imGXfZhlpR9fu0aaMMX/702fa2d4957aa8b4aa9b895199ed130a/b2b-signals_share_image.png?w=1600&amp;h=900&amp;fit=fill" />
-<enclosure url="https://images.ctfassets.net/kftzwdyauwt9/662imGXfZhlpR9fu0aaMMX/702fa2d4957aa8b4aa9b895199ed130a/b2b-signals_share_image.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0" />
-</item>
-<item>
-<title>European Parliament members criticize the US' MATCH Act at an emergency debate, calling it coercion, an infringement on Dutch sovereignty, and a double standard (Tom Nicholson/Politico)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5faf4d144ce82cd9bb52.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rteqhzlz2m</guid>
-<pubDate>Wed, 16 Dec 2026 11:11:15 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/" rel="related" type="text/html" />
-<description>Washington wants to constrain China’s ability to produce advanced chips for AI and military uses, but MEPs see “extra-territoriality on steroids.”</description>
-<content:encoded><![CDATA[<p><img src="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/16/GettyImages-2280254621-scaled.jpg" alt="" /></p><p>Washington wants to constrain China’s ability to produce advanced chips for AI and military uses, but MEPs see “extra-territoriality on steroids.”</p><p><a href="https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/16/GettyImages-2280254621-scaled.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/16/GettyImages-2280254621-scaled.jpg" />
-<enclosure url="https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/16/GettyImages-2280254621-scaled.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>UK PM Andy Burnham is using the UK's newly assumed G20 presidency to establish global "trusted AI" guardrails, targeting a deal at the November 2027 summit (Lucy Fisher/Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d0e17c9b2eca4d7a1a3a.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rsv3isbi2w</guid>
-<pubDate>Wed, 16 Dec 2026 11:02:30 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66" rel="related" type="text/html" />
-<description>Prime minister faces struggle to draw up global plans as the US and China debate need for stronger regulation</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb8593c16-3f5a-41e7-ac80-8735c7d6e6f9.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Prime minister faces struggle to draw up global plans as the US and China debate need for stronger regulation</p><p><a href="https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb8593c16-3f5a-41e7-ac80-8735c7d6e6f9.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb8593c16-3f5a-41e7-ac80-8735c7d6e6f9.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fb8593c16-3f5a-41e7-ac80-8735c7d6e6f9.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Meta begins rolling out teen safety tools required by its $18B settlement with 52 US state AGs and calls for "our peer companies to adopt the same rules" (Maria Curi/Axios)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b53ded48d2da74c302ad.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4rsacbsk72m</guid>
-<pubDate>Wed, 16 Dec 2026 10:50:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals" rel="related" type="text/html" />
-<description>New break reminders and chronological feeds mark phase one of Meta's $18 billion settlement.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FLDvX0_TenCJt6PirV7WIqO9DiZg%3D%2F1366x768%2Fsmart%2F2024%2F11%2F01%2F160416-1730477056013.jpg" alt="" /></p><p>New break reminders and chronological feeds mark phase one of Meta's $18 billion settlement.</p><p><a href="https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FLDvX0_TenCJt6PirV7WIqO9DiZg%3D%2F1366x768%2Fsmart%2F2024%2F11%2F01%2F160416-1730477056013.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FLDvX0_TenCJt6PirV7WIqO9DiZg%3D%2F1366x768%2Fsmart%2F2024%2F11%2F01%2F160416-1730477056013.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FLDvX0_TenCJt6PirV7WIqO9DiZg%3D%2F1366x768%2Fsmart%2F2024%2F11%2F01%2F160416-1730477056013.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>

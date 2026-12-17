@@ -5,8 +5,36 @@
 <link>https://www.humanoidsdaily.com/</link>
 <description>Humanoids Daily with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:27:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:38:57 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/humanoids-daily.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Robotics Teams Are Driving Real Robots With OpenAI's Skydive, a Tool Built to Operate a Mac</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e47d1d6a9c25b9722f31.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa</guid>
+<pubDate>Thu, 17 Dec 2026 06:59:19 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa" rel="related" type="text/html" />
+<description>Within three days of launch, Tuesday Labs, Sharpa, Tutor Intelligence and Runtime used OpenAI's Skydive computer-use mode to control robots through camera feeds and on-screen control panels, with no robot training.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sharpa-skydive-craftnet-bolt-04shOyDW74ZmoeRfZcUjozkfKVuUTU.webp" alt="" /></p><p>Within three days of launch, Tuesday Labs, Sharpa, Tutor Intelligence and Runtime used OpenAI's Skydive computer-use mode to control robots through camera feeds and on-screen control panels, with no robot training.</p><p><a href="https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sharpa">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sharpa-skydive-craftnet-bolt-04shOyDW74ZmoeRfZcUjozkfKVuUTU.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sharpa-skydive-craftnet-bolt-04shOyDW74ZmoeRfZcUjozkfKVuUTU.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sharpa-skydive-craftnet-bolt-04shOyDW74ZmoeRfZcUjozkfKVuUTU.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Amazon FAR's FAR-1 Manipulation Scans 1,000 Unseen Products, Previews Lab's Own Robot</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a0d197254244ac770a21.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/amazon-far-1-manipulation-far-draco</guid>
+<pubDate>Thu, 17 Dec 2026 06:47:23 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/amazon-far-1-manipulation-far-draco" rel="related" type="text/html" />
+<description>Built on Amazon's 60B FAR-1 model, the manipulation model uses reasoning to double scan throughput on unfamiliar items. The lab also showed FAR-Draco, its first in-house robot.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/amazon-far-draco-scan-anything-yZKkqIdOL7tYzAQed48AOCyxUXVgmN.webp" alt="" /></p><p>Built on Amazon's 60B FAR-1 model, the manipulation model uses reasoning to double scan throughput on unfamiliar items. The lab also showed FAR-Draco, its first in-house robot.</p><p><a href="https://www.humanoidsdaily.com/news/amazon-far-1-manipulation-far-draco">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/amazon-far-draco-scan-anything-yZKkqIdOL7tYzAQed48AOCyxUXVgmN.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/amazon-far-draco-scan-anything-yZKkqIdOL7tYzAQed48AOCyxUXVgmN.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/amazon-far-draco-scan-anything-yZKkqIdOL7tYzAQed48AOCyxUXVgmN.webp" type="image/webp" length="0" />
+</item>
 <item>
 <title>Physical Intelligence's π1 Stretches Robot Task Horizon to Nearly 7 Minutes</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/200a4562f4319066c799.html</link>
@@ -468,34 +496,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>1X's NEO Does a Backflip as Børnich Says "Safe Does Not Mean Less Capable"</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/37aaca5846218dfaa054.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/1x-neo-backflip-bornich-safe-does-not-mean-less-capable</guid>
-<pubDate>Thu, 03 Dec 2026 18:54:13 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/1x-neo-backflip-bornich-safe-does-not-mean-less-capable" rel="related" type="text/html" />
-<description>Bernt Børnich posted head-camera footage of NEO flipping backwards and landing in a squat, the first fast, dynamic move 1X has shown from a robot it sells on safety. US humanoid makers have rarely shown acrobatics, while Chinese rivals have made flips routine.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/1x-neo-backflip-head-camera-sequence-16x9-L3e4XB7cgTG3PJ5RmmU5zyh9jG2jJY.webp" alt="" /></p><p>Bernt Børnich posted head-camera footage of NEO flipping backwards and landing in a squat, the first fast, dynamic move 1X has shown from a robot it sells on safety. US humanoid makers have rarely shown acrobatics, while Chinese rivals have made flips routine.</p><p><a href="https://www.humanoidsdaily.com/news/1x-neo-backflip-bornich-safe-does-not-mean-less-capable">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/1x-neo-backflip-head-camera-sequence-16x9-L3e4XB7cgTG3PJ5RmmU5zyh9jG2jJY.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/1x-neo-backflip-head-camera-sequence-16x9-L3e4XB7cgTG3PJ5RmmU5zyh9jG2jJY.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/1x-neo-backflip-head-camera-sequence-16x9-L3e4XB7cgTG3PJ5RmmU5zyh9jG2jJY.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Sunday Expands Memo Beta After Robot Folds 1,860 Garments in 20 Homes</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/89c15de3e1bcb1de8220.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/sunday-memo-beta-expansion-20-homes-laundry</guid>
-<pubDate>Thu, 03 Dec 2026 18:30:04 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/sunday-memo-beta-expansion-20-homes-laundry" rel="related" type="text/html" />
-<description>Sunday is opening its Founding Family Beta to more homes after Memo folded laundry in 20 households this fall, with a teleoperator in control for 0.2% of task time.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" alt="" /></p><p>Sunday is opening its Founding Family Beta to more homes after Memo folded laundry in 20 households this fall, with a teleoperator in control for 0.2% of task time.</p><p><a href="https://www.humanoidsdaily.com/news/sunday-memo-beta-expansion-20-homes-laundry">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" type="image/webp" length="0" />
 </item>
 </channel>
 </rss>
