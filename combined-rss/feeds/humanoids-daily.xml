@@ -5,8 +5,22 @@
 <link>https://www.humanoidsdaily.com/</link>
 <description>Humanoids Daily with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 18:21:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:29:25 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/humanoids-daily.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Physical Intelligence's π1 Stretches Robot Task Horizon to Nearly 7 Minutes</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/200a4562f4319066c799.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon</guid>
+<pubDate>Wed, 16 Dec 2026 21:02:18 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon" rel="related" type="text/html" />
+<description>PI's new model trains robot actions in from the start alongside images, video and text. The company says it completes tasks ten times longer than π0.7 and outscores GPT-6.2 Astra and Fable 5.2 on its new long-horizon benchmark.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-cooking-sheet-pan-EBOjlU8tTuZNckkynkrNKDQsfOihCn.webp" alt="" /></p><p>PI's new model trains robot actions in from the start alongside images, video and text. The company says it completes tasks ten times longer than π0.7 and outscores GPT-6.2 Astra and Fable 5.2 on its new long-horizon benchmark.</p><p><a href="https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-cooking-sheet-pan-EBOjlU8tTuZNckkynkrNKDQsfOihCn.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-cooking-sheet-pan-EBOjlU8tTuZNckkynkrNKDQsfOihCn.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-cooking-sheet-pan-EBOjlU8tTuZNckkynkrNKDQsfOihCn.webp" type="image/webp" length="0" />
+</item>
 <item>
 <title>Atlas Completes a Full Sequencing Job at Hyundai's Georgia Metaplant, Needing Help About Every 20 Minutes</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ba820495edffcdb31a98.html</link>
@@ -482,20 +496,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sunday-memo-beta-eval-lab-m1Ydkue622SZoj1Rydn5hbCjRRWxIA.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Flexion Reveals FUSE, a Simulation "Skill Factory" That Cut New Robot Skills From Months to Days</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7190e8156abe8bd5853e.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/flexion-fuse-skill-engine-robot-post-training</guid>
-<pubDate>Thu, 03 Dec 2026 17:15:27 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/flexion-fuse-skill-engine-robot-post-training" rel="related" type="text/html" />
-<description>The Zurich company's Flexion Unified Skill Engine trains robot skills with reinforcement learning in simulation. It has produced 91 skills this year, 30 in the last month, and scored 98% across 800 real-robot trials.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/flexion-fuse-simulated-warehouse-dNaxuHdX9M2PIGnNy0dGNLRWtIZonQ.webp" alt="" /></p><p>The Zurich company's Flexion Unified Skill Engine trains robot skills with reinforcement learning in simulation. It has produced 91 skills this year, 30 in the last month, and scored 98% across 800 real-robot trials.</p><p><a href="https://www.humanoidsdaily.com/news/flexion-fuse-skill-engine-robot-post-training">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/flexion-fuse-simulated-warehouse-dNaxuHdX9M2PIGnNy0dGNLRWtIZonQ.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/flexion-fuse-simulated-warehouse-dNaxuHdX9M2PIGnNy0dGNLRWtIZonQ.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/flexion-fuse-simulated-warehouse-dNaxuHdX9M2PIGnNy0dGNLRWtIZonQ.webp" type="image/webp" length="0" />
 </item>
 </channel>
 </rss>
