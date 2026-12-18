@@ -5,8 +5,176 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 18:43:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:28:43 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e37449124d5502aee3d2.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xu56nckj2i</guid>
+<pubDate>Fri, 18 Dec 2026 20:40:54 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/" rel="related" type="text/html" />
+<description>Citing an AI-accelerated threat landscape, Microsoft moved its post-quantum cryptography migration deadline up to the end of 2027 and joined the Linux Foundation’s Post-Quantum Cryptography Alliance.</description>
+<content:encoded><![CDATA[<p><img src="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" alt="" /></p><p>Citing an AI-accelerated threat landscape, Microsoft moved its post-quantum cryptography migration deadline up to the end of 2027 and joined the Linux Foundation’s Post-Quantum Cryptography Alliance.</p><p><a href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" />
+<enclosure url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ea35ae01875ed9e3f1d9.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xsqeyc6r2d</guid>
+<pubDate>Fri, 18 Dec 2026 20:15:51 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html" rel="related" type="text/html" />
+<description>Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" alt="" /></p><p>Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.</p><p><a href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" />
+<enclosure url="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9149ceed9bc52507ef1b.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xrwydtmk2v</guid>
+<pubDate>Fri, 18 Dec 2026 20:01:39 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety" rel="related" type="text/html" />
+<description>The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" alt="" /></p><p>The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on "speculation" (Blake Brittain/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d698e12e6a7a6f7baf63.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xrfguape2f</guid>
+<pubDate>Fri, 18 Dec 2026 19:51:50 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/" rel="related" type="text/html" />
+<description>Apple has convinced a Delaware federal judge to reduce a $110.7 million ​verdict against it for infringing a wireless ‌communications patent to $2.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Apple has convinced a Delaware federal judge to reduce a $110.7 million ​verdict against it for infringing a wireless ‌communications patent to $2.</p><p><a href="https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5b0b11ee51b8914e1993.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xqrq3clf23</guid>
+<pubDate>Fri, 18 Dec 2026 19:40:48 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance" rel="related" type="text/html" />
+<description>In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" alt="" /></p><p>In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/61be1a4a03a999be9cfc.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xqlaa6sk2v</guid>
+<pubDate>Fri, 18 Dec 2026 19:37:10 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/" rel="related" type="text/html" />
+<description>A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise a new $200 million round for AI startup Current Research Labs.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" alt="" /></p><p>A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise a new $200 million round for AI startup Current Research Labs.</p><p><a href="http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8e4af926cfa8d980f608.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xpezgq742e</guid>
+<pubDate>Fri, 18 Dec 2026 19:15:48 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725" rel="related" type="text/html" />
+<description>Retail-focused brokerages are competing to make AI available to traders</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Retail-focused brokerages are competing to make AI available to traders</p><p><a href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/f7f415f004480b923551.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xo2hljvd2b</guid>
+<pubDate>Fri, 18 Dec 2026 18:52:00 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/" rel="related" type="text/html" />
+<description>We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" alt="" /></p><p>We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.</p><p><a href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" />
+<enclosure url="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns (Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/38ef4230ec28b3d0f8c4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xmexew7j23</guid>
+<pubDate>Fri, 18 Dec 2026 18:22:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/" rel="related" type="text/html" />
+<description>An Indonesian unit of Singaporean cloud firm Megaspeed was among dozens of companies added to ​a trade blacklist by the Trump administration on Friday, as it seeks ‌to crack down on chip smuggling to ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHTYNPRWI5NLNFCC6KDDTCG5AJQ.jpg%3Fauth%3Df129f90e8744917179d6d2164ed4b74f05d8a7d0dbb67e622ddac0671d243125%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>An Indonesian unit of Singaporean cloud firm Megaspeed was among dozens of companies added to ​a trade blacklist by the Trump administration on Friday, as it seeks ‌to crack down on chip smuggling to ...</p><p><a href="https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHTYNPRWI5NLNFCC6KDDTCG5AJQ.jpg%3Fauth%3Df129f90e8744917179d6d2164ed4b74f05d8a7d0dbb67e622ddac0671d243125%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHTYNPRWI5NLNFCC6KDDTCG5AJQ.jpg%3Fauth%3Df129f90e8744917179d6d2164ed4b74f05d8a7d0dbb67e622ddac0671d243125%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHTYNPRWI5NLNFCC6KDDTCG5AJQ.jpg%3Fauth%3Df129f90e8744917179d6d2164ed4b74f05d8a7d0dbb67e622ddac0671d243125%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/fa4b8a96533ec258242c.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xkwiiroa25</guid>
+<pubDate>Fri, 18 Dec 2026 17:56:06 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://artificialanalysis.ai/articles/gemini-helium" rel="related" type="text/html" />
+<description>Gemini Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Gemini 4 Hydrogen (xhigh, 50) and level with Claude Opus 5.5 (max, 55), at ~32% of Opus's Cost per Task</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.sanity.io/images/6vfeftx9/articles/99d22395693346b69ec16676783b620ac8c45dcb-2823x2823.png?w=1200&amp;auto=format" alt="" /></p><p>Gemini Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Gemini 4 Hydrogen (xhigh, 50) and level with Claude Opus 5.5 (max, 55), at ~32% of Opus's Cost per Task</p><p><a href="https://artificialanalysis.ai/articles/gemini-helium">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/99d22395693346b69ec16676783b620ac8c45dcb-2823x2823.png?w=1200&amp;auto=format" medium="image" type="image/png" />
+<media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/99d22395693346b69ec16676783b620ac8c45dcb-2823x2823.png?w=1200&amp;auto=format" />
+<enclosure url="https://cdn.sanity.io/images/6vfeftx9/articles/99d22395693346b69ec16676783b620ac8c45dcb-2823x2823.png?w=1200&amp;auto=format" type="image/png" length="0" />
+</item>
+<item>
+<title>Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d86bd6751890b293d2ea.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xjtxbrpp2t</guid>
+<pubDate>Fri, 18 Dec 2026 17:36:47 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html" rel="related" type="text/html" />
+<description>In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" alt="" /></p><p>In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.</p><p><a href="https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2eef5e54d0f9770dd0da.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xhkljkuo2i</guid>
+<pubDate>Fri, 18 Dec 2026 16:55:45 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" rel="related" type="text/html" />
+<description>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" alt="" /></p><p>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</p><p><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" />
+<enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9c20c2f66ab5135e9523.html</link>
@@ -678,174 +846,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FgGARPucwTOEt65G0GQRptSFb6Lg%3D%2F1366x768%2Fsmart%2F2023%2F12%2F18%2F211050-1702933850317.jpg" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FgGARPucwTOEt65G0GQRptSFb6Lg%3D%2F1366x768%2Fsmart%2F2023%2F12%2F18%2F211050-1702933850317.jpg" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FgGARPucwTOEt65G0GQRptSFb6Lg%3D%2F1366x768%2Fsmart%2F2023%2F12%2F18%2F211050-1702933850317.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Howard Lutnick deflects responsibility for the flow of Nvidia chips to China, instead blaming Scott Bessent, US trade rep Jamieson Greer, and agencies like DOD (Alan Rappeport/New York Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b3e1eb6f2758386e0b1b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4uv5uodfi2t</guid>
-<pubDate>Thu, 17 Dec 2026 16:21:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html" rel="related" type="text/html" />
-<description>Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F17%2Fmultimedia%2F17lutnick-bkzp%2F17lutnick-bkzp-facebookJumbo.jpg" alt="" /></p><p>Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.</p><p><a href="https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F17%2Fmultimedia%2F17lutnick-bkzp%2F17lutnick-bkzp-facebookJumbo.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F17%2Fmultimedia%2F17lutnick-bkzp%2F17lutnick-bkzp-facebookJumbo.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F17%2Fmultimedia%2F17lutnick-bkzp%2F17lutnick-bkzp-facebookJumbo.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield/The Verge)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/805d32395b3e923db6ca.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4uuuw2zx22b</guid>
-<pubDate>Thu, 17 Dec 2026 16:16:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing" rel="related" type="text/html" />
-<description>Now Spotify will play whatever you want, wherever you want.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Now Spotify will play whatever you want, wherever you want.</p><p><a href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was "identical in effect" to Commerce's Entity List; senators in both parties disagree (Axios)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/0990c11b460bc38b6b37.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4uucvsdfk2q</guid>
-<pubDate>Thu, 17 Dec 2026 16:06:07 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick" rel="related" type="text/html" />
-<description>Senators signaled their investigation into the Trump administration's involvement is far from over.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FqmERragywcbDvZyIfZV1zu4Z3ys%3D%2F0x592%3A5987x3960%2F1366x768%2F2026%2F12%2F17%2F1797519650796.jpeg" alt="" /></p><p>Senators signaled their investigation into the Trump administration's involvement is far from over.</p><p><a href="https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FqmERragywcbDvZyIfZV1zu4Z3ys%3D%2F0x592%3A5987x3960%2F1366x768%2F2026%2F12%2F17%2F1797519650796.jpeg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FqmERragywcbDvZyIfZV1zu4Z3ys%3D%2F0x592%3A5987x3960%2F1366x768%2F2026%2F12%2F17%2F1797519650796.jpeg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FqmERragywcbDvZyIfZV1zu4Z3ys%3D%2F0x592%3A5987x3960%2F1366x768%2F2026%2F12%2F17%2F1797519650796.jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (Anhata Rooprai/Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/56fd6323d2572cfaaf2c.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4usycev6r2d</guid>
-<pubDate>Thu, 17 Dec 2026 15:42:17 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/" rel="related" type="text/html" />
-<description>Micron unveiled a $25 billion investment in a New York chip packaging facility on ​Thursday, boosting US manufacturing as memory chip demand surges and Washington pushes ‌to reshore semiconductor prod...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FFTU44I75AZOZDPWOLFASSG3FBY.jpg%3Fauth%3D044aa0b18f1c294bdc89a719e3b8fba3bd7a91a6a66fd6e36e5bbd46d6e6fdf2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Micron unveiled a $25 billion investment in a New York chip packaging facility on ​Thursday, boosting US manufacturing as memory chip demand surges and Washington pushes ‌to reshore semiconductor prod...</p><p><a href="https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FFTU44I75AZOZDPWOLFASSG3FBY.jpg%3Fauth%3D044aa0b18f1c294bdc89a719e3b8fba3bd7a91a6a66fd6e36e5bbd46d6e6fdf2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FFTU44I75AZOZDPWOLFASSG3FBY.jpg%3Fauth%3D044aa0b18f1c294bdc89a719e3b8fba3bd7a91a6a66fd6e36e5bbd46d6e6fdf2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FFTU44I75AZOZDPWOLFASSG3FBY.jpg%3Fauth%3D044aa0b18f1c294bdc89a719e3b8fba3bd7a91a6a66fd6e36e5bbd46d6e6fdf2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d920a088ff9c2d0436c1.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4usnbi5242s</guid>
-<pubDate>Thu, 17 Dec 2026 15:36:07 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses" rel="related" type="text/html" />
-<description>OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy. The timing for launching the device—expected to be a donut-shaped, AI-powered ...</description>
-<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/production/articles/18393/29d9cf9f-f41b-4521-9b40-8763df3b6c8a.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" alt="" /></p><p>OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy. The timing for launching the device—expected to be a donut-shaped, AI-powered ...</p><p><a href="https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://tii.imgix.net/production/articles/18393/29d9cf9f-f41b-4521-9b40-8763df3b6c8a.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" medium="image" type="image/png" />
-<media:thumbnail url="https://tii.imgix.net/production/articles/18393/29d9cf9f-f41b-4521-9b40-8763df3b6c8a.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" />
-<enclosure url="https://tii.imgix.net/production/articles/18393/29d9cf9f-f41b-4521-9b40-8763df3b6c8a.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" type="image/png" length="0" />
-</item>
-<item>
-<title>Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C (Tim De Chant/TechCrunch)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e8db62dccb815445ccc7.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4urshdovt2v</guid>
-<pubDate>Thu, 17 Dec 2026 15:21:07 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" rel="related" type="text/html" />
-<description>Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012" alt="" /></p><p>Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.</p><p><a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012" />
-<enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration (Alicia Diaz/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a5f388ecfdb3701b4d0d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4upms2eah2w</guid>
-<pubDate>Thu, 17 Dec 2026 14:42:10 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing" rel="related" type="text/html" />
-<description>Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent and other Trump administration officials for gaps in US export controls, in a combative defense against accusations that his d...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FinVn6rSJwAjw%2Fv1%2F1200x800.jpg" alt="" /></p><p>Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent and other Trump administration officials for gaps in US export controls, in a combative defense against accusations that his d...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FinVn6rSJwAjw%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FinVn6rSJwAjw%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FinVn6rSJwAjw%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted "very soon", but offers few details (Alicia Diaz/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e4efcf270f6f8468aadc.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4upc3ty522p</guid>
-<pubDate>Thu, 17 Dec 2026 14:36:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate" rel="related" type="text/html" />
-<description>US Attorney General Todd Blanche contradicted Commerce Secretary Howard Lutnick’s remarks that former Megaspeed International Pte executive Alice Huang was likely to be indicted “very soon,” as the Tr...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA0Bn67lwrjg%2Fv0%2F1200x800.jpg" alt="" /></p><p>US Attorney General Todd Blanche contradicted Commerce Secretary Howard Lutnick’s remarks that former Megaspeed International Pte executive Alice Huang was likely to be indicted “very soon,” as the Tr...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA0Bn67lwrjg%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA0Bn67lwrjg%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA0Bn67lwrjg%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Circana: US video game spending rose 31% YoY to a record $7.13B in November due to GTA VI, the largest entertainment debut ever, and the Ocarina of Time remake (Vlad Savov/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/396f899a46c33921240a.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4up34ikej23</guid>
-<pubDate>Thu, 17 Dec 2026 14:32:17 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending" rel="related" type="text/html" />
-<description>Gamers in the US spent $7.13 billion in November, setting a new high for the month thanks to the release of Grand Theft Auto VI and the remake of The Legend of Zelda: Ocarina of Time, according to mar...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FidbjxYY3EAo8%2Fv1%2F1200x800.jpg" alt="" /></p><p>Gamers in the US spent $7.13 billion in November, setting a new high for the month thanks to the release of Grand Theft Auto VI and the remake of The Legend of Zelda: Ocarina of Time, according to mar...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FidbjxYY3EAo8%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FidbjxYY3EAo8%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FidbjxYY3EAo8%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>A live blog of US Commerce Secretary Howard Lutnick's testimony before the Senate Banking, Housing and Urban Affairs Committee on chip export controls (CNBC)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4dd81042bcd0ec45d607.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4un422ebr24</guid>
-<pubDate>Thu, 17 Dec 2026 13:57:00 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html" rel="related" type="text/html" />
-<description>Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" alt="" /></p><p>Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.</p><p><a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" />
-<enclosure url="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Alibaba, ByteDance, and Tencent are trying to reduce committed volumes and lower prices on multiyear DRAM and NAND contracts with Samsung and SK Hynix (Qianer Liu/The Information)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a4535728751f250c3216.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4umb5bdzu2m</guid>
-<pubDate>Thu, 17 Dec 2026 13:41:58 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix" rel="related" type="text/html" />
-<description>China’s biggest buyers of AI servers are trying to back away from their memory chip purchase commitments, potentially signaling the impact of new U.S. rules cutting off AI processors from the Chinese firms. Companies that can’t get AI chips have less use for memory chips. Alibaba Group, ...</description>
-<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/production/articles/18395/5dba1e73-c847-4bab-a974-01c20e62bbc7.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" alt="" /></p><p>China’s biggest buyers of AI servers are trying to back away from their memory chip purchase commitments, potentially signaling the impact of new U.S. rules cutting off AI processors from the Chinese firms. Companies that can’t get AI chips have less use for memory chips. Alibaba Group, ...</p><p><a href="https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://tii.imgix.net/production/articles/18395/5dba1e73-c847-4bab-a974-01c20e62bbc7.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://tii.imgix.net/production/articles/18395/5dba1e73-c847-4bab-a974-01c20e62bbc7.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" />
-<enclosure url="https://tii.imgix.net/production/articles/18395/5dba1e73-c847-4bab-a974-01c20e62bbc7.jpg?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>US criminal justice groups say 16+ Americans have been wrongfully arrested due to faulty AI facial recognition matches amid scrutiny of law enforcement's usage (Zusha Elinson/Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9a2986bad62ecb78aad8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ulgfmbru2l</guid>
-<pubDate>Thu, 17 Dec 2026 13:27:00 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
-<description>Police reliance on face-matching technology is leading to the wrong suspects, leaving Americans fighting to clear their names.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-22995533%2Fsocial" alt="" /></p><p>Police reliance on face-matching technology is leading to the wrong suspects, leaving Americans fighting to clear their names.</p><p><a href="https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?st=3igSLc&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-22995533%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-22995533%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-22995533%2Fsocial" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
