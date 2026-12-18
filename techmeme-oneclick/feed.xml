@@ -5,8 +5,60 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 00:10:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:32:39 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo (Angus Whitley/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4w6aertih2t</guid>
+<pubDate>Fri, 18 Dec 2026 04:36:19 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>A look at Africa&#x27;s growing &quot;gold farming&quot; industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot (BBC)</title>
+<link>https://www.bbc.com/news/articles/c6eq4d5x02y2o</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4w3qm7jbm2a</guid>
+<pubDate>Fri, 18 Dec 2026 03:51:42 +0000</pubDate>
+<description>Delta Force players in China pay young African gamers to play the boring bits of the game.</description>
+<content:encoded><![CDATA[<p><img src="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" alt="" /></p><p>Delta Force players in China pay young African gamers to play the boring bits of the game.</p>]]></content:encoded>
+<media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" medium="image" />
+<media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" />
+</item>
+<item>
+<title>Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March (Kyle Baird/The Block)</title>
+<link>https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vyzcgztn23</guid>
+<pubDate>Fri, 18 Dec 2026 03:02:53 +0000</pubDate>
+<description>From www.theblock.co</description>
+<content:encoded><![CDATA[<p>From www.theblock.co</p>]]></content:encoded>
+</item>
+<item>
+<title>The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them (Leah Nylen/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vwfu3br22t</guid>
+<pubDate>Fri, 18 Dec 2026 02:16:13 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)</title>
+<link>https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vt2jo7sm2v</guid>
+<pubDate>Fri, 18 Dec 2026 01:16:12 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)</title>
+<link>https://thinkingmachines.ai/news/inkling-interaction/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vqhqbmbp2d</guid>
+<pubDate>Fri, 18 Dec 2026 00:29:54 +0000</pubDate>
+<description>Inkling Interaction is a full-duplex model for real-time voice, video, and screen.</description>
+<content:encoded><![CDATA[<p><img src="https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg" alt="" /></p><p>Inkling Interaction is a full-duplex model for real-time voice, video, and screen.</p>]]></content:encoded>
+<media:content url="https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg" medium="image" />
+<media:thumbnail url="https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg" />
+</item>
 <item>
 <title>A family sues SpaceX, alleging Grok fueled a man&#x27;s betting addiction and then gave him suicide instructions; it&#x27;s the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)</title>
 <link>https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?st=4cKQwz&amp;reflink=desktopwebshare_permalink</link>
@@ -426,8 +478,8 @@
 <link>https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u3yxjksq2c</guid>
 <pubDate>Thu, 17 Dec 2026 08:51:03 +0000</pubDate>
-<description>Microsoft’s preliminary review traces Sunday’s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" alt="" /></p><p>Microsoft’s preliminary review traces Sunday’s Azure outage to a dormant bug in software that manages its storage servers. An internal security scan set it off.</p>]]></content:encoded>
+<description>Microsoft says one of its own security scans triggered a dormant bug in Azure’s storage software, causing Sunday’s outage that disrupted flights and business apps. Future scans will roll out gradually, starting small.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" alt="" /></p><p>Microsoft says one of its own security scans triggered a dormant bug in Azure’s storage software, causing Sunday’s outage that disrupted flights and business apps. Future scans will roll out gradually, starting small.</p>]]></content:encoded>
 <media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" medium="image" />
 <media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" />
 </item>
@@ -824,56 +876,6 @@
 <pubDate>Wed, 16 Dec 2026 15:46:03 +0000</pubDate>
 <description>From www.axios.com</description>
 <content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online (Katie Tarasov/CNBC)</title>
-<link>https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4sc63upfg2s</guid>
-<pubDate>Wed, 16 Dec 2026 15:35:58 +0000</pubDate>
-<description>Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108363357-1789509149622-Taylor_Campus_Front1_July_2026.jpg?v=1789511684&amp;w=1920&amp;h=1080" alt="" /></p><p>Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108363357-1789509149622-Taylor_Campus_Front1_July_2026.jpg?v=1789511684&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108363357-1789509149622-Taylor_Campus_Front1_July_2026.jpg?v=1789511684&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO (Reuters)</title>
-<link>https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4sbv3zqfy2s</guid>
-<pubDate>Wed, 16 Dec 2026 15:30:57 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>US-listed companies raised a record $318B in 2026 via share sales alone, driven by tech&#x27;s AI spending plans, passing the prior record of $285B set in 2020 (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4sbdykppb2u</guid>
-<pubDate>Wed, 16 Dec 2026 15:21:23 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Replit acquires open-source coding startup Cline, a source says for &quot;not too far&quot; from its $110M valuation, or ~$6.5M in stock per employee to hire 17 staffers (Stephanie Palazzolo/The Information)</title>
-<link>https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4sarkhve72r</guid>
-<pubDate>Wed, 16 Dec 2026 15:11:04 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>OpenAI says it cut bot-blocking rates &quot;more than in half&quot; across the top 1,000 websites over a two-week span in November and is building verification solutions (Natalie Lung/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4saijjbqt2r</guid>
-<pubDate>Wed, 16 Dec 2026 15:06:01 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Nvidia promotes Rory Kelleher to VP of healthcare, taking over from Kimberly Powell; source: Powell is on voluntary leave after her Huang affair revelations (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4saatg47x2u</guid>
-<pubDate>Wed, 16 Dec 2026 15:01:43 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
