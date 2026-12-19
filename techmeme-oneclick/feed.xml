@@ -5,8 +5,28 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:33:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:35:39 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)</title>
+<link>https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4zmtx36442i</guid>
+<pubDate>Sat, 19 Dec 2026 13:35:47 +0000</pubDate>
+<description>Crypto theft hit a record $10 billion in 2026, as concerns grew over AI&#x27;s role in developing and scaling exploits. North Korea-linked hackers accounted for a significant share of losses.</description>
+<content:encoded><![CDATA[<p><img src="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" alt="" /></p><p>Crypto theft hit a record $10 billion in 2026, as concerns grew over AI&#x27;s role in developing and scaling exploits. North Korea-linked hackers accounted for a significant share of losses.</p>]]></content:encoded>
+<media:content url="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" medium="image" />
+<media:thumbnail url="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" />
+</item>
+<item>
+<title>A look at Micron&#x27;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)</title>
+<link>https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4zcsofsog2e</guid>
+<pubDate>Sat, 19 Dec 2026 10:36:07 +0000</pubDate>
+<description>After decades in decline, New York&#x27;s Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" alt="" /></p><p>After decades in decline, New York&#x27;s Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" />
+</item>
 <item>
 <title>A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)</title>
 <link>https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?unlocked_article_code=1.ZFE.LwMm.x94OvLSedHTu&amp;smid=url-share</link>
@@ -878,24 +898,6 @@
 <content:encoded><![CDATA[<p><img src="https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ" alt="" /></p><p>An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.</p>]]></content:encoded>
 <media:content url="https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ" medium="image" />
 <media:thumbnail url="https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zdHJhdGVjaGVyeS5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMThcLzAzXC9jcm9wcGVkLWFuZHJvaWQtY2hyb21lLTUxMng1MTItMS5wbmc_Zml0PTUxMiUyQzUxMiZzc2w9MSIsInR4dCI6IlN0cmF0ZWNoZXJ5IGJ5IEJlbiBUaG9tcHNvbiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxODgwNDM0MTV9.5VWck4PcKPWCTPe_HVznn3n3xsgn-G0b3d2OeiNNC7cMQ" />
-</item>
-<item>
-<title>Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin&#x27;s Android apps via friend requests, linking it to Israeli spyware company Candiru (Wired)</title>
-<link>https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4uichxm4k23</guid>
-<pubDate>Thu, 17 Dec 2026 12:31:07 +0000</pubDate>
-<description>Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.</description>
-<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b22f484fd22d297b5a17116/191:100/w_1280,c_limit/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg" alt="" /></p><p>Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.</p>]]></content:encoded>
-<media:content url="https://media.wired.com/photos/6b22f484fd22d297b5a17116/191:100/w_1280,c_limit/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg" medium="image" />
-<media:thumbnail url="https://media.wired.com/photos/6b22f484fd22d297b5a17116/191:100/w_1280,c_limit/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg" />
-</item>
-<item>
-<title>Taiwanese media: ~100 Nvidia chips were stolen from Foxconn subsidiary Ingrasys&#x27; factory and sold into Hong Kong and China, with 10+ people allegedly involved (Wen-Yee Lee/Reuters)</title>
-<link>https://www.reuters.com/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ui342qbw24</guid>
-<pubDate>Thu, 17 Dec 2026 12:27:00 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
