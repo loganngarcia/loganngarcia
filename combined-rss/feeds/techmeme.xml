@@ -5,8 +5,50 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:27:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:26:54 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/733d74e0ac62784b3ab4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n523ffdju32b</guid>
+<pubDate>Sat, 19 Dec 2026 17:56:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://thenewstack.io/anthropic-rattle-verified-language/" rel="related" type="text/html" />
+<description>Anthropic's new Rust-like language Rattle proves AI-generated code correct down to the machine code, folding formal verification into the build itself.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-scaled.jpg" alt="" /></p><p>Anthropic's new Rust-like language Rattle proves AI-generated code correct down to the machine code, folding formal verification into the build itself.</p><p><a href="https://thenewstack.io/anthropic-rattle-verified-language/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-scaled.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-scaled.jpg" />
+<enclosure url="https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-scaled.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/33e277dfbecce901c4fa.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4zw3av7os2s</guid>
+<pubDate>Sat, 19 Dec 2026 16:20:56 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.interconnects.ai/p/anthropics-guardrails-against-open" rel="related" type="text/html" />
+<description>Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png" alt="" /></p><p>Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.</p><p><a href="https://www.interconnects.ai/p/anthropics-guardrails-against-open">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png" medium="image" type="image/png" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png" />
+<enclosure url="https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Q&amp;A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become "unavoidable", and more (Lee Harris/Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/52f5fa697b0417ec0655.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ztu3thbq2q</guid>
+<pubDate>Sat, 19 Dec 2026 15:41:09 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e" rel="related" type="text/html" />
+<description>Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F1d15bb37-13be-42e1-954d-af2909a08fb3.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers</p><p><a href="https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F1d15bb37-13be-42e1-954d-af2909a08fb3.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F1d15bb37-13be-42e1-954d-af2909a08fb3.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F1d15bb37-13be-42e1-954d-af2909a08fb3.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/06f8cb47bad20a71bbba.html</link>
@@ -804,48 +846,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/075cfbad82ba5fb9afc3.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4wbv2xj6n23</guid>
-<pubDate>Fri, 18 Dec 2026 05:41:35 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.dealstreetasia.com/stories/lionsbot-series-b2-round-504418/" rel="related" type="text/html" />
-<description>The entire amount represents new capital for the company.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.dealstreetasia.com/uploads/2023/01/LionsBot.jpg?fit=1422,884" alt="" /></p><p>The entire amount represents new capital for the company.</p><p><a href="https://www.dealstreetasia.com/stories/lionsbot-series-b2-round-504418/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cdn.dealstreetasia.com/uploads/2023/01/LionsBot.jpg?fit=1422,884" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cdn.dealstreetasia.com/uploads/2023/01/LionsBot.jpg?fit=1422,884" />
-<enclosure url="https://cdn.dealstreetasia.com/uploads/2023/01/LionsBot.jpg?fit=1422,884" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo (Angus Whitley/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7a9e2f5c0e6dc334548e.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4w6aertih2t</guid>
-<pubDate>Fri, 18 Dec 2026 04:36:19 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands" rel="related" type="text/html" />
-<description>A spiraling number of the hacks at Australian businesses are being traced to one third-party service provider that few people in the country have ever heard of: Yotpo Ltd.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGnbGlbbz8U0%2Fv0%2F1200x800.jpg" alt="" /></p><p>A spiraling number of the hacks at Australian businesses are being traced to one third-party service provider that few people in the country have ever heard of: Yotpo Ltd.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGnbGlbbz8U0%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGnbGlbbz8U0%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiGnbGlbbz8U0%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>A look at Africa's growing "gold farming" industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot (BBC)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/0ddd74afd35998a15a8d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4w3qm7jbm2a</guid>
-<pubDate>Fri, 18 Dec 2026 03:51:42 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bbc.com/news/articles/c6eq4d5x02y2o" rel="related" type="text/html" />
-<description>Delta Force players in China pay young African gamers to play the boring bits of the game.</description>
-<content:encoded><![CDATA[<p><img src="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" alt="" /></p><p>Delta Force players in China pay young African gamers to play the boring bits of the game.</p><p><a href="https://www.bbc.com/news/articles/c6eq4d5x02y2o">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" medium="image" type="image/png" />
-<media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" />
-<enclosure url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" type="image/png" length="0" />
 </item>
 </channel>
 </rss>
