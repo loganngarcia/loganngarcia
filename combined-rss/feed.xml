@@ -5,8 +5,22 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:56:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 17:27:59 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/06f8cb47bad20a71bbba.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4zmtx36442i</guid>
+<pubDate>Sat, 19 Dec 2026 13:35:47 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/" rel="related" type="text/html" />
+<description>Crypto theft hit a record $10 billion in 2026, as concerns grew over AI's role in developing and scaling exploits. North Korea-linked hackers accounted for a significant share of losses.</description>
+<content:encoded><![CDATA[<p><img src="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" alt="" /></p><p>Crypto theft hit a record $10 billion in 2026, as concerns grew over AI's role in developing and scaling exploits. North Korea-linked hackers accounted for a significant share of losses.</p><p><a href="https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" />
+<enclosure url="https://www.chainalysis.com/wp-content/uploads/2026/12/the-2027-crypto-crime-report-stolen-funds.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Unitree Open-Sources RobotSkills, Letting Claude, GPT and DeepSeek Run Its Robots</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/1c9f28244d487ec48fb2.html</link>
@@ -20,6 +34,20 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c7662c6f74b8597949e8.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4zcsofsog2e</guid>
+<pubDate>Sat, 19 Dec 2026 10:36:07 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html" rel="related" type="text/html" />
+<description>After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" alt="" /></p><p>After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?</p><p><a href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" />
+<enclosure url="https://image.cnbcfm.com/api/v1/image/108572692-1797463772130-Micron_ClayNY_Site2.jpg?v=1797463824&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>NVIDIA's SuperSONIC Runs Stairs, Doors and Pickups on a Unitree G1 From One Policy</title>
@@ -874,34 +902,6 @@
 <media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" medium="image" type="image/png" />
 <media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" />
 <enclosure url="https://ichef.bbci.co.uk/news/1024/branded_news/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March (Kyle Baird/The Block)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/81b06376f747e437e687.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vyzcgztn23</guid>
-<pubDate>Fri, 18 Dec 2026 03:02:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008" rel="related" type="text/html" />
-<description>Binance wants to reduce its quantum risks by retiring reused cold-wallet addresses, with 57 projects listed on the exchange open to collaborating on upgrades.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.tbstat.com%2Fcdn-cgi%2Fimage%2Fwidth%3D1600%2Cheight%3D900%2Cfit%3Dcover%2Cformat%3Djpeg%2Cquality%3D80%2Fwp%2Fuploads%2F2026%2F11%2FGettyImages-2302659435-scaled.jpg" alt="" /></p><p>Binance wants to reduce its quantum risks by retiring reused cold-wallet addresses, with 57 projects listed on the exchange open to collaborating on upgrades.</p><p><a href="https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.tbstat.com%2Fcdn-cgi%2Fimage%2Fwidth%3D1600%2Cheight%3D900%2Cfit%3Dcover%2Cformat%3Djpeg%2Cquality%3D80%2Fwp%2Fuploads%2F2026%2F11%2FGettyImages-2302659435-scaled.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.tbstat.com%2Fcdn-cgi%2Fimage%2Fwidth%3D1600%2Cheight%3D900%2Cfit%3Dcover%2Cformat%3Djpeg%2Cquality%3D80%2Fwp%2Fuploads%2F2026%2F11%2FGettyImages-2302659435-scaled.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.tbstat.com%2Fcdn-cgi%2Fimage%2Fwidth%3D1600%2Cheight%3D900%2Cfit%3Dcover%2Cformat%3Djpeg%2Cquality%3D80%2Fwp%2Fuploads%2F2026%2F11%2FGettyImages-2302659435-scaled.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>The FTC and DOJ say "reverse acquihire transactions" are subject to mandatory antitrust review and companies must notify the federal government about them (Leah Nylen/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/08b40269223fad666ff2.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vwfu3br22t</guid>
-<pubDate>Fri, 18 Dec 2026 02:16:13 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say" rel="related" type="text/html" />
-<description>US regulators said companies that acquire only the employees and technology of another firm must still notify the federal government and submit to mandatory antitrust review — a policy change likely t...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fia2ZOhIBMc1k%2Fv0%2F1200x800.jpg" alt="" /></p><p>US regulators said companies that acquire only the employees and technology of another firm must still notify the federal government and submit to mandatory antitrust review — a policy change likely t...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fia2ZOhIBMc1k%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fia2ZOhIBMc1k%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fia2ZOhIBMc1k%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Robotics Teams Are Driving Real Robots With OpenAI's Skydive, a Tool Built to Operate a Mac</title>
@@ -2052,20 +2052,6 @@
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
-<title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
-<guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotnav" rel="related" type="text/html" />
-<description>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" alt="" /></p><p>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</p><p><a href="https://qwen.ai/blog?id=qwen-robotnav">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
 <title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
 <guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
@@ -2078,6 +2064,20 @@
 <media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
+<guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotnav" rel="related" type="text/html" />
+<description>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" alt="" /></p><p>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</p><p><a href="https://qwen.ai/blog?id=qwen-robotnav">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
