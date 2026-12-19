@@ -5,8 +5,72 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:05:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 04:58:57 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ymzg7bcg2j</guid>
+<pubDate>Sat, 19 Dec 2026 04:06:11 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)</title>
+<link>https://openai.com/index/human-oversight-of-ai-research</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4yjnhby3a2b</guid>
+<pubDate>Sat, 19 Dec 2026 03:05:48 +0000</pubDate>
+<description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
+<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>]]></content:encoded>
+<media:content url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image" />
+<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" />
+</item>
+<item>
+<title>Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; (Sam McCandlish/Anthropic)</title>
+<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4yie6qzjh25</guid>
+<pubDate>Sat, 19 Dec 2026 02:42:44 +0000</pubDate>
+<description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+<content:encoded><![CDATA[<p><img src="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt="" /></p><p>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p>]]></content:encoded>
+<media:content url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" medium="image" />
+<media:thumbnail url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" />
+</item>
+<item>
+<title>A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&#x27;s ouster, but clears him of commodities fraud (Kate Knibbs/Wired)</title>
+<link>https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ygtzsvpf2s</guid>
+<pubDate>Sat, 19 Dec 2026 02:15:48 +0000</pubDate>
+<description>The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets</description>
+<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" alt="" /></p><p>The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets</p>]]></content:encoded>
+<media:content url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" medium="image" />
+<media:thumbnail url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" />
+</item>
+<item>
+<title>OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)</title>
+<link>https://openai.com/index/faster-inference-with-etched/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4yemnk3zu2j</guid>
+<pubDate>Sat, 19 Dec 2026 01:35:53 +0000</pubDate>
+<description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</description>
+<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>]]></content:encoded>
+<media:content url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image" />
+<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" />
+</item>
+<item>
+<title>Meta adds a feature called Interests letting Muse share users&#x27; interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)</title>
+<link>https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ya5ys25p2t</guid>
+<pubDate>Sat, 19 Dec 2026 00:16:06 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Jensen Huang aggressively pushed back against the Biden administration&#x27;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4y7nky3md2j</guid>
+<pubDate>Sat, 19 Dec 2026 00:06:55 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
 <item>
 <title>OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
@@ -828,66 +892,6 @@
 <pubDate>Thu, 17 Dec 2026 10:57:16 +0000</pubDate>
 <description>From www.nytimes.com</description>
 <content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval (Ana Swanson/New York Times)</title>
-<link>https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?unlocked_article_code=1.YlE.3c2P.gPD_5CFoXTZg&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ucglcvdh2n</guid>
-<pubDate>Thu, 17 Dec 2026 10:46:03 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar (Randall Williams/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-16/teamworks-value-tops-2-billion-after-390-million-funding-round</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u5forsnz2m</guid>
-<pubDate>Thu, 17 Dec 2026 09:16:04 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Microsoft says an internal security scan triggered a dormant bug that caused Sunday&#x27;s Azure outage, disrupting flights, school software, and business apps (Todd Bishop/GeekWire)</title>
-<link>https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4u3yxjksq2c</guid>
-<pubDate>Thu, 17 Dec 2026 08:51:03 +0000</pubDate>
-<description>Microsoft says one of its own security scans triggered a dormant bug in Azure’s storage software, causing Sunday’s outage that disrupted flights and business apps. Future scans will roll out gradually, starting small.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" alt="" /></p><p>Microsoft says one of its own security scans triggered a dormant bug in Azure’s storage software, causing Sunday’s outage that disrupted flights and business apps. Future scans will roll out gradually, starting small.</p>]]></content:encoded>
-<media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" medium="image" />
-<media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/azure-cap.jpg" />
-</item>
-<item>
-<title>A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)</title>
-<link>https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ty4saqod2v</guid>
-<pubDate>Thu, 17 Dec 2026 07:41:37 +0000</pubDate>
-<description>From resobscura.substack.com</description>
-<content:encoded><![CDATA[<p>From resobscura.substack.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html?unlocked_article_code=1.YVE.cFun.kKdA6MSeNXIC&amp;smid=nytcore-ios-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4txjzodpz2p</guid>
-<pubDate>Thu, 17 Dec 2026 07:31:07 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker&#x27;s support for the broader industry (Financial Times)</title>
-<link>https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4txcyvzte2n</guid>
-<pubDate>Thu, 17 Dec 2026 07:27:12 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4twy3deqt2w</guid>
-<pubDate>Thu, 17 Dec 2026 07:21:05 +0000</pubDate>
-<description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" alt="" /></p><p>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021" />
 </item>
 </channel>
 </rss>
