@@ -5,8 +5,64 @@
 <link>https://www.humanoidsdaily.com/</link>
 <description>Humanoids Daily with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 06:55:34 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:56:19 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/humanoids-daily.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Unitree Open-Sources RobotSkills, Letting Claude, GPT and DeepSeek Run Its Robots</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/1c9f28244d487ec48fb2.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt</guid>
+<pubDate>Sat, 19 Dec 2026 12:36:43 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt" rel="related" type="text/html" />
+<description>Unitree's RobotSkills library gives coding agents such as Claude Code and Codex 13 written skills for its R1-D, R1-7a and G1-D robots, from chess to sandwich making, with no robot training data. The model looks and decides, while hand-written code moves the arms.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" alt="" /></p><p>Unitree's RobotSkills library gives coding agents such as Claude Code and Codex 13 written skills for its R1-D, R1-7a and G1-D robots, from chess to sandwich making, with no robot training data. The model looks and decides, while hand-written code moves the arms.</p><p><a href="https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/unitree-robotskills-demo-cover-osu21Fsk1sP8IaQb6CryqPwhQuLYZV.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>NVIDIA's SuperSONIC Runs Stairs, Doors and Pickups on a Unitree G1 From One Policy</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ed2276113e44748b35e0.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation</guid>
+<pubDate>Sat, 19 Dec 2026 10:35:44 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation" rel="related" type="text/html" />
+<description>NVIDIA's GEAR lab trained one camera-driven policy for navigation, stair climbing, pick-and-place and doors on a Unitree G1, running onboard a Jetson Thor. GPT-6 Astra and Skydive can drive it as the planner.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/supersonic-g1-stairs-prompt-W2lvhxSLleVj6k6xrphgglffYLrN6C.webp" alt="" /></p><p>NVIDIA's GEAR lab trained one camera-driven policy for navigation, stair climbing, pick-and-place and doors on a Unitree G1, running onboard a Jetson Thor. GPT-6 Astra and Skydive can drive it as the planner.</p><p><a href="https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/supersonic-g1-stairs-prompt-W2lvhxSLleVj6k6xrphgglffYLrN6C.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/supersonic-g1-stairs-prompt-W2lvhxSLleVj6k6xrphgglffYLrN6C.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/supersonic-g1-stairs-prompt-W2lvhxSLleVj6k6xrphgglffYLrN6C.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>EngineAI's T800 Lands Standing Triple Flips, Backwards and Forwards</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/45060df169e995d72fe6.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward</guid>
+<pubDate>Sat, 19 Dec 2026 09:38:09 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward" rel="related" type="text/html" />
+<description>EngineAI's T800 humanoid did a standing triple backflip and a standing triple front flip in a new video, which the company calls a world first for a full-size, mass-produced humanoid. It comes a week after IShowSpeed's viral Shenzhen visit, where a T800 copied his movements in real time.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/engineai-t800-triple-backflip-midair-3FvJxWkoKGqFXn4uMwYzC647dCLzGO.webp" alt="" /></p><p>EngineAI's T800 humanoid did a standing triple backflip and a standing triple front flip in a new video, which the company calls a world first for a full-size, mass-produced humanoid. It comes a week after IShowSpeed's viral Shenzhen visit, where a T800 copied his movements in real time.</p><p><a href="https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/engineai-t800-triple-backflip-midair-3FvJxWkoKGqFXn4uMwYzC647dCLzGO.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/engineai-t800-triple-backflip-midair-3FvJxWkoKGqFXn4uMwYzC647dCLzGO.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/engineai-t800-triple-backflip-midair-3FvJxWkoKGqFXn4uMwYzC647dCLzGO.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Rhoda AI Says Its Robot Is in Production at a German Automaker</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5d4f8b51101bf4df6e86.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/rhoda-ai-dva-production-german-automaker-ball-bearings</guid>
+<pubDate>Sat, 19 Dec 2026 09:07:28 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/rhoda-ai-dva-production-german-automaker-ball-bearings" rel="related" type="text/html" />
+<description>Rhoda AI says its DVA-powered robot now decants ball bearings on a drive-shaft line at a large German automaker, months after a proof of concept at the same factory.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/rhoda-robot-bag-demonstration-buvJIU0zacaqkavuRpNs8Wua7s8fmI.webp" alt="" /></p><p>Rhoda AI says its DVA-powered robot now decants ball bearings on a drive-shaft line at a large German automaker, months after a proof of concept at the same factory.</p><p><a href="https://www.humanoidsdaily.com/news/rhoda-ai-dva-production-german-automaker-ball-bearings">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/rhoda-robot-bag-demonstration-buvJIU0zacaqkavuRpNs8Wua7s8fmI.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/rhoda-robot-bag-demonstration-buvJIU0zacaqkavuRpNs8Wua7s8fmI.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/rhoda-robot-bag-demonstration-buvJIU0zacaqkavuRpNs8Wua7s8fmI.webp" type="image/webp" length="0" />
+</item>
 <item>
 <title>Robotics Teams Are Driving Real Robots With OpenAI's Skydive, a Tool Built to Operate a Mac</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e47d1d6a9c25b9722f31.html</link>
@@ -440,62 +496,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/counterpoint-q3-2026-humanoid-shipment-share-mBWL1MVDAXlXDYtqosVtCuLGWp0j1C.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/counterpoint-q3-2026-humanoid-shipment-share-mBWL1MVDAXlXDYtqosVtCuLGWp0j1C.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/counterpoint-q3-2026-humanoid-shipment-share-mBWL1MVDAXlXDYtqosVtCuLGWp0j1C.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Foundation CEO Fires Co-Founder Mike LeBlanc, Who Sues Over $4.6 Million Loan</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9ae97fc06de4867f2e0b.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/foundation-pathak-fires-mike-leblanc-lawsuit</guid>
-<pubDate>Fri, 04 Dec 2026 15:58:32 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/foundation-pathak-fires-mike-leblanc-lawsuit" rel="related" type="text/html" />
-<description>Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pushed him to repay a $4.6 million company loan, CNBC reports. LeBlanc has sued, the company missed another payroll, and co-founder Arjun Sethi has reportedly left.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" alt="" /></p><p>Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pushed him to repay a $4.6 million company loan, CNBC reports. LeBlanc has sued, the company missed another payroll, and co-founder Arjun Sethi has reportedly left.</p><p><a href="https://www.humanoidsdaily.com/news/foundation-pathak-fires-mike-leblanc-lawsuit">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/sankaet-pathak-over-the-horizon.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Musk: Optimus Will Be 80% of Tesla's Revenue, Useful at Scale by Q4 2027</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d326c92a4bb9cc23f7ea.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026</guid>
-<pubDate>Thu, 03 Dec 2026 22:04:37 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026" rel="related" type="text/html" />
-<description>At Tesla's 2026 shareholder meeting, Elon Musk said Optimus will probably make up about 80% of Tesla's revenue long-term, that friends can have one "probably in about a year," and that Tesla has invented new ways to make the robot's gears.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/musk-tesla-shareholder-meeting-2026-optimus-0l2QYgZCMTxxFxJgsdFUxd6Plg1tnN.webp" alt="" /></p><p>At Tesla's 2026 shareholder meeting, Elon Musk said Optimus will probably make up about 80% of Tesla's revenue long-term, that friends can have one "probably in about a year," and that Tesla has invented new ways to make the robot's gears.</p><p><a href="https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/musk-tesla-shareholder-meeting-2026-optimus-0l2QYgZCMTxxFxJgsdFUxd6Plg1tnN.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/musk-tesla-shareholder-meeting-2026-optimus-0l2QYgZCMTxxFxJgsdFUxd6Plg1tnN.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/musk-tesla-shareholder-meeting-2026-optimus-0l2QYgZCMTxxFxJgsdFUxd6Plg1tnN.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Asylon Wins Air Force Contract to Add Agility’s Digit to Aircraft Inspection Robot Teams</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/fb14aba304e4ad8ba393.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/asylon-agility-digit-air-force-robins-aircraft-inspections</guid>
-<pubDate>Thu, 03 Dec 2026 21:25:50 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/asylon-agility-digit-air-force-robins-aircraft-inspections" rel="related" type="text/html" />
-<description>An 18-month SBIR contract will bring Digit into Asylon’s drone and quadruped inspection fleet at Robins Air Force Base, with one operator overseeing all three kinds of robot.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asylon-agility-digit-air-force-Rt88REczfD1zHnmcYwtDVJcHEoKHTv.webp" alt="" /></p><p>An 18-month SBIR contract will bring Digit into Asylon’s drone and quadruped inspection fleet at Robins Air Force Base, with one operator overseeing all three kinds of robot.</p><p><a href="https://www.humanoidsdaily.com/news/asylon-agility-digit-air-force-robins-aircraft-inspections">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asylon-agility-digit-air-force-Rt88REczfD1zHnmcYwtDVJcHEoKHTv.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asylon-agility-digit-air-force-Rt88REczfD1zHnmcYwtDVJcHEoKHTv.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/asylon-agility-digit-air-force-Rt88REczfD1zHnmcYwtDVJcHEoKHTv.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Mitsubishi Estate Tests AGIBOT Humanoids in Its Tokyo Head Office Ahead of Warehouse Trials</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a18a669d1fe8d0f82c05.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial</guid>
-<pubDate>Thu, 03 Dec 2026 21:05:55 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial" rel="related" type="text/html" />
-<description>An AGIBOT A3 Ultra and G2 are carrying goods and pushing carts among office staff until February, a first step toward cargo handling at the developer's logistics sites.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" alt="" /></p><p>An AGIBOT A3 Ultra and G2 are carrying goods and pushing carts among office staff until February, a first step toward cargo handling at the developer's logistics sites.</p><p><a href="https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/mitsubishi-estate-agibot-a3-ultra-cart-yZgCtaHQPqqXdQaCqo6Yobxow8wfIh.webp" type="image/webp" length="0" />
 </item>
 </channel>
 </rss>
