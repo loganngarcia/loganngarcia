@@ -5,8 +5,106 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 01:33:11 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 06:55:34 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/da8da3d28a2ac5ca66de.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ymzg7bcg2j</guid>
+<pubDate>Sat, 19 Dec 2026 04:06:11 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&amp;smid=url-share" rel="related" type="text/html" />
+<description>In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-faa-ai-lgpq%2F18dc-faa-ai-lgpq-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.</p><p><a href="https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&amp;smid=url-share">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-faa-ai-lgpq%2F18dc-faa-ai-lgpq-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-faa-ai-lgpq%2F18dc-faa-ai-lgpq-facebookJumbo.jpg%3Fgift%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-faa-ai-lgpq%2F18dc-faa-ai-lgpq-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7937d54a3be5daec3de1.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4yjnhby3a2b</guid>
+<pubDate>Sat, 19 Dec 2026 03:05:48 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://openai.com/index/human-oversight-of-ai-research" rel="related" type="text/html" />
+<description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
+<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p><p><a href="https://openai.com/index/human-oversight-of-ai-research">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image" type="image/png" />
+<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" />
+<enclosure url="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0" />
+</item>
+<item>
+<title>Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be "unpopular" but "the right thing to do for safety" (Sam McCandlish/Anthropic)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/1e81f7a864f175c43ae4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4yie6qzjh25</guid>
+<pubDate>Sat, 19 Dec 2026 02:42:44 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="related" type="text/html" />
+<description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+<content:encoded><![CDATA[<p><img src="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt="" /></p><p>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p><p><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" />
+<enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro's ouster, but clears him of commodities fraud (Kate Knibbs/Wired)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c6e2a6e081737f4503c1.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ygtzsvpf2s</guid>
+<pubDate>Sat, 19 Dec 2026 02:15:48 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/" rel="related" type="text/html" />
+<description>The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets</description>
+<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" alt="" /></p><p>The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets</p><p><a href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" />
+<enclosure url="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c77accbb695f93da7059.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4yemnk3zu2j</guid>
+<pubDate>Sat, 19 Dec 2026 01:35:53 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://openai.com/index/faster-inference-with-etched/" rel="related" type="text/html" />
+<description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</description>
+<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p><p><a href="https://openai.com/index/faster-inference-with-etched/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image" type="image/png" />
+<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" />
+<enclosure url="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" type="image/png" length="0" />
+</item>
+<item>
+<title>Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ba4d27d8c5b508904838.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4ya5ys25p2t</guid>
+<pubDate>Sat, 19 Dec 2026 00:16:06 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy" rel="related" type="text/html" />
+<description>The company is taking a step toward turning Muse AI chats into fuel for its ad engine</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FHQQbPz0-w85sTvo67sXaetjSt8Y%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F18%2F1797637480913.jpg" alt="" /></p><p>The company is taking a step toward turning Muse AI chats into fuel for its ad engine</p><p><a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FHQQbPz0-w85sTvo67sXaetjSt8Y%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F18%2F1797637480913.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FHQQbPz0-w85sTvo67sXaetjSt8Y%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F18%2F1797637480913.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FHQQbPz0-w85sTvo67sXaetjSt8Y%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F12%2F18%2F1797637480913.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/cad8a164433adfc9677d.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4y7nky3md2j</guid>
+<pubDate>Sat, 19 Dec 2026 00:06:55 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe&amp;smid=url-share" rel="related" type="text/html" />
+<description>New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroa...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-biden-huang-top-cvfz%2F18dc-biden-huang-top-cvfz-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroa...</p><p><a href="https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe&amp;smid=url-share">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-biden-huang-top-cvfz%2F18dc-biden-huang-top-cvfz-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-biden-huang-top-cvfz%2F18dc-biden-huang-top-cvfz-facebookJumbo.jpg%3Fgift%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18dc-biden-huang-top-cvfz%2F18dc-biden-huang-top-cvfz-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2fe628f83eba969fa664.html</link>
@@ -748,104 +846,6 @@
 <media:content url="https://cdn.sanity.io/images/aqo64vfr/production/8b9e8cffb32fe3bb0f7a0f8c8f364b864c84217c-2160x1080.png?rect=52,0,2057,1080&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=80&amp;fit=crop" medium="image" type="image/png" />
 <media:thumbnail url="https://cdn.sanity.io/images/aqo64vfr/production/8b9e8cffb32fe3bb0f7a0f8c8f364b864c84217c-2160x1080.png?rect=52,0,2057,1080&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=80&amp;fit=crop" />
 <enclosure url="https://cdn.sanity.io/images/aqo64vfr/production/8b9e8cffb32fe3bb0f7a0f8c8f364b864c84217c-2160x1080.png?rect=52,0,2057,1080&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=80&amp;fit=crop" type="image/png" length="0" />
-</item>
-<item>
-<title>Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a429bf4d3a1829dddfca.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vdxoff7j2i</guid>
-<pubDate>Thu, 17 Dec 2026 20:46:10 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.calcalistech.com/ctechnews/article/t29mbzsst" rel="related" type="text/html" />
-<description>The Israeli-founded HR giant will negotiate employee departures and cover legal costs for companies using its employer-of-record platform. But its promise of a fair exit sits uneasily alongside a business model designed to make dismissals more predictable and less expensive for employers.</description>
-<content:encoded><![CDATA[<p><img src="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" alt="" /></p><p>The Israeli-founded HR giant will negotiate employee departures and cover legal costs for companies using its employer-of-record platform. But its promise of a fair exit sits uneasily alongside a business model designed to make dismissals more predictable and less expensive for employers.</p><p><a href="https://www.calcalistech.com/ctechnews/article/t29mbzsst">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" />
-<enclosure url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>AT&amp;T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach (Elias Schisgall/Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/142f5659308aa24586ec.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vckz7iqk25</guid>
-<pubDate>Thu, 17 Dec 2026 20:21:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254" rel="related" type="text/html" />
-<description>The company also agreed to strengthen its data-security practices, including its incident-response and data-loss-prevention practices, according to the office of New York Attorney General Letitia Jame...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-73576960%2Fsocial" alt="" /></p><p>The company also agreed to strengthen its data-security practices, including its incident-response and data-loss-prevention practices, according to the office of New York Attorney General Letitia Jame...</p><p><a href="https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-73576960%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-73576960%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-73576960%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/314173d4f39dbf75a8e3.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vbjro7eu2i</guid>
-<pubDate>Thu, 17 Dec 2026 20:02:36 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" rel="related" type="text/html" />
-<description>Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿</p><p><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/67225a644b9741b5caed.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vamfdhyb2s</guid>
-<pubDate>Thu, 17 Dec 2026 19:46:10 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027" rel="related" type="text/html" />
-<description>Meta Platforms plans to launch a version of its Muse AI assistant for large corporations in the first half of next year, according to an internal memo from Chief Product Officer Chris Cox laying out the company’s AI agenda for 2027. The memo, reviewed by The Information, sets out an ambitious ...</description>
-<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/production/articles/18400/2f806646-21e4-47fe-a772-2e2db5ba8478.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" alt="" /></p><p>Meta Platforms plans to launch a version of its Muse AI assistant for large corporations in the first half of next year, according to an internal memo from Chief Product Officer Chris Cox laying out the company’s AI agenda for 2027. The memo, reviewed by The Information, sets out an ambitious ...</p><p><a href="https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://tii.imgix.net/production/articles/18400/2f806646-21e4-47fe-a772-2e2db5ba8478.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" medium="image" type="image/png" />
-<media:thumbnail url="https://tii.imgix.net/production/articles/18400/2f806646-21e4-47fe-a772-2e2db5ba8478.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" />
-<enclosure url="https://tii.imgix.net/production/articles/18400/2f806646-21e4-47fe-a772-2e2db5ba8478.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" type="image/png" length="0" />
-</item>
-<item>
-<title>Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/dfc37a25d50a3cf24ef1.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4va2kwxv52q</guid>
-<pubDate>Thu, 17 Dec 2026 19:36:12 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks" rel="related" type="text/html" />
-<description>US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal.</description>
-<content:encoded><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" alt="" /></p><p>US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal.</p><p><a href="https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" />
-<enclosure url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9f49091739d378b06c4c.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4v7j4iq7m2j</guid>
-<pubDate>Thu, 17 Dec 2026 19:26:26 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://claude.com/resources/articles/talk-instead-of-type" rel="related" type="text/html" />
-<description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
-<content:encoded><![CDATA[<p><img src="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" alt="" /></p><p>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</p><p><a href="https://claude.com/resources/articles/talk-instead-of-type">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" />
-<enclosure url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed "NemoChonks" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ec20de4376eeaa1d276b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4v6nwceak23</guid>
-<pubDate>Thu, 17 Dec 2026 19:11:14 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://mistral.ai/news/mistral-5/" rel="related" type="text/html" />
-<description>The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.</description>
-<content:encoded><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" alt="" /></p><p>The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.</p><p><a href="https://mistral.ai/news/mistral-5/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" />
-<enclosure url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
