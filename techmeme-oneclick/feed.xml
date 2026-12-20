@@ -5,8 +5,36 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 20:39:38 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 23:50:58 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&#x27; favorite AI tool before he could take it down (Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5555uaz7e2j</guid>
+<pubDate>Sun, 20 Dec 2026 23:05:39 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>AI&#x27;s &quot;new physics of cyber&quot; favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)</title>
+<link>https://snscratchpad.com/posts/the-asymmetry-of-fire/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n552o6jryp2f</guid>
+<pubDate>Sun, 20 Dec 2026 22:21:05 +0000</pubDate>
+<description>Thoughts on the new physics of cyber</description>
+<content:encoded><![CDATA[<p><img src="https://snscratchpad.com/images/social.jpg?v=3" alt="" /></p><p>Thoughts on the new physics of cyber</p>]]></content:encoded>
+<media:content url="https://snscratchpad.com/images/social.jpg?v=3" medium="image" />
+<media:thumbnail url="https://snscratchpad.com/images/social.jpg?v=3" />
+</item>
+<item>
+<title>Backlash to Anthropic&#x27;s LLM pretraining research block, which exempts its own models: critics say it stifles competition and open science, harms AI safety, more (Tejas Kumar/Tejas&#x27;s Blog)</title>
+<link>https://tej.as/blog/who-controls-ai</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54wic7csj2j</guid>
+<pubDate>Sun, 20 Dec 2026 21:06:13 +0000</pubDate>
+<description>Anthropic&#x27;s next Claude will block work on building language models for everyone but Anthropic. I think that&#x27;s wrong and the free web shows a better way.</description>
+<content:encoded><![CDATA[<p><img src="https://tej.as/img/og/blog/who-controls-ai.png" alt="" /></p><p>Anthropic&#x27;s next Claude will block work on building language models for everyone but Anthropic. I think that&#x27;s wrong and the free web shows a better way.</p>]]></content:encoded>
+<media:content url="https://tej.as/img/og/blog/who-controls-ai.png" medium="image" />
+<media:thumbnail url="https://tej.as/img/og/blog/who-controls-ai.png" />
+</item>
 <item>
 <title>Analysis: China&#x27;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)</title>
 <link>https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias</link>
@@ -874,34 +902,6 @@
 <content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿</p>]]></content:encoded>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
 <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>Internal memo: Chief Product Officer Chris Cox lays out Meta&#x27;s 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)</title>
-<link>https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vamfdhyb2s</guid>
-<pubDate>Thu, 17 Dec 2026 19:46:10 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick&#x27;s testimony did not intensify the scandal (Matt Egan/CNN)</title>
-<link>https://cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4va2kwxv52q</guid>
-<pubDate>Thu, 17 Dec 2026 19:36:12 +0000</pubDate>
-<description>US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal.</description>
-<content:encoded><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" alt="" /></p><p>US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal.</p>]]></content:encoded>
-<media:content url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" medium="image" />
-<media:thumbnail url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310181263.jpg?c=16x9&amp;q=w_800,c_fill" />
-</item>
-<item>
-<title>Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile (Claude)</title>
-<link>https://claude.com/resources/articles/talk-instead-of-type</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4v7j4iq7m2j</guid>
-<pubDate>Thu, 17 Dec 2026 19:26:26 +0000</pubDate>
-<description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
-<content:encoded><![CDATA[<p><img src="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" alt="" /></p><p>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</p>]]></content:encoded>
-<media:content url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" medium="image" />
-<media:thumbnail url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" />
 </item>
 </channel>
 </rss>
