@@ -5,8 +5,36 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 17:29:12 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 20:39:38 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Analysis: China&#x27;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)</title>
+<link>https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54t3t64p42v</guid>
+<pubDate>Sun, 20 Dec 2026 20:05:33 +0000</pubDate>
+<description>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" alt="" /></p><p>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" medium="image" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" />
+</item>
+<item>
+<title>Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&#x27;s memory and CPU use by 40% each (Paul Sawers/The New Stack)</title>
+<link>https://thenewstack.io/bun-javascript-aot-compiler/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54p7gdlsv2s</guid>
+<pubDate>Sun, 20 Dec 2026 18:55:59 +0000</pubDate>
+<description>Developers can now compile JavaScript to native code, as Bun&#x27;s creator argues that server-side JavaScript must get leaner in the age of AI agents.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" alt="" /></p><p>Developers can now compile JavaScript to native code, as Bun&#x27;s creator argues that server-side JavaScript must get leaner in the age of AI agents.</p>]]></content:encoded>
+<media:content url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" medium="image" />
+<media:thumbnail url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" />
+</item>
+<item>
+<title>Jellyfish: Grok&#x27;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)</title>
+<link>https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54njy2x4h2v</guid>
+<pubDate>Sun, 20 Dec 2026 18:26:06 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
 <item>
 <title>The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)</title>
 <link>https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html</link>
@@ -874,34 +902,6 @@
 <content:encoded><![CDATA[<p><img src="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" alt="" /></p><p>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</p>]]></content:encoded>
 <media:content url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" medium="image" />
 <media:thumbnail url="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" />
-</item>
-<item>
-<title>Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed &quot;NemoChonks&quot; and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)</title>
-<link>https://mistral.ai/news/mistral-5/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4v6nwceak23</guid>
-<pubDate>Thu, 17 Dec 2026 19:11:14 +0000</pubDate>
-<description>The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.</description>
-<content:encoded><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" alt="" /></p><p>The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.</p>]]></content:encoded>
-<media:content url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" medium="image" />
-<media:thumbnail url="https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg" />
-</item>
-<item>
-<title>Sources: Nvidia&#x27;s model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4v6ez2gib25</guid>
-<pubDate>Thu, 17 Dec 2026 19:06:15 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis&#x27; Speech to Speech Index (Frederic Lardinois/The New Stack)</title>
-<link>https://thenewstack.io/meta-muse-realtime-voice/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4v663tox32q</guid>
-<pubDate>Thu, 17 Dec 2026 19:02:23 +0000</pubDate>
-<description>Developers can now use Meta&#x27;s Muse Realtime Voice. It trails Google&#x27;s Gemini Live models on benchmarks but undercuts them on price.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-scaled.jpg" alt="" /></p><p>Developers can now use Meta&#x27;s Muse Realtime Voice. It trails Google&#x27;s Gemini Live models on benchmarks but undercuts them on price.</p>]]></content:encoded>
-<media:content url="https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-scaled.jpg" medium="image" />
-<media:thumbnail url="https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-scaled.jpg" />
 </item>
 </channel>
 </rss>
