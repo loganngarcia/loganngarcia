@@ -5,8 +5,26 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 22:16:44 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 01:06:33 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)</title>
+<link>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n52qv7zzau2e</guid>
+<pubDate>Sun, 20 Dec 2026 00:20:45 +0000</pubDate>
+<description>Russian national Artem Revenskii was sentenced to prison in the US for hacking operations targeting oil and gas organizations.</description>
+<content:encoded><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg" alt="" /></p><p>Russian national Artem Revenskii was sentenced to prison in the US for hacking operations targeting oil and gas organizations.</p>]]></content:encoded>
+<media:content url="https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg" medium="image" />
+<media:thumbnail url="https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg" />
+</item>
+<item>
+<title>A look at Shenzhen&#x27;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)</title>
+<link>https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n52pt3n44c2v</guid>
+<pubDate>Sun, 20 Dec 2026 00:01:39 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Amazon&#x27;s AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)</title>
 <link>https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&amp;reflink=desktopwebshare_permalink</link>
@@ -882,24 +900,6 @@
 <pubDate>Thu, 17 Dec 2026 14:32:17 +0000</pubDate>
 <description>From www.bloomberg.com</description>
 <content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A live blog of US Commerce Secretary Howard Lutnick&#x27;s testimony before the Senate Banking, Housing and Urban Affairs Committee on chip export controls (CNBC)</title>
-<link>https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4un422ebr24</guid>
-<pubDate>Thu, 17 Dec 2026 13:57:00 +0000</pubDate>
-<description>Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department&#x27;s role in U.S. export controls to China.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" alt="" /></p><p>Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department&#x27;s role in U.S. export controls to China.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108573305-1797522225671-gettyimages-2310370663-ah701599_umcev5ul.jpeg?v=1797522248&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Sources: Alibaba, ByteDance, and Tencent are trying to reduce committed volumes and lower prices on multiyear DRAM and NAND contracts with Samsung and SK Hynix (Qianer Liu/The Information)</title>
-<link>https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4umb5bdzu2m</guid>
-<pubDate>Thu, 17 Dec 2026 13:41:58 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
