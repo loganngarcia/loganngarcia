@@ -5,8 +5,50 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 18:16:51 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:45:23 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/cdabdfca505476c47982.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54t3t64p42v</guid>
+<pubDate>Sun, 20 Dec 2026 20:05:33 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias" rel="related" type="text/html" />
+<description>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" alt="" /></p><p>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</p><p><a href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" medium="image" type="image/png" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" />
+<enclosure url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b229510d60138717c2e6.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54p7gdlsv2s</guid>
+<pubDate>Sun, 20 Dec 2026 18:55:59 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://thenewstack.io/bun-javascript-aot-compiler/" rel="related" type="text/html" />
+<description>Developers can now compile JavaScript to native code, as Bun's creator argues that server-side JavaScript must get leaner in the age of AI agents.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" alt="" /></p><p>Developers can now compile JavaScript to native code, as Bun's creator argues that server-side JavaScript must get leaner in the age of AI agents.</p><p><a href="https://thenewstack.io/bun-javascript-aot-compiler/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" medium="image" type="image/png" />
+<media:thumbnail url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" />
+<enclosure url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b520753d3873df8227d3.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54njy2x4h2v</guid>
+<pubDate>Sun, 20 Dec 2026 18:26:06 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool" rel="related" type="text/html" />
+<description>After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX’s AI model, Grok, as the default in its popular AI coding tool. Very quickly, Grok went from zero usage inside Cursor in June to dominate model usage in August with around 39%, ...</description>
+<content:encoded><![CDATA[<p><img src="https://tii.imgix.net/production/articles/18405/0d3ddba2-b980-478b-8527-753531823308.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" alt="" /></p><p>After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX’s AI model, Grok, as the default in its popular AI coding tool. Very quickly, Grok went from zero usage inside Cursor in June to dominate model usage in August with around 39%, ...</p><p><a href="https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://tii.imgix.net/production/articles/18405/0d3ddba2-b980-478b-8527-753531823308.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" medium="image" type="image/png" />
+<media:thumbnail url="https://tii.imgix.net/production/articles/18405/0d3ddba2-b980-478b-8527-753531823308.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" />
+<enclosure url="https://tii.imgix.net/production/articles/18405/0d3ddba2-b980-478b-8527-753531823308.png?fm=jpg&amp;auto=compress&amp;w=1200&amp;frame=0" type="image/png" length="0" />
+</item>
 <item>
 <title>The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/25bc22c202f3a244665e.html</link>
@@ -804,48 +846,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F18%2Fmultimedia%2F18biz-nvidia-letter-ckhg%2F18biz-nvidia-letter-ckhg-facebookJumbo.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2eef5e54d0f9770dd0da.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xhkljkuo2i</guid>
-<pubDate>Fri, 18 Dec 2026 16:55:45 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" rel="related" type="text/html" />
-<description>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" alt="" /></p><p>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</p><p><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" />
-<enclosure url="https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9c20c2f66ab5135e9523.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xgypmrye2f</guid>
-<pubDate>Fri, 18 Dec 2026 16:45:45 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant" rel="related" type="text/html" />
-<description>Bain Capital-owned Bridge Data Centres is terminating its contract with a US tenant in Malaysia as part of its efforts to comply with the Trump administration’s new chip curbs.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiYNhU1D3L13k%2Fv0%2F1200x800.jpg" alt="" /></p><p>Bain Capital-owned Bridge Data Centres is terminating its contract with a US tenant in Malaysia as part of its efforts to comply with the Trump administration’s new chip curbs.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiYNhU1D3L13k%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiYNhU1D3L13k%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiYNhU1D3L13k%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a55455bd65ae77193dd0.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xfuw7gmp23</guid>
-<pubDate>Fri, 18 Dec 2026 16:25:44 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai" rel="related" type="text/html" />
-<description>If you thought Google was done with the periodic table for model naming, think again. On Friday, Google announced Gemini Helium, which prioritizes efficiency a...</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=0,28,1456,761&amp;w=1200&amp;h=627&amp;fm=jpg&amp;q=85&amp;fit=crop" alt="" /></p><p>If you thought Google was done with the periodic table for model naming, think again. On Friday, Google announced Gemini Helium, which prioritizes efficiency a...</p><p><a href="https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=0,28,1456,761&amp;w=1200&amp;h=627&amp;fm=jpg&amp;q=85&amp;fit=crop" medium="image" type="image/png" />
-<media:thumbnail url="https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=0,28,1456,761&amp;w=1200&amp;h=627&amp;fm=jpg&amp;q=85&amp;fit=crop" />
-<enclosure url="https://cdn.sanity.io/images/0no9te5e/production/90141c73ca7fb73e93449809ed9473d2bb5a4523-1456x816.png?rect=0,28,1456,761&amp;w=1200&amp;h=627&amp;fm=jpg&amp;q=85&amp;fit=crop" type="image/png" length="0" />
 </item>
 </channel>
 </rss>
