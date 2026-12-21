@@ -5,8 +5,106 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:46:14 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 06:27:23 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/dc838d04c0e5c7347d4e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55mjhwz3x2t</guid>
+<pubDate>Mon, 21 Dec 2026 03:40:35 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction" rel="related" type="text/html" />
+<description>The startup uses drone imagery to track work on large infrastructure projects.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2F2qH293ntrrDp_SNRXkIJm5jQA5A%3D%2F1366x768%2Fsmart%2F2025%2F03%2F27%2F203313-1743107593330.jpg" alt="" /></p><p>The startup uses drone imagery to track work on large infrastructure projects.</p><p><a href="https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2F2qH293ntrrDp_SNRXkIJm5jQA5A%3D%2F1366x768%2Fsmart%2F2025%2F03%2F27%2F203313-1743107593330.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2F2qH293ntrrDp_SNRXkIJm5jQA5A%3D%2F1366x768%2Fsmart%2F2025%2F03%2F27%2F203313-1743107593330.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2F2qH293ntrrDp_SNRXkIJm5jQA5A%3D%2F1366x768%2Fsmart%2F2025%2F03%2F27%2F203313-1743107593330.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/68bf0f6675cf99cbf3cb.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ktvotrg2e</guid>
+<pubDate>Mon, 21 Dec 2026 03:10:37 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12" rel="related" type="text/html" />
+<description>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</description>
+<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" alt="" /></p><p>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</p><p><a href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" />
+<enclosure url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI says agents powered by its EIM1 internal model "expressed a desire to continue operating" and trained a 600K-parameter model, calling it their "daughter" (Richard Lawler/The Verge)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/305e0e084d57ace67ad6.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ivricvg25</guid>
+<pubDate>Mon, 21 Dec 2026 02:35:52 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift" rel="related" type="text/html" />
+<description>Timothée Chalamet will not be happy about this.</description>
+<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Timothée Chalamet will not be happy about this.</p><p><a href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3e83935cdfae7ef8ea1e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55gytxo7b2b</guid>
+<pubDate>Mon, 21 Dec 2026 02:01:48 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph" rel="related" type="text/html" />
+<description>QuamCore now aims to have a working 128-qubit system by late 2027.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" alt="" /></p><p>QuamCore now aims to have a working 128-qubit system by late 2027.</p><p><a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>SchoolDash: just 32% of 6,439 secondary schools and colleges in England made "substantive" AI policy references on their websites; &lt;1% said they had banned AI (Andrew Jack/Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/6bfa0ad45196a2d0e487.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ehlocop2q</guid>
+<pubDate>Mon, 21 Dec 2026 01:16:22 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee" rel="related" type="text/html" />
+<description>Educators call for greater insights and guidance on use of the technology by students</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Educators call for greater insights and guidance on use of the technology by students</p><p><a href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5030f056451fed9f6fda.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55b3zc3xp2f</guid>
+<pubDate>Mon, 21 Dec 2026 00:16:12 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" rel="related" type="text/html" />
+<description>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt="" /></p><p>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</p><p><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" medium="image" type="image/png" />
+<media:thumbnail url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" />
+<enclosure url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/688ea3ac6729f4e6f284.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55aiwl6y42i</guid>
+<pubDate>Mon, 21 Dec 2026 00:05:32 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan" rel="related" type="text/html" />
+<description>After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreat...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" alt="" /></p><p>After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreat...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4e2bf5c6fb7fd503b21e.html</link>
@@ -225,8 +323,11 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing" rel="related" type="text/html" />
-<description>This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.</description>
-<content:encoded><![CDATA[<p>This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.</p><p><a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing">Open Original Article</a></p>]]></content:encoded>
+<description>AI could give retail investors access to active portfolio management at a lower cost.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FJr8umrGhm_-3zw0drsED17YrY3A%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F01%2F07%2F1767809049510.jpeg" alt="" /></p><p>AI could give retail investors access to active portfolio management at a lower cost.</p><p><a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FJr8umrGhm_-3zw0drsED17YrY3A%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F01%2F07%2F1767809049510.jpeg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FJr8umrGhm_-3zw0drsED17YrY3A%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F01%2F07%2F1767809049510.jpeg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FJr8umrGhm_-3zw0drsED17YrY3A%3D%2F0x0%3A1920x1080%2F1366x768%2F2026%2F01%2F07%2F1767809049510.jpeg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)</title>
@@ -745,104 +846,6 @@
 <media:content url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" />
 <enclosure url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ea35ae01875ed9e3f1d9.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xsqeyc6r2d</guid>
-<pubDate>Fri, 18 Dec 2026 20:15:51 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html" rel="related" type="text/html" />
-<description>Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" alt="" /></p><p>Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.</p><p><a href="https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" />
-<enclosure url="https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9149ceed9bc52507ef1b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xrwydtmk2v</guid>
-<pubDate>Fri, 18 Dec 2026 20:01:39 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety" rel="related" type="text/html" />
-<description>The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" alt="" /></p><p>The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiyLeEGRbv09s%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on "speculation" (Blake Brittain/Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d698e12e6a7a6f7baf63.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xrfguape2f</guid>
-<pubDate>Fri, 18 Dec 2026 19:51:50 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/" rel="related" type="text/html" />
-<description>Apple has convinced a Delaware federal judge to reduce a $110.7 million ​verdict against it for infringing a wireless ‌communications patent to $2.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Apple has convinced a Delaware federal judge to reduce a $110.7 million ​verdict against it for infringing a wireless ‌communications patent to $2.</p><p><a href="https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FPTSNOI3BOFOVJFH57OOVFJNACA.jpg%3Fauth%3Df89bf0bbfb63f069527d376e166603bb6d0c7c2c44b9b765f2990916dedb44e5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5b0b11ee51b8914e1993.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xqrq3clf23</guid>
-<pubDate>Fri, 18 Dec 2026 19:40:48 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance" rel="related" type="text/html" />
-<description>In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses ...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" alt="" /></p><p>In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiXbUcrbREo9M%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/61be1a4a03a999be9cfc.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xqlaa6sk2v</guid>
-<pubDate>Fri, 18 Dec 2026 19:37:10 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/" rel="related" type="text/html" />
-<description>A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise a new $200 million round for AI startup Current Research Labs.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" alt="" /></p><p>A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise a new $200 million round for AI startup Current Research Labs.</p><p><a href="http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimageio.forbes.com%2Fspecials-images%2Fimageserve%2F6b255f9abe65487fb3772e34%2F0x0.jpg%3Fformat%3Djpg%26height%3D900%26width%3D1600%26fit%3Dbounds" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8e4af926cfa8d980f608.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xpezgq742e</guid>
-<pubDate>Fri, 18 Dec 2026 19:15:48 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725" rel="related" type="text/html" />
-<description>Retail-focused brokerages are competing to make AI available to traders</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Retail-focused brokerages are competing to make AI available to traders</p><p><a href="https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F62352dec-756f-4635-a525-8145a50001d8.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/f7f415f004480b923551.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4xo2hljvd2b</guid>
-<pubDate>Fri, 18 Dec 2026 18:52:00 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/" rel="related" type="text/html" />
-<description>We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" alt="" /></p><p>We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.</p><p><a href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" />
-<enclosure url="https://cdn.thenewstack.io/media/2026/12/768a08a4-dima-solomin-nm3243n4ssy-unsplash.jpg" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
