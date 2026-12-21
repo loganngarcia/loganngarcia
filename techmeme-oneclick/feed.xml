@@ -5,8 +5,70 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 23:50:58 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 03:52:16 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)</title>
+<link>https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55mjhwz3x2t</guid>
+<pubDate>Mon, 21 Dec 2026 03:40:35 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider)</title>
+<link>https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ktvotrg2e</guid>
+<pubDate>Mon, 21 Dec 2026 03:10:37 +0000</pubDate>
+<description>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</description>
+<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" alt="" /></p><p>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</p>]]></content:encoded>
+<media:content url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" medium="image" />
+<media:thumbnail url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" />
+</item>
+<item>
+<title>OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; (Richard Lawler/The Verge)</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ivricvg25</guid>
+<pubDate>Mon, 21 Dec 2026 02:35:52 +0000</pubDate>
+<description>Timothée Chalamet will not be happy about this.</description>
+<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Timothée Chalamet will not be happy about this.</p>]]></content:encoded>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
+<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
+</item>
+<item>
+<title>Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)</title>
+<link>https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55gytxo7b2b</guid>
+<pubDate>Mon, 21 Dec 2026 02:01:48 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>SchoolDash: just 32% of 6,439 secondary schools and colleges in England made &quot;substantive&quot; AI policy references on their websites; &lt;1% said they had banned AI (Andrew Jack/Financial Times)</title>
+<link>https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ehlocop2q</guid>
+<pubDate>Mon, 21 Dec 2026 01:16:22 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)</title>
+<link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55b3zc3xp2f</guid>
+<pubDate>Mon, 21 Dec 2026 00:16:12 +0000</pubDate>
+<description>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt="" /></p><p>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</p>]]></content:encoded>
+<media:content url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" medium="image" />
+<media:thumbnail url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" />
+</item>
+<item>
+<title>Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom&#x27;s sustainability (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55aiwl6y42i</guid>
+<pubDate>Mon, 21 Dec 2026 00:05:32 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
 <item>
 <title>How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&#x27; favorite AI tool before he could take it down (Wall Street Journal)</title>
 <link>https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc</link>
@@ -838,70 +900,6 @@
 <pubDate>Thu, 17 Dec 2026 22:31:08 +0000</pubDate>
 <description>From www.reuters.com</description>
 <content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Howard Lutnick says he expects a rule within weeks requiring chipmakers to add &quot;location verification software&quot; to chips and &quot;shut down&quot; chips that reach China (Reuters)</title>
-<link>https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vigw5iub2q</guid>
-<pubDate>Thu, 17 Dec 2026 22:06:16 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The NY City Council approves the Delivery Protection Act, which regulates how Amazon hires delivery workers; most changes take effect 360 days after enactment (Brent D. Griffiths/Business Insider)</title>
-<link>https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vhusj34y2i</guid>
-<pubDate>Thu, 17 Dec 2026 21:56:09 +0000</pubDate>
-<description>Amazon tried to stop a New York City bill to regulate third-party delivery workers. Now it&#x27;s awaiting Mayor Zohran Mamdan&#x27;s signature.</description>
-<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b21ade4633baedd74251704?width=1200&amp;format=jpeg" alt="" /></p><p>Amazon tried to stop a New York City bill to regulate third-party delivery workers. Now it&#x27;s awaiting Mayor Zohran Mamdan&#x27;s signature.</p>]]></content:encoded>
-<media:content url="https://i.insider.com/6b21ade4633baedd74251704?width=1200&amp;format=jpeg" medium="image" />
-<media:thumbnail url="https://i.insider.com/6b21ade4633baedd74251704?width=1200&amp;format=jpeg" />
-</item>
-<item>
-<title>Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., net income up 801% YoY to $47.2B, and projects Q2 revenue above estimates (Katie Tarasov/CNBC)</title>
-<link>https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vgrc4i4b2v</guid>
-<pubDate>Thu, 17 Dec 2026 21:36:17 +0000</pubDate>
-<description>Micron is in the midst of a growth surge due to AI demand and price hikes for memory.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&amp;w=1920&amp;h=1080" alt="" /></p><p>Micron is in the midst of a growth surge due to AI demand and price hikes for memory.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)</title>
-<link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vfwekxgj2s</guid>
-<pubDate>Thu, 17 Dec 2026 21:21:13 +0000</pubDate>
-<description>From www.perplexity.ai</description>
-<content:encoded><![CDATA[<p>From www.perplexity.ai</p>]]></content:encoded>
-</item>
-<item>
-<title>Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech)</title>
-<link>https://www.calcalistech.com/ctechnews/article/t29mbzsst</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vdxoff7j2i</guid>
-<pubDate>Thu, 17 Dec 2026 20:46:10 +0000</pubDate>
-<description>The Israeli-founded HR giant will negotiate employee departures and cover legal costs for companies using its employer-of-record platform. But its promise of a fair exit sits uneasily alongside a business model designed to make dismissals more predictable and less expensive for employers.</description>
-<content:encoded><![CDATA[<p><img src="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" alt="" /></p><p>The Israeli-founded HR giant will negotiate employee departures and cover legal costs for companies using its employer-of-record platform. But its promise of a fair exit sits uneasily alongside a business model designed to make dismissals more predictable and less expensive for employers.</p>]]></content:encoded>
-<media:content url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" medium="image" />
-<media:thumbnail url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/02/04/r1FSV5yYkl/r1FSV5yYkl_0_0_944_532_0_large.jpg" />
-</item>
-<item>
-<title>AT&amp;T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach (Elias Schisgall/Wall Street Journal)</title>
-<link>https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vckz7iqk25</guid>
-<pubDate>Thu, 17 Dec 2026 20:21:11 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people&#x27;s lips from video footage, and more (Robert Hart/The Verge)</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n4vbjro7eu2i</guid>
-<pubDate>Thu, 17 Dec 2026 20:02:36 +0000</pubDate>
-<description>Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
 </item>
 </channel>
 </rss>
