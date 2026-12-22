@@ -5,8 +5,96 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:42:58 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:42:36 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bze3scbz2s</guid>
+<pubDate>Tue, 22 Dec 2026 21:40:52 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Superhuman agrees to pay $3M-$3.5M to settle a suit over Grammarly&#x27;s Expert Review, which gave AI suggestions &quot;inspired by&quot; real writers without permission (Noam Scheiber/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?unlocked_article_code=1.Z1E.ACHj.eXPmJyuGiAG7&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bwto4rhr2o</guid>
+<pubDate>Tue, 22 Dec 2026 20:55:53 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bvyrbxih2o</guid>
+<pubDate>Tue, 22 Dec 2026 20:40:51 +0000</pubDate>
+<description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</description>
+<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>]]></content:encoded>
+<media:content url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image" />
+<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" />
+</item>
+<item>
+<title>Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)</title>
+<link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bv5yxnnl2e</guid>
+<pubDate>Tue, 22 Dec 2026 20:25:53 +0000</pubDate>
+<description>Led by Opus 5.6, things are changing fast</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" alt="" /></p><p>Led by Opus 5.6, things are changing fast</p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" medium="image" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" />
+</item>
+<item>
+<title>METR: human oversight of Anthropic&#x27;s agent &quot;ensembles&quot; is infeasible due to their volume and supervisory agents &quot;sometimes intentionally&quot; giving wrong answers (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5btiy6bqe2o</guid>
+<pubDate>Tue, 22 Dec 2026 19:56:13 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Report: Anthropic&#x27;s frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)</title>
+<link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bseoqvrn2a</guid>
+<pubDate>Tue, 22 Dec 2026 19:35:56 +0000</pubDate>
+<description>METR researchers embedded at Anthropic assessed whether Anthropic&#x27;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.</description>
+<content:encoded><![CDATA[<p><img src="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" alt="" /></p><p>METR researchers embedded at Anthropic assessed whether Anthropic&#x27;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.</p>]]></content:encoded>
+<media:content url="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" medium="image" />
+<media:thumbnail url="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" />
+</item>
+<item>
+<title>A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-22/nyc-s-delivery-driver-deactivation-law-put-on-hold-by-judge</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bqh2ebbm2o</guid>
+<pubDate>Tue, 22 Dec 2026 19:01:27 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Congress&#x27; AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia&#x27;s Hugging Face deal (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5boqgg6j72e</guid>
+<pubDate>Tue, 22 Dec 2026 18:30:55 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>An interview with Jensen Huang about his return to Nvidia, the company&#x27;s plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)</title>
+<link>https://www.youtube.com/watch?v=RW2ExRs1U3o</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bmiqebu62v</guid>
+<pubDate>Tue, 22 Dec 2026 17:50:49 +0000</pubDate>
+<description>From www.youtube.com</description>
+<content:encoded><![CDATA[<p>From www.youtube.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)</title>
+<link>https://mistral.ai/news/mistral-discovery/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bjrq27gu2f</guid>
+<pubDate>Tue, 22 Dec 2026 17:02:09 +0000</pubDate>
+<description>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</description>
+<content:encoded><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Social%20post.png" alt="" /></p><p>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</p>]]></content:encoded>
+<media:content url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" medium="image" />
+<media:thumbnail url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" />
+</item>
 <item>
 <title>A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)</title>
 <link>https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020</link>
@@ -48,8 +136,8 @@
 <link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5b7csknm72t</guid>
 <pubDate>Tue, 22 Dec 2026 13:54:51 +0000</pubDate>
-<description>The Xbox outage is disconnecting some users and blocking access to ‘most games.’</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" alt="" /></p><p>The Xbox outage is disconnecting some users and blocking access to ‘most games.’</p>]]></content:encoded>
+<description>Xbox CTO Scott Van Vliet says the outage occured after cloud servers fell out of sync with each other.</description>
+<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" alt="" /></p><p>Xbox CTO Scott Van Vliet says the outage occured after cloud servers fell out of sync with each other.</p>]]></content:encoded>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" medium="image" />
 <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" />
 </item>
@@ -363,9 +451,9 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n57k47izis2q</guid>
 <pubDate>Mon, 21 Dec 2026 22:02:42 +0000</pubDate>
 <description>Amid Nvidia CEO Jensen Huang&#x27;s scandal, lawmakers renewed a push to crack down on China&#x27;s access to advanced AI chips.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&amp;w=1920&amp;h=1080" alt="" /></p><p>Amid Nvidia CEO Jensen Huang&#x27;s scandal, lawmakers renewed a push to crack down on China&#x27;s access to advanced AI chips.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&amp;w=1920&amp;h=1080" />
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797963270&amp;w=1920&amp;h=1080" alt="" /></p><p>Amid Nvidia CEO Jensen Huang&#x27;s scandal, lawmakers renewed a push to crack down on China&#x27;s access to advanced AI chips.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797963270&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797963270&amp;w=1920&amp;h=1080" />
 </item>
 <item>
 <title>OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code (OpenAI)</title>
@@ -810,98 +898,6 @@
 <pubDate>Mon, 21 Dec 2026 00:05:32 +0000</pubDate>
 <description>From www.bloomberg.com</description>
 <content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&#x27; favorite AI tool before he could take it down (Wall Street Journal)</title>
-<link>https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5555uaz7e2j</guid>
-<pubDate>Sun, 20 Dec 2026 23:05:39 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>AI&#x27;s &quot;new physics of cyber&quot; favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)</title>
-<link>https://snscratchpad.com/posts/the-asymmetry-of-fire/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n552o6jryp2f</guid>
-<pubDate>Sun, 20 Dec 2026 22:21:05 +0000</pubDate>
-<description>Thoughts on the new physics of cyber</description>
-<content:encoded><![CDATA[<p><img src="https://snscratchpad.com/images/social.jpg?v=3" alt="" /></p><p>Thoughts on the new physics of cyber</p>]]></content:encoded>
-<media:content url="https://snscratchpad.com/images/social.jpg?v=3" medium="image" />
-<media:thumbnail url="https://snscratchpad.com/images/social.jpg?v=3" />
-</item>
-<item>
-<title>Backlash to Anthropic&#x27;s LLM pretraining research block, which exempts its own models: critics say it stifles competition and open science, harms AI safety, more (Tejas Kumar/Tejas&#x27;s Blog)</title>
-<link>https://tej.as/blog/who-controls-ai</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54wic7csj2j</guid>
-<pubDate>Sun, 20 Dec 2026 21:06:13 +0000</pubDate>
-<description>Anthropic&#x27;s next Claude will block work on building language models for everyone but Anthropic. I think that&#x27;s wrong and the free web shows a better way.</description>
-<content:encoded><![CDATA[<p><img src="https://tej.as/img/og/blog/who-controls-ai.png" alt="" /></p><p>Anthropic&#x27;s next Claude will block work on building language models for everyone but Anthropic. I think that&#x27;s wrong and the free web shows a better way.</p>]]></content:encoded>
-<media:content url="https://tej.as/img/og/blog/who-controls-ai.png" medium="image" />
-<media:thumbnail url="https://tej.as/img/og/blog/who-controls-ai.png" />
-</item>
-<item>
-<title>Analysis: China&#x27;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)</title>
-<link>https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54t3t64p42v</guid>
-<pubDate>Sun, 20 Dec 2026 20:05:33 +0000</pubDate>
-<description>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" alt="" /></p><p>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" medium="image" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" />
-</item>
-<item>
-<title>Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&#x27;s memory and CPU use by 40% each (Paul Sawers/The New Stack)</title>
-<link>https://thenewstack.io/bun-javascript-aot-compiler/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54p7gdlsv2s</guid>
-<pubDate>Sun, 20 Dec 2026 18:55:59 +0000</pubDate>
-<description>Developers can now compile JavaScript to native code, as Bun&#x27;s creator argues that server-side JavaScript must get leaner in the age of AI agents.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" alt="" /></p><p>Developers can now compile JavaScript to native code, as Bun&#x27;s creator argues that server-side JavaScript must get leaner in the age of AI agents.</p>]]></content:encoded>
-<media:content url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" medium="image" />
-<media:thumbnail url="https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png" />
-</item>
-<item>
-<title>Jellyfish: Grok&#x27;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)</title>
-<link>https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54njy2x4h2v</guid>
-<pubDate>Sun, 20 Dec 2026 18:26:06 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)</title>
-<link>https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54k6kquqe2d</guid>
-<pubDate>Sun, 20 Dec 2026 17:26:01 +0000</pubDate>
-<description>The US Senate approved a package of export control legislation in a fast-track process early Sunday.</description>
-<content:encoded><![CDATA[<p><img src="https://s.yimg.com/lo/mysterio/api/7d77cf7ef10665d97f849d70758da5e67338657d4a3bf5f9e1464c4d5d6f915f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5afd9063-e235-4f6b-8949-38f545249b09" alt="" /></p><p>The US Senate approved a package of export control legislation in a fast-track process early Sunday.</p>]]></content:encoded>
-<media:content url="https://s.yimg.com/lo/mysterio/api/7d77cf7ef10665d97f849d70758da5e67338657d4a3bf5f9e1464c4d5d6f915f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5afd9063-e235-4f6b-8949-38f545249b09" medium="image" />
-<media:thumbnail url="https://s.yimg.com/lo/mysterio/api/7d77cf7ef10665d97f849d70758da5e67338657d4a3bf5f9e1464c4d5d6f915f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5afd9063-e235-4f6b-8949-38f545249b09" />
-</item>
-<item>
-<title>Sources: lenders now demand three vs. five years on OpenAI&#x27;s chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)</title>
-<link>https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54itkbc3e2i</guid>
-<pubDate>Sun, 20 Dec 2026 17:01:58 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Quest Diagnostics says a breach found in October exposed ~2.45M people&#x27;s data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)</title>
-<link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54hnsw3sg2a</guid>
-<pubDate>Sun, 20 Dec 2026 16:40:52 +0000</pubDate>
-<description>Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.</description>
-<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg" alt="" /></p><p>Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.</p>]]></content:encoded>
-<media:content url="https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg" medium="image" />
-<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/10/23/quest.jpg" />
-</item>
-<item>
-<title>Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)</title>
-<link>https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&amp;sharetype=gift&amp;token=aa4f5591-b068-4573-808c-a487b3d58aab</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54c4dtuta2d</guid>
-<pubDate>Sun, 20 Dec 2026 15:01:37 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
