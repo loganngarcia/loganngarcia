@@ -5,8 +5,204 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 03:40:27 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:48:39 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>The Year in Humanoids: What Happened in Humanoid Robotics and Physical AI in 2026</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/f44917f2cd266f051227.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/humanoid-robotics-physical-ai-2026-year-in-review</guid>
+<pubDate>Tue, 22 Dec 2026 10:16:56 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review" rel="related" type="text/html" />
+<description>Production lines, two listings, more than $11 billion in closed rounds, frontier AI labs moving into robotics and new barriers between the US and China: the twelve stories that defined humanoid robotics in 2026, with the year's numbers and records, a month-by-month timeline and where each major company ends the year.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/yir-2026-collage-og-rUJ7sMnKINKWexq7xkA9vYIkt8RgIq.webp" alt="" /></p><p>Production lines, two listings, more than $11 billion in closed rounds, frontier AI labs moving into robotics and new barriers between the US and China: the twelve stories that defined humanoid robotics in 2026, with the year's numbers and records, a month-by-month timeline and where each major company ends the year.</p><p><a href="https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/yir-2026-collage-og-rUJ7sMnKINKWexq7xkA9vYIkt8RgIq.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/yir-2026-collage-og-rUJ7sMnKINKWexq7xkA9vYIkt8RgIq.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/yir-2026-collage-og-rUJ7sMnKINKWexq7xkA9vYIkt8RgIq.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement (Anthropic)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/02568edd5c6a3ae306ce.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ap4ulpcg2t</guid>
+<pubDate>Tue, 22 Dec 2026 09:05:12 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.anthropic.com/news/piloting-a-speed-limit" rel="related" type="text/html" />
+<description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+<content:encoded><![CDATA[<p><img src="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" alt="" /></p><p>What we learned from holding a new frontier model back from capabilities research for 14 days.</p><p><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" />
+<enclosure url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Accel Leads $6M Seed in Aktoria, a Teleoperation Data Startup Adding Five Humanoid Platforms</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bc6a02b00c2dab70547a.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/aktoria-robotics-6m-seed-accel-teleoperation-intervention-data</guid>
+<pubDate>Tue, 22 Dec 2026 08:34:12 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/aktoria-robotics-6m-seed-accel-teleoperation-intervention-data" rel="related" type="text/html" />
+<description>Aktoria Robotics runs robots remotely in working facilities and records every session, including the moments operators take over after a failure. It now operates wheeled dual-arm robots and plans to add Galaxea, Unitree, Astribot and Dexmate platforms from January.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/aktoria-robotics-founders-gBEl4Xf6RVvT5h3KGOWeDAtp52Ik6q.webp" alt="" /></p><p>Aktoria Robotics runs robots remotely in working facilities and records every session, including the moments operators take over after a failure. It now operates wheeled dual-arm robots and plans to add Galaxea, Unitree, Astribot and Dexmate platforms from January.</p><p><a href="https://www.humanoidsdaily.com/news/aktoria-robotics-6m-seed-accel-teleoperation-intervention-data">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/aktoria-robotics-founders-gBEl4Xf6RVvT5h3KGOWeDAtp52Ik6q.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/aktoria-robotics-founders-gBEl4Xf6RVvT5h3KGOWeDAtp52Ik6q.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/aktoria-robotics-founders-gBEl4Xf6RVvT5h3KGOWeDAtp52Ik6q.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>OpenAI Opens Voyager Program With GPT-Ada, Which It Says Handles Robot Tasks It Never Saw in Training</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c63b1031794214801524.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/openai-voyager-gpt-ada-robotics</guid>
+<pubDate>Tue, 22 Dec 2026 08:14:52 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/openai-voyager-gpt-ada-robotics" rel="related" type="text/html" />
+<description>OpenAI's first Voyager model beat its earlier models on 50 internal robot tasks, in the lab and in simulation, and learned a Tchaikovsky piece on a real robot in under 20 minutes. Access is limited to a few partners.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/openai-voyager-gpt-ada-robot-vase-demo-VqekGw1iAw9oaXWSCZgCfMSP1nsfUX.webp" alt="" /></p><p>OpenAI's first Voyager model beat its earlier models on 50 internal robot tasks, in the lab and in simulation, and learned a Tchaikovsky piece on a real robot in under 20 minutes. Access is limited to a few partners.</p><p><a href="https://www.humanoidsdaily.com/news/openai-voyager-gpt-ada-robotics">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/openai-voyager-gpt-ada-robot-vase-demo-VqekGw1iAw9oaXWSCZgCfMSP1nsfUX.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/openai-voyager-gpt-ada-robot-vase-demo-VqekGw1iAw9oaXWSCZgCfMSP1nsfUX.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/openai-voyager-gpt-ada-robot-vase-demo-VqekGw1iAw9oaXWSCZgCfMSP1nsfUX.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong (New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2f8f0ab469ee6ab648db.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ajuva6cp2j</guid>
+<pubDate>Tue, 22 Dec 2026 07:31:16 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1" rel="related" type="text/html" />
+<description>Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F21%2Fmultimedia%2F21biz-ai-jobs-03-thfm%2F21biz-ai-jobs-03-thfm-facebookJumbo.jpg%3Fgift%3D1" alt="" /></p><p>Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.</p><p><a href="https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F21%2Fmultimedia%2F21biz-ai-jobs-03-thfm%2F21biz-ai-jobs-03-thfm-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F21%2Fmultimedia%2F21biz-ai-jobs-03-thfm%2F21biz-ai-jobs-03-thfm-facebookJumbo.jpg%3Fgift%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F21%2Fmultimedia%2F21biz-ai-jobs-03-thfm%2F21biz-ai-jobs-03-thfm-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Analysis: UK financial firms reported 241 material cyber incidents in the first 11 months of 2026, including a record 89 in November, as AI-powered attacks rose (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/706587da3d944f0accc8.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aiinneua25</guid>
+<pubDate>Tue, 22 Dec 2026 07:06:32 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769" rel="related" type="text/html" />
+<description>Material incidents post record high in November at more than five times the monthly average</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F10aabb13-6c46-4f27-90c6-b3a26614edff.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Material incidents post record high in November at more than five times the monthly average</p><p><a href="https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F10aabb13-6c46-4f27-90c6-b3a26614edff.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F10aabb13-6c46-4f27-90c6-b3a26614edff.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F10aabb13-6c46-4f27-90c6-b3a26614edff.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>LG's Robot AI Model Is the First Certified Under UL 3115, Based on a CLOiD Factory Pilot</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/dcbe8585fe85559d2cf4.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/lg-ul-3115-certification-cloid-vla-model</guid>
+<pubDate>Tue, 22 Dec 2026 07:02:40 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/lg-ul-3115-certification-cloid-vla-model" rel="related" type="text/html" />
+<description>UL Solutions certified the GR00T-based VLA model behind LG's CLOiD robots under UL 3115, using evidence from a factory pilot in Tennessee. The certificate covers the software, not the robot.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ul-3115-certificate-handover-c2c3WmTjy0O7er1xlKd84BrgTFkjjs.webp" alt="" /></p><p>UL Solutions certified the GR00T-based VLA model behind LG's CLOiD robots under UL 3115, using evidence from a factory pilot in Tennessee. The certificate covers the software, not the robot.</p><p><a href="https://www.humanoidsdaily.com/news/lg-ul-3115-certification-cloid-vla-model">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ul-3115-certificate-handover-c2c3WmTjy0O7er1xlKd84BrgTFkjjs.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ul-3115-certificate-handover-c2c3WmTjy0O7er1xlKd84BrgTFkjjs.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lg-ul-3115-certificate-handover-c2c3WmTjy0O7er1xlKd84BrgTFkjjs.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Sources: China's state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls (Cheng Leng/Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/05da491ce6b91d1efa70.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5agsxbjfo23</guid>
+<pubDate>Tue, 22 Dec 2026 06:36:30 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2" rel="related" type="text/html" />
+<description>CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F00a71f6c-08e2-4a8e-942a-6d43f2ccc51c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation</p><p><a href="https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F00a71f6c-08e2-4a8e-942a-6d43f2ccc51c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F00a71f6c-08e2-4a8e-942a-6d43f2ccc51c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F00a71f6c-08e2-4a8e-942a-6d43f2ccc51c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work (@artificialanlys)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/247a872f0ab16427e571.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5afxzehxk2d</guid>
+<pubDate>Tue, 22 Dec 2026 06:21:26 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://x.com/artificialanlys/status/2135204301094150176" rel="related" type="text/html" />
+<description>Kimi K3.2 Flash matches Kimi K3.1 Pro’s score of 43 on the Artificial Analysis Intelligence Index @Kimi_Moonshot ’s Kimi K3.2 Flash is similar in Intelligence level as MiniMax-M4 (max, 43) and 5 points ahead of DeepSeek V4.1 Flash 1214 (max, 38). Key results: ➤ Strong on agentic knowledge work: 1,747 Elo on AA-Briefcase, approximately level with GPT-6.3 Astra (1,750) ➤ Gains in physics and coding over Kimi K3.1 Pro…</description>
+<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/media/HaHExFSbEAE2z5l.png" alt="" /></p><p>Kimi K3.2 Flash matches Kimi K3.1 Pro’s score of 43 on the Artificial Analysis Intelligence Index @Kimi_Moonshot ’s Kimi K3.2 Flash is similar in Intelligence level as MiniMax-M4 (max, 43) and 5 points ahead of DeepSeek V4.1 Flash 1214 (max, 38). Key results: ➤ Strong on agentic knowledge work: 1,747 Elo on AA-Briefcase, approximately level with GPT-6.3 Astra (1,750) ➤ Gains in physics and coding over Kimi K3.1 Pro…</p><p><a href="https://x.com/artificialanlys/status/2135204301094150176">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://pbs.twimg.com/media/HaHExFSbEAE2z5l.png" medium="image" type="image/png" />
+<media:thumbnail url="https://pbs.twimg.com/media/HaHExFSbEAE2z5l.png" />
+<enclosure url="https://pbs.twimg.com/media/HaHExFSbEAE2z5l.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/843d3a4bb266bdc2cdc1.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aelvpis72d</guid>
+<pubDate>Tue, 22 Dec 2026 05:56:46 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models" rel="related" type="text/html" />
+<description>For CTOs, CISOs, and heads of AI engineering, Reflection’s announcement is not a one-size-fits-all upgrade—it is a menu of three distinct adoption tiers, each carrying different infrastructure and talent requirements.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F3juoMN7JpnnEdbRpGOkLnS%2F9f0449d88b72f80aa1ebadcd1e77f9d8%2FCode-Lit_Manhattan_in_a_Rain_Puddle.png%3Fw%3D800%26q%3D75" alt="" /></p><p>For CTOs, CISOs, and heads of AI engineering, Reflection’s announcement is not a one-size-fits-all upgrade—it is a menu of three distinct adoption tiers, each carrying different infrastructure and talent requirements.</p><p><a href="https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F3juoMN7JpnnEdbRpGOkLnS%2F9f0449d88b72f80aa1ebadcd1e77f9d8%2FCode-Lit_Manhattan_in_a_Rain_Puddle.png%3Fw%3D800%26q%3D75" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F3juoMN7JpnnEdbRpGOkLnS%2F9f0449d88b72f80aa1ebadcd1e77f9d8%2FCode-Lit_Manhattan_in_a_Rain_Puddle.png%3Fw%3D800%26q%3D75" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ctfassets.net%2Fjdtwqhzvc2n1%2F3juoMN7JpnnEdbRpGOkLnS%2F9f0449d88b72f80aa1ebadcd1e77f9d8%2FCode-Lit_Manhattan_in_a_Rain_Puddle.png%3Fw%3D800%26q%3D75" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4c99c593368ae3b39160.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5adyxzfyi2b</guid>
+<pubDate>Tue, 22 Dec 2026 05:46:11 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?accessToken=zwAAAaM1Hb2QkdOuZp5L77BOdNOwxYZgrkeWtwE.MEUCIQD17_tgRw_YYKHD27bd8rEnk3jcDmUVZV075H5ShTs9VgIgGBA8J9uZFTs-Kz2M5C-RJ_E0VRTdIdlgNp73vkniRRY&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902" rel="related" type="text/html" />
+<description>Company believes systems will be able to build and upgrade themselves without human input within the next six months</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff290b882-b8f3-44bf-ab67-de8b2354f943.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Company believes systems will be able to build and upgrade themselves without human input within the next six months</p><p><a href="https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?accessToken=zwAAAaM1Hb2QkdOuZp5L77BOdNOwxYZgrkeWtwE.MEUCIQD17_tgRw_YYKHD27bd8rEnk3jcDmUVZV075H5ShTs9VgIgGBA8J9uZFTs-Kz2M5C-RJ_E0VRTdIdlgNp73vkniRRY&amp;segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff290b882-b8f3-44bf-ab67-de8b2354f943.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff290b882-b8f3-44bf-ab67-de8b2354f943.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Ff290b882-b8f3-44bf-ab67-de8b2354f943.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b8da3f18164b730c436e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5a6aiq65o2j</guid>
+<pubDate>Tue, 22 Dec 2026 04:03:00 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2" rel="related" type="text/html" />
+<description>China’s Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency at a time that Washington is trying to slow down China’s technology development with new curbs.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fids54xcP0Dig%2Fv1%2F1200x800.jpg" alt="" /></p><p>China’s Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency at a time that Washington is trying to slow down China’s technology development with new curbs.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fids54xcP0Dig%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fids54xcP0Dig%2Fv1%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Fids54xcP0Dig%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b6c86eaf99e8e39919ac.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5a46qqnvs2d</guid>
+<pubDate>Tue, 22 Dec 2026 03:26:14 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/" rel="related" type="text/html" />
+<description>The US Federal Trade Commission sued Roblox and its CEO for allegedly deceiving parents about the safety of its ​video game platform on Monday, adding to mounting legal woes for the ‌company over conc...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FB53WVBHVIRKUDJCONBFM3HWQSQ.jpg%3Fauth%3D5debceb9cd2748b17258301622991775e4200b2c9d15903cc3481fd19e0e35bd%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The US Federal Trade Commission sued Roblox and its CEO for allegedly deceiving parents about the safety of its ​video game platform on Monday, adding to mounting legal woes for the ‌company over conc...</p><p><a href="https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FB53WVBHVIRKUDJCONBFM3HWQSQ.jpg%3Fauth%3D5debceb9cd2748b17258301622991775e4200b2c9d15903cc3481fd19e0e35bd%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FB53WVBHVIRKUDJCONBFM3HWQSQ.jpg%3Fauth%3D5debceb9cd2748b17258301622991775e4200b2c9d15903cc3481fd19e0e35bd%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FB53WVBHVIRKUDJCONBFM3HWQSQ.jpg%3Fauth%3D5debceb9cd2748b17258301622991775e4200b2c9d15903cc3481fd19e0e35bd%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2ddbd47fd314feabc1da.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5a3egu2232b</guid>
+<pubDate>Tue, 22 Dec 2026 03:11:32 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bbc.com/news/articles/c6y88941pj2vo" rel="related" type="text/html" />
+<description>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</description>
+<content:encoded><![CDATA[<p><img src="https://ichef.bbci.co.uk/news/1024/branded_news/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg" alt="" /></p><p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</p><p><a href="https://www.bbc.com/news/articles/c6y88941pj2vo">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg" />
+<enclosure url="https://ichef.bbci.co.uk/news/1024/branded_news/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d36934e7298af6967109.html</link>
@@ -197,8 +393,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/" rel="related" type="text/html" />
-<description>Anthropic unveiled new safeguards on Monday to curb unauthorized actions ‌by its AI models and said it successfully tested a way to slow AI self-improvement, as the company steps up efforts to keep in...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FWYMBIGO3RVK73KBFGBVPCUUPCU.jpg%3Fauth%3De67744c3683d84922dca2d580c69638ea78b8f0d63ce1cf30afcc3efecb21466%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Anthropic unveiled new safeguards on Monday to curb unauthorized actions ‌by its AI models and said it successfully tested a way to slow AI self-improvement, as the company steps up efforts to keep in...</p><p><a href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/">Open Original Article</a></p>]]></content:encoded>
+<description>Anthropic unveiled ​new safeguards on Monday to curb unauthorized actions by its AI models and said it successfully tested a way to slow ‌AI self-improvement, as the company steps up efforts to keep i...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FWYMBIGO3RVK73KBFGBVPCUUPCU.jpg%3Fauth%3De67744c3683d84922dca2d580c69638ea78b8f0d63ce1cf30afcc3efecb21466%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Anthropic unveiled ​new safeguards on Monday to curb unauthorized actions by its AI models and said it successfully tested a way to slow ‌AI self-improvement, as the company steps up efforts to keep i...</p><p><a href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FWYMBIGO3RVK73KBFGBVPCUUPCU.jpg%3Fauth%3De67744c3683d84922dca2d580c69638ea78b8f0d63ce1cf30afcc3efecb21466%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FWYMBIGO3RVK73KBFGBVPCUUPCU.jpg%3Fauth%3De67744c3683d84922dca2d580c69638ea78b8f0d63ce1cf30afcc3efecb21466%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FWYMBIGO3RVK73KBFGBVPCUUPCU.jpg%3Fauth%3De67744c3683d84922dca2d580c69638ea78b8f0d63ce1cf30afcc3efecb21466%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
@@ -601,10 +797,10 @@
 <category>Techmeme</category>
 <atom:link href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/" rel="related" type="text/html" />
 <description>With €25 million in fresh funding, QphoX aims to accelerate the development of commercially viable distributed quantum networks through its optical interconnect and control technologies.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.tech.eu%2Fuploads%2F2026%2F12%2Fqphox-featured-522.png" alt="" /></p><p>With €25 million in fresh funding, QphoX aims to accelerate the development of commercially viable distributed quantum networks through its optical interconnect and control technologies.</p><p><a href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.tech.eu%2Fuploads%2F2026%2F12%2Fqphox-featured-522.png" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.tech.eu%2Fuploads%2F2026%2F12%2Fqphox-featured-522.png" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fcdn.tech.eu%2Fuploads%2F2026%2F12%2Fqphox-featured-522.png" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cdn.tech.eu/uploads/2026/12/qphox-featured-522.png" alt="" /></p><p>With €25 million in fresh funding, QphoX aims to accelerate the development of commercially viable distributed quantum networks through its optical interconnect and control technologies.</p><p><a href="https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.tech.eu/uploads/2026/12/qphox-featured-522.png" medium="image" type="image/png" />
+<media:thumbnail url="https://cdn.tech.eu/uploads/2026/12/qphox-featured-522.png" />
+<enclosure url="https://cdn.tech.eu/uploads/2026/12/qphox-featured-522.png" type="image/png" length="0" />
 </item>
 <item>
 <title>A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes)</title>
@@ -747,132 +943,6 @@
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2F2qH293ntrrDp_SNRXkIJm5jQA5A%3D%2F1366x768%2Fsmart%2F2025%2F03%2F27%2F203313-1743107593330.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
-<title>Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/68bf0f6675cf99cbf3cb.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ktvotrg2e</guid>
-<pubDate>Mon, 21 Dec 2026 03:10:37 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12" rel="related" type="text/html" />
-<description>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</description>
-<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" alt="" /></p><p>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</p><p><a href="https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" />
-<enclosure url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>OpenAI says agents powered by its EIM1 internal model "expressed a desire to continue operating" and trained a 600K-parameter model, calling it their "daughter" (Richard Lawler/The Verge)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/305e0e084d57ace67ad6.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ivricvg25</guid>
-<pubDate>Mon, 21 Dec 2026 02:35:52 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift" rel="related" type="text/html" />
-<description>Timothée Chalamet will not be happy about this.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Timothée Chalamet will not be happy about this.</p><p><a href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3e83935cdfae7ef8ea1e.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55gytxo7b2b</guid>
-<pubDate>Mon, 21 Dec 2026 02:01:48 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph" rel="related" type="text/html" />
-<description>QuamCore now aims to have a working 128-qubit system by late 2027.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" alt="" /></p><p>QuamCore now aims to have a working 128-qubit system by late 2027.</p><p><a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.axios.com%2FKMoVpwkp7AwfhG4BHCIASSKvX5k%3D%2F1366x768%2Fsmart%2F2023%2F05%2F09%2F211738-1683667058235.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>SchoolDash: just 32% of 6,439 secondary schools and colleges in England made "substantive" AI policy references on their websites; &lt;1% said they had banned AI (Andrew Jack/Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/6bfa0ad45196a2d0e487.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ehlocop2q</guid>
-<pubDate>Mon, 21 Dec 2026 01:16:22 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee" rel="related" type="text/html" />
-<description>Educators call for greater insights and guidance on use of the technology by students</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Educators call for greater insights and guidance on use of the technology by students</p><p><a href="https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F98e15a1d-91d7-48b1-b234-4278a903e41f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5030f056451fed9f6fda.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55b3zc3xp2f</guid>
-<pubDate>Mon, 21 Dec 2026 00:16:12 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" rel="related" type="text/html" />
-<description>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt="" /></p><p>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</p><p><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" medium="image" type="image/png" />
-<media:thumbnail url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" />
-<enclosure url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/688ea3ac6729f4e6f284.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55aiwl6y42i</guid>
-<pubDate>Mon, 21 Dec 2026 00:05:32 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan" rel="related" type="text/html" />
-<description>After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreat...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" alt="" /></p><p>After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreat...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2Ficz8ZJOllwNw%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4e2bf5c6fb7fd503b21e.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5555uaz7e2j</guid>
-<pubDate>Sun, 20 Dec 2026 23:05:39 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc" rel="related" type="text/html" />
-<description>A researcher known online as Autumn-27 built the tool called Artex to help companies spot network flaws.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-69037306%2Fsocial" alt="" /></p><p>A researcher known online as Autumn-27 built the tool called Artex to help companies spot network flaws.</p><p><a href="https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-69037306%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-69037306%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-69037306%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>AI's "new physics of cyber" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/33068d4040454b6bbf88.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n552o6jryp2f</guid>
-<pubDate>Sun, 20 Dec 2026 22:21:05 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://snscratchpad.com/posts/the-asymmetry-of-fire/" rel="related" type="text/html" />
-<description>Thoughts on the new physics of cyber</description>
-<content:encoded><![CDATA[<p><img src="https://snscratchpad.com/images/social.jpg?v=3" alt="" /></p><p>Thoughts on the new physics of cyber</p><p><a href="https://snscratchpad.com/posts/the-asymmetry-of-fire/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://snscratchpad.com/images/social.jpg?v=3" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://snscratchpad.com/images/social.jpg?v=3" />
-<enclosure url="https://snscratchpad.com/images/social.jpg?v=3" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition and open science, harms AI safety, more (Tejas Kumar/Tejas's Blog)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5c5aa548a8bef18fb120.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54wic7csj2j</guid>
-<pubDate>Sun, 20 Dec 2026 21:06:13 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://tej.as/blog/who-controls-ai" rel="related" type="text/html" />
-<description>Anthropic's next Claude will block work on building language models for everyone but Anthropic. I think that's wrong and the free web shows a better way.</description>
-<content:encoded><![CDATA[<p><img src="https://tej.as/img/og/blog/who-controls-ai.png" alt="" /></p><p>Anthropic's next Claude will block work on building language models for everyone but Anthropic. I think that's wrong and the free web shows a better way.</p><p><a href="https://tej.as/blog/who-controls-ai">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://tej.as/img/og/blog/who-controls-ai.png" medium="image" type="image/png" />
-<media:thumbnail url="https://tej.as/img/og/blog/who-controls-ai.png" />
-<enclosure url="https://tej.as/img/og/blog/who-controls-ai.png" type="image/png" length="0" />
-</item>
-<item>
 <title>Physical Intelligence Raises $1.5 Billion at a $20.6 Billion Valuation, Reports Say</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3263b6625406293e109e.html</link>
 <guid isPermaLink="false">https://www.humanoidsdaily.com/news/physical-intelligence-1-5-billion-20-6-billion-valuation</guid>
@@ -885,20 +955,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-robot-oven-tray-ruBcGvXkw9Cti8orelJzOo2Kw6Vp8S.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-robot-oven-tray-ruBcGvXkw9Cti8orelJzOo2Kw6Vp8S.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/physical-intelligence-pi1-robot-oven-tray-ruBcGvXkw9Cti8orelJzOo2Kw6Vp8S.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/cdabdfca505476c47982.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n54t3t64p42v</guid>
-<pubDate>Sun, 20 Dec 2026 20:05:33 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias" rel="related" type="text/html" />
-<description>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" alt="" /></p><p>Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land</p><p><a href="https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" medium="image" type="image/png" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" />
-<enclosure url="https://substackcdn.com/image/fetch/$s_!7jJ6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F630c69aa-6153-4fab-a14d-8882198add26_1671x941.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Business Insider Details Turmoil Inside Foundation, Which Answers With a 30-Minute Walking Video</title>
@@ -1307,20 +1363,6 @@
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/noble-moby-render-sorting-scrap-wood-jFAxPSszbsXszTPKgS2nIO4KQ4XQ3J.webp" type="image/webp" length="0" />
 </item>
 <item>
-<title>Memories.ai, a Data Supplier to 1X, Launches Five Models to Label Robot Training Video</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/59bf8f458bf51be77808.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/memories-ai-memories-replay-egocentric-video-labeling-models</guid>
-<pubDate>Tue, 08 Dec 2026 21:28:49 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/memories-ai-memories-replay-egocentric-video-labeling-models" rel="related" type="text/html" />
-<description>Memories Replay tags scenes, task steps, 3D hand pose, gaze and struggle in first-person footage. 1X buys the data; Figure built its own collection app after finding bought data inadequate.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/memories-replay-five-models-overview-ZJs0pyyguT62UjQ8gZpgpWGEyXsjPg.webp" alt="" /></p><p>Memories Replay tags scenes, task steps, 3D hand pose, gaze and struggle in first-person footage. 1X buys the data; Figure built its own collection app after finding bought data inadequate.</p><p><a href="https://www.humanoidsdaily.com/news/memories-ai-memories-replay-egocentric-video-labeling-models">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/memories-replay-five-models-overview-ZJs0pyyguT62UjQ8gZpgpWGEyXsjPg.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/memories-replay-five-models-overview-ZJs0pyyguT62UjQ8gZpgpWGEyXsjPg.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/memories-replay-five-models-overview-ZJs0pyyguT62UjQ8gZpgpWGEyXsjPg.webp" type="image/webp" length="0" />
-</item>
-<item>
 <title>Platonic JEPA: Multimodal AI Without Multimodal Training</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ba2afa31bdff28968a90.html</link>
 <guid isPermaLink="false">combined:2dda66d479e0898fe78efcedc1fb88066d233178</guid>
@@ -1333,48 +1375,6 @@
 <media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" />
 <enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32bf5f07-dcd8-45f1-a692-62f81b644f53/issue_137.jpg?t=1796749535" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>This Week in Humanoids: Sunday’s Memo Beta, Musk’s 80% Optimus Bet and Two Interviews</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2133cecea6c66f288cac.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/weekly-newsletter-sunday-memo-tesla-optimus-december-8</guid>
-<pubDate>Tue, 08 Dec 2026 17:32:09 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/weekly-newsletter-sunday-memo-tesla-optimus-december-8" rel="related" type="text/html" />
-<description>Our December 8 newsletter covers Sunday’s Memo Beta in 20 homes, Musk’s Optimus targets at Tesla’s shareholder meeting, our TACTILIA and Proception interviews, and trouble at Foundation and Enchanted Tools.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-08-collage-v2-EMEWdnHEWY3E9PD3cWOuCTxWpkLQeg.webp" alt="" /></p><p>Our December 8 newsletter covers Sunday’s Memo Beta in 20 homes, Musk’s Optimus targets at Tesla’s shareholder meeting, our TACTILIA and Proception interviews, and trouble at Foundation and Enchanted Tools.</p><p><a href="https://www.humanoidsdaily.com/news/weekly-newsletter-sunday-memo-tesla-optimus-december-8">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-08-collage-v2-EMEWdnHEWY3E9PD3cWOuCTxWpkLQeg.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-08-collage-v2-EMEWdnHEWY3E9PD3cWOuCTxWpkLQeg.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-08-collage-v2-EMEWdnHEWY3E9PD3cWOuCTxWpkLQeg.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>A Rifle-Armed Humanoid Resembling Deep Robotics' DR02 Appears on CETC's Airshow China Stand</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/9a69836c18ab7adceb45.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/cetc-huben-humanoid-rifles-deep-robotics-dr02-airshow-china</guid>
-<pubDate>Tue, 08 Dec 2026 15:47:41 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/cetc-huben-humanoid-rifles-deep-robotics-dr02-airshow-china" rel="related" type="text/html" />
-<description>State defence group CETC is showing a humanoid with a rifle clamped to each forearm in Zhuhai, as part of its "Huben" unmanned combat system. Apart from its helmet-style head, the robot closely matches Deep Robotics' DR02.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/cetc-huben-humanoid-rifles-og-16x9-whFZi38i5EUqXmfcnFgabSWsq5XG1N.webp" alt="" /></p><p>State defence group CETC is showing a humanoid with a rifle clamped to each forearm in Zhuhai, as part of its "Huben" unmanned combat system. Apart from its helmet-style head, the robot closely matches Deep Robotics' DR02.</p><p><a href="https://www.humanoidsdaily.com/news/cetc-huben-humanoid-rifles-deep-robotics-dr02-airshow-china">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/cetc-huben-humanoid-rifles-og-16x9-whFZi38i5EUqXmfcnFgabSWsq5XG1N.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/cetc-huben-humanoid-rifles-og-16x9-whFZi38i5EUqXmfcnFgabSWsq5XG1N.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/cetc-huben-humanoid-rifles-og-16x9-whFZi38i5EUqXmfcnFgabSWsq5XG1N.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Chengdu's 2.05-Meter Honghu-2 Claims Title of Tallest Full-Size Bipedal Humanoid</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8636642940d0a5c48126.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/chengdu-honghu-2-tallest-humanoid-2-05-meters</guid>
-<pubDate>Tue, 08 Dec 2026 15:44:00 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/chengdu-honghu-2-tallest-humanoid-2-05-meters" rel="related" type="text/html" />
-<description>The Chengdu Humanoid Robot Innovation Center has unveiled Honghu-2, a 2.05 m, 100 kg humanoid with 74 degrees of freedom, 360-degree joint rotation and a payload of more than 50 kg, aimed at warehouse and construction work.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/honghu-2-height-comparison-176cm-205cm-uEBqmRCVazU0jDqngxFWAcY8QgmITg.webp" alt="" /></p><p>The Chengdu Humanoid Robot Innovation Center has unveiled Honghu-2, a 2.05 m, 100 kg humanoid with 74 degrees of freedom, 360-degree joint rotation and a payload of more than 50 kg, aimed at warehouse and construction work.</p><p><a href="https://www.humanoidsdaily.com/news/chengdu-honghu-2-tallest-humanoid-2-05-meters">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/honghu-2-height-comparison-176cm-205cm-uEBqmRCVazU0jDqngxFWAcY8QgmITg.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/honghu-2-height-comparison-176cm-205cm-uEBqmRCVazU0jDqngxFWAcY8QgmITg.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/honghu-2-height-comparison-176cm-205cm-uEBqmRCVazU0jDqngxFWAcY8QgmITg.webp" type="image/webp" length="0" />
 </item>
 <item>
 <title>Mixture-of-Loops Transformer: Loop More, Compute Less</title>
@@ -2049,20 +2049,6 @@
 <enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
-<title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
-<guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotnav" rel="related" type="text/html" />
-<description>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" alt="" /></p><p>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</p><p><a href="https://qwen.ai/blog?id=qwen-robotnav">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
 <title>Qwen-RobotManip: Alignment Unlocks Scale for Robotic Manipulation Foundation Models</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7811be57258b7e177b45.html</link>
 <guid isPermaLink="false">combined:db3b2372f7c42dac69f51340c87df46dd96a6137</guid>
@@ -2075,6 +2061,20 @@
 <media:content url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
+<guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotnav" rel="related" type="text/html" />
+<description>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" alt="" /></p><p>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</p><p><a href="https://qwen.ai/blog?id=qwen-robotnav">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
