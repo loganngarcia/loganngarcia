@@ -5,8 +5,22 @@
 <link>https://mail.bycloud.ai/</link>
 <description>The AI Timeline by bycloud with rich descriptions and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:52:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:49:24 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/ai-timeline.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>They Just Solved 360° visual representations with JEPA</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/775c84d91a84498f48b4.html</link>
+<guid isPermaLink="false">combined:d31de92512e4c06c2f1ceb796a8c7c8488efe22a</guid>
+<pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
+<source url="https://mail.bycloud.ai/">The AI Timeline</source>
+<category>The AI Timeline</category>
+<atom:link href="https://mail.bycloud.ai/p/aaa-02aad7e6af1c563d" rel="related" type="text/html" />
+<description>Plus more about Bidirectional Causal Attention, Reinforce-K, and Do Loops Count as Reasoning Steps?</description>
+<content:encoded><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/adae94eb-fe84-4736-a70d-cc98fcd4dd58/issue_139.jpg?t=1798038105" alt="" /></p><p>Plus more about Bidirectional Causal Attention, Reinforce-K, and Do Loops Count as Reasoning Steps?</p><p><a href="https://mail.bycloud.ai/p/aaa-02aad7e6af1c563d">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/adae94eb-fe84-4736-a70d-cc98fcd4dd58/issue_139.jpg?t=1798038105" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/adae94eb-fe84-4736-a70d-cc98fcd4dd58/issue_139.jpg?t=1798038105" />
+<enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/adae94eb-fe84-4736-a70d-cc98fcd4dd58/issue_139.jpg?t=1798038105" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>MiniMax M4 Just Made Frontier LLM on Chinese Chips Viable</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/adf969bde41f8cfb8377.html</link>
@@ -244,20 +258,6 @@
 <media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32afc66e-1154-4a49-91ee-a79b024b4743/issue_122.jpg?t=1787679318" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32afc66e-1154-4a49-91ee-a79b024b4743/issue_122.jpg?t=1787679318" />
 <enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/32afc66e-1154-4a49-91ee-a79b024b4743/issue_122.jpg?t=1787679318" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Crazy New Exploit To Steal Reasoning Traces</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c05c9c49714dce643979.html</link>
-<guid isPermaLink="false">combined:c1832f0e1aa02029a3c1e3cb4ff3f0eb7d75dabc</guid>
-<pubDate>Wed, 19 Aug 2026 19:00:00 +0000</pubDate>
-<source url="https://mail.bycloud.ai/">The AI Timeline</source>
-<category>The AI Timeline</category>
-<atom:link href="https://mail.bycloud.ai/p/crazy-new-exploit-to-steal-reasoning-traces" rel="related" type="text/html" />
-<description>Plus more about Full-Bandwidth Transformer, Small Scaling Law, and SFT Conflicts RL Coexists</description>
-<content:encoded><![CDATA[<p><img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" alt="" /></p><p>Plus more about Full-Bandwidth Transformer, Small Scaling Law, and SFT Conflicts RL Coexists</p><p><a href="https://mail.bycloud.ai/p/crazy-new-exploit-to-steal-reasoning-traces">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" />
-<enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/4b53e187-f9af-4b6a-a219-eafe92864edc/issue_121.jpg?t=1787161038" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>AI Research Roundup: Diffusion Duality &amp; Text Generation Insights</title>
