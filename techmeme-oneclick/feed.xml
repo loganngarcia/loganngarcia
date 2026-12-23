@@ -5,8 +5,72 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:29:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:52:14 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)</title>
+<link>https://www.calcalistech.com/ctechnews/article/cn64e4wv6</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ecbtdhlb2o</guid>
+<pubDate>Wed, 23 Dec 2026 19:25:59 +0000</pubDate>
+<description>The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.</description>
+<content:encoded><![CDATA[<p><img src="https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg" alt="" /></p><p>The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.</p>]]></content:encoded>
+<media:content url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg" medium="image" />
+<media:thumbnail url="https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg" />
+</item>
+<item>
+<title>Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters)</title>
+<link>https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5eamhf6352g</guid>
+<pubDate>Wed, 23 Dec 2026 18:56:08 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)</title>
+<link>https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5e3l5q47e2l</guid>
+<pubDate>Wed, 23 Dec 2026 17:25:56 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>An Anthropic researcher describes a &quot;shadow company&quot; of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)</title>
+<link>https://x.com/saprmarks/status/2135505059924656192</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5e2hpjv5q2l</guid>
+<pubDate>Wed, 23 Dec 2026 17:06:07 +0000</pubDate>
+<description>From x.com</description>
+<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
+</item>
+<item>
+<title>METR&#x27;s alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)</title>
+<link>https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5dz2nmy6c2n</guid>
+<pubDate>Wed, 23 Dec 2026 16:40:55 +0000</pubDate>
+<description>Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators’ conclusions was not redacted.</description>
+<content:encoded><![CDATA[<p><img src="https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment/opengraph-image?ae1c0f8de50204e1" alt="" /></p><p>Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators’ conclusions was not redacted.</p>]]></content:encoded>
+<media:content url="https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment/opengraph-image?ae1c0f8de50204e1" medium="image" />
+<media:thumbnail url="https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment/opengraph-image?ae1c0f8de50204e1" />
+</item>
+<item>
+<title>METR: Anthropic&#x27;s AI agent &quot;ensembles&quot; use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)</title>
+<link>https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5dyrtap7q2l</guid>
+<pubDate>Wed, 23 Dec 2026 16:35:58 +0000</pubDate>
+<description>METR studies find Anthropic already deploys AI agent &#x27;ensembles&#x27; so vast no human can effectively monitor what they are doing</description>
+<content:encoded><![CDATA[<p><img src="https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600" alt="" /></p><p>METR studies find Anthropic already deploys AI agent &#x27;ensembles&#x27; so vast no human can effectively monitor what they are doing</p>]]></content:encoded>
+<media:content url="https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600" medium="image" />
+<media:thumbnail url="https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600" />
+</item>
+<item>
+<title>Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs&#x27; lobbying efforts (J.D. Capelouto/Semafor)</title>
+<link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5dw2gw7gn2g</guid>
+<pubDate>Wed, 23 Dec 2026 15:47:06 +0000</pubDate>
+<description>“We’re in coalition-building mode,” one advocate said.</description>
+<content:encoded><![CDATA[<p><img src="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>“We’re in coalition-building mode,” one advocate said.</p>]]></content:encoded>
+<media:content url="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" />
+<media:thumbnail url="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
+</item>
 <item>
 <title>Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)</title>
 <link>https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky</link>
@@ -824,70 +888,6 @@
 <content:encoded><![CDATA[<p><img src="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" alt="" /></p><p>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</p>]]></content:encoded>
 <media:content url="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" medium="image" />
 <media:thumbnail url="https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg" />
-</item>
-<item>
-<title>Anthropic updates Claude&#x27;s constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)</title>
-<link>https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n577z7k57z2v</guid>
-<pubDate>Mon, 21 Dec 2026 19:02:04 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says &quot;we will work with policymakers to keep AI both open and safe&quot; (Tripp Mickle/New York Times)</title>
-<link>https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n577o7xko72v</guid>
-<pubDate>Mon, 21 Dec 2026 18:55:55 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)</title>
-<link>https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n575yhmia22t</guid>
-<pubDate>Mon, 21 Dec 2026 18:25:51 +0000</pubDate>
-<description>Micro1, an AI data sales startup, is buying the startup OpenHands for around $100 million and doubling its own valuation to $8 billion.</description>
-<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b257ca955deaf2aeb0a89e2?width=1200&amp;format=jpeg" alt="" /></p><p>Micro1, an AI data sales startup, is buying the startup OpenHands for around $100 million and doubling its own valuation to $8 billion.</p>]]></content:encoded>
-<media:content url="https://i.insider.com/6b257ca955deaf2aeb0a89e2?width=1200&amp;format=jpeg" medium="image" />
-<media:thumbnail url="https://i.insider.com/6b257ca955deaf2aeb0a89e2?width=1200&amp;format=jpeg" />
-</item>
-<item>
-<title>Anthropic details Claude&#x27;s alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)</title>
-<link>https://www.anthropic.com/research/aligning-claude</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n574un2ha62d</guid>
-<pubDate>Mon, 21 Dec 2026 18:05:49 +0000</pubDate>
-<description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg" alt="" /></p><p>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg" medium="image" />
-<media:thumbnail url="https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg" />
-</item>
-<item>
-<title>Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)</title>
-<link>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n572dzwtfs2t</guid>
-<pubDate>Mon, 21 Dec 2026 17:20:44 +0000</pubDate>
-<description>Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</description>
-<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650" alt="" /></p><p>Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</p>]]></content:encoded>
-<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650" medium="image" />
-<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650" />
-</item>
-<item>
-<title>Prozo, which provides fulfillment and supply chain services to consumer brands in India, raised a ~$35.8M Series C led by L Catterton (Harsh Upadhyay/Entrackr)</title>
-<link>https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5723lhfhn2e</guid>
-<pubDate>Mon, 21 Dec 2026 17:16:01 +0000</pubDate>
-<description>The company will use the fresh capital to support its expansion and strengthen its integrated fulfilment solutions amid rising demand from consumer brands and retailers.</description>
-<content:encoded><![CDATA[<p><img src="https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/prozo-2026-12-18-10-57-49.png" alt="" /></p><p>The company will use the fresh capital to support its expansion and strengthen its integrated fulfilment solutions amid rising demand from consumer brands and retailers.</p>]]></content:encoded>
-<media:content url="https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/prozo-2026-12-18-10-57-49.png" medium="image" />
-<media:thumbnail url="https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/prozo-2026-12-18-10-57-49.png" />
-</item>
-<item>
-<title>The FCC says AT&amp;T has agreed to invest $75M in new cybersecurity enhancements and pay $15M to US Treasury to resolve a probe into its 2024 data breach (David Shepardson/Reuters)</title>
-<link>https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n56zjmmzhz2j</guid>
-<pubDate>Mon, 21 Dec 2026 17:05:58 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
