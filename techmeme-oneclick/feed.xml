@@ -5,8 +5,88 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 01:48:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:55:50 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast)</title>
+<link>https://www.dwarkesh.com/p/sergey-levine-2</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5d2m3pmdg2e</guid>
+<pubDate>Wed, 23 Dec 2026 07:35:54 +0000</pubDate>
+<description>Watch now (71 mins) | The most important and neglected trend in AI.</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" alt="" /></p><p>Watch now (71 mins) | The most important and neglected trend in AI.</p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" medium="image" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" />
+</item>
+<item>
+<title>Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times)</title>
+<link>https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cz7b4bn22g</guid>
+<pubDate>Wed, 23 Dec 2026 07:10:50 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh&#x27;s &quot;Hot&quot; list (JFrog Security Research)</title>
+<link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cu6p33j62e</guid>
+<pubDate>Wed, 23 Dec 2026 05:41:02 +0000</pubDate>
+<description>JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.</description>
+<content:encoded><![CDATA[<p>JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.</p>]]></content:encoded>
+</item>
+<item>
+<title>Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)</title>
+<link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5csirp53r2w</guid>
+<pubDate>Wed, 23 Dec 2026 05:10:53 +0000</pubDate>
+<description>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.</description>
+<content:encoded><![CDATA[<p><img src="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" alt="" /></p><p>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.</p>]]></content:encoded>
+<media:content url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" medium="image" />
+<media:thumbnail url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" />
+</item>
+<item>
+<title>Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers&#x27; IT credentials (Carly Page/The Register)</title>
+<link>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5crf3p4ml23</guid>
+<pubDate>Wed, 23 Dec 2026 04:50:55 +0000</pubDate>
+<description>Stolen application credentials used to rifle through customers&#x27; Microsoft environments, with no timeline for service restoration</description>
+<content:encoded><![CDATA[<p><img src="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt="" /></p><p>Stolen application credentials used to rifle through customers&#x27; Microsoft environments, with no timeline for service restoration</p>]]></content:encoded>
+<media:content url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" medium="image" />
+<media:thumbnail url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" />
+</item>
+<item>
+<title>Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cqchpzhn2v</guid>
+<pubDate>Wed, 23 Dec 2026 04:31:33 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?st=mHrJHQ&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cp5o2bwu2l</guid>
+<pubDate>Wed, 23 Dec 2026 04:10:58 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana&#x27;s AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)</title>
+<link>https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cm3shulx2w</guid>
+<pubDate>Wed, 23 Dec 2026 03:16:15 +0000</pubDate>
+<description>The Montana Online Safety Council could control $11.1 million, but a judge is first asking questions.</description>
+<content:encoded><![CDATA[<p><img src="https://montanafreepress.org/wp-content/uploads/2026/12/20261102LM-MontanaSupremeCourt-0020.jpg" alt="" /></p><p>The Montana Online Safety Council could control $11.1 million, but a judge is first asking questions.</p>]]></content:encoded>
+<media:content url="https://montanafreepress.org/wp-content/uploads/2026/12/20261102LM-MontanaSupremeCourt-0020.jpg" medium="image" />
+<media:thumbnail url="https://montanafreepress.org/wp-content/uploads/2026/12/20261102LM-MontanaSupremeCourt-0020.jpg" />
+</item>
+<item>
+<title>Sources: an interagency panel suggested 20-30 names for Commerce&#x27;s Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)</title>
+<link>https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ck4mhk632j</guid>
+<pubDate>Wed, 23 Dec 2026 02:40:55 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
 <item>
 <title>An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president (ProPublica)</title>
 <link>https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial</link>
@@ -812,86 +892,6 @@
 <pubDate>Mon, 21 Dec 2026 08:50:42 +0000</pubDate>
 <description>From www.nytimes.com</description>
 <content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)</title>
-<link>https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n564yxlyuk2v</guid>
-<pubDate>Mon, 21 Dec 2026 08:35:35 +0000</pubDate>
-<description>Freight Company raised a $20M seed led by Eclipse for a platform that lets shippers contract carriers directly, with no broker and no cost to shippers.</description>
-<content:encoded><![CDATA[<p><img src="https://www.freightwaves.com/wp-content/uploads/2026/12/15/F35_7233-Enhanced-NR.jpg" alt="" /></p><p>Freight Company raised a $20M seed led by Eclipse for a platform that lets shippers contract carriers directly, with no broker and no cost to shippers.</p>]]></content:encoded>
-<media:content url="https://www.freightwaves.com/wp-content/uploads/2026/12/15/F35_7233-Enhanced-NR.jpg" medium="image" />
-<media:thumbnail url="https://www.freightwaves.com/wp-content/uploads/2026/12/15/F35_7233-Enhanced-NR.jpg" />
-</item>
-<item>
-<title>Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander (Tamara Djurickovic/Tech.eu)</title>
-<link>https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n563detxs52j</guid>
-<pubDate>Mon, 21 Dec 2026 08:05:36 +0000</pubDate>
-<description>From tech.eu</description>
-<content:encoded><![CDATA[<p>From tech.eu</p>]]></content:encoded>
-</item>
-<item>
-<title>A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes)</title>
-<link>https://www.forbes.com/sites/aliciapark/2026/12/14/how-tinder-cofounder-justin-mateen-became-silicon-valleys-secret-billionaire-kingmaker/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55zgefs3l2d</guid>
-<pubDate>Mon, 21 Dec 2026 07:31:29 +0000</pubDate>
-<description>From www.forbes.com</description>
-<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)</title>
-<link>https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55xggyvq225</guid>
-<pubDate>Mon, 21 Dec 2026 06:55:44 +0000</pubDate>
-<description>Kira CEO Andrea Pasinetti told Fortune that &quot;learning has always required friction, or what educators call productive struggle.&quot;</description>
-<content:encoded><![CDATA[<p><img src="https://fortune.com/img-assets/wp-content/uploads/2026/12/andrea-pasinetti-kira.jpg?resize=1200,600" alt="" /></p><p>Kira CEO Andrea Pasinetti told Fortune that &quot;learning has always required friction, or what educators call productive struggle.&quot;</p>]]></content:encoded>
-<media:content url="https://fortune.com/img-assets/wp-content/uploads/2026/12/andrea-pasinetti-kira.jpg?resize=1200,600" medium="image" />
-<media:thumbnail url="https://fortune.com/img-assets/wp-content/uploads/2026/12/andrea-pasinetti-kira.jpg?resize=1200,600" />
-</item>
-<item>
-<title>London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)</title>
-<link>https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55wldgvmq2q</guid>
-<pubDate>Mon, 21 Dec 2026 06:40:35 +0000</pubDate>
-<description>ORCA Computing, a London-based photonic quantum computing company specialising in quantum-accelerated AI for science and industrial optimisation, has</description>
-<content:encoded><![CDATA[<p><img src="https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-17T161428.487.jpg" alt="" /></p><p>ORCA Computing, a London-based photonic quantum computing company specialising in quantum-accelerated AI for science and industrial optimisation, has</p>]]></content:encoded>
-<media:content url="https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-17T161428.487.jpg" medium="image" />
-<media:thumbnail url="https://www.eu-startups.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-17T161428.487.jpg" />
-</item>
-<item>
-<title>Meta removed 5.4M social posts in India in H1 2026 after a new takedown rule, up from ~53K in 2025, with critics saying Meta helped censor India&#x27;s opposition (Zane Irwin/New York Times)</title>
-<link>https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55vhitsue2d</guid>
-<pubDate>Mon, 21 Dec 2026 06:20:32 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>BVIO, which builds personal agent device Violoop X that plugs into and controls users&#x27; PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign (Abhinaya Prabhu/Tech Funding News)</title>
-<link>https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55u2tsao72q</guid>
-<pubDate>Mon, 21 Dec 2026 05:55:34 +0000</pubDate>
-<description>BVIO Technology has raised $22 million in seed funding led by Lanchi Ventures, with four other investors participating.</description>
-<content:encoded><![CDATA[<p><img src="https://techfundingnews.com/wp-content/uploads/2026/12/BVIO-.jpg" alt="" /></p><p>BVIO Technology has raised $22 million in seed funding led by Lanchi Ventures, with four other investors participating.</p>]]></content:encoded>
-<media:content url="https://techfundingnews.com/wp-content/uploads/2026/12/BVIO-.jpg" medium="image" />
-<media:thumbnail url="https://techfundingnews.com/wp-content/uploads/2026/12/BVIO-.jpg" />
-</item>
-<item>
-<title>SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)</title>
-<link>https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55sf7jsvv23</guid>
-<pubDate>Mon, 21 Dec 2026 05:25:34 +0000</pubDate>
-<description>From www.axios.com</description>
-<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)</title>
-<link>https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55puq6tcj2a</guid>
-<pubDate>Mon, 21 Dec 2026 04:40:34 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
