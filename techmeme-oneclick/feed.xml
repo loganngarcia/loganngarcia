@@ -5,8 +5,84 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:42:36 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:48:10 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president (ProPublica)</title>
+<link>https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cffd7qkk2t</guid>
+<pubDate>Wed, 23 Dec 2026 01:16:18 +0000</pubDate>
+<description>A web of previously undiscovered transactions shows how the Trumps’ cryptocurrency company has served as a conduit to rapidly move $366 million to the president and his sons, almost like a Venmo account.</description>
+<content:encoded><![CDATA[<p><img src="https://www.propublica.org/wp-content/uploads/2026/12/v12trump-crypto-wallet-3x2-1.jpg?resize=2000,1333" alt="" /></p><p>A web of previously undiscovered transactions shows how the Trumps’ cryptocurrency company has served as a conduit to rapidly move $366 million to the president and his sons, almost like a Venmo account.</p>]]></content:encoded>
+<media:content url="https://www.propublica.org/wp-content/uploads/2026/12/v12trump-crypto-wallet-3x2-1.jpg?resize=2000,1333" medium="image" />
+<media:thumbnail url="https://www.propublica.org/wp-content/uploads/2026/12/v12trump-crypto-wallet-3x2-1.jpg?resize=2000,1333" />
+</item>
+<item>
+<title>Bitcoin and Zcash surge after Anthropic published &quot;rough notes&quot; on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin (Muyao Shen/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cdfvig432r</guid>
+<pubDate>Wed, 23 Dec 2026 00:40:50 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants (Washington Post)</title>
+<link>https://www.washingtonpost.com/technology/2026/12/22/flock-built-vast-surveillance-network-its-own-employees-warned-risks/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk3OTE1NjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5Mjk3OTk5LCJpYXQiOjE3OTc5MTU2MDAsImp0aSI6ImU2Yzg4Nzk2LTcxZDgtNGM1NS05Zjc5LWNhNTcwOGJhODY2MiIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS90ZWNobm9sb2d5LzIwMjYvMTIvMjIvZmxvY2stYnVpbHQtdmFzdC1zdXJ2ZWlsbGFuY2UtbmV0d29yay1pdHMtb3duLWVtcGxveWVlcy13YXJuZWQtcmlza3MvIn0.HrNPWB35Pdmef_hEhPjKVrQgEAgi2EcQVYWpjTL6DGw&amp;itid=gfta</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cccfny5i2j</guid>
+<pubDate>Wed, 23 Dec 2026 00:20:59 +0000</pubDate>
+<description>From www.washingtonpost.com</description>
+<content:encoded><![CDATA[<p>From www.washingtonpost.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Trump says the chip export bill Congress passed unanimously could drive chip stocks &quot;down very substantially&quot;, and says &quot;we&#x27;ll see&quot; when asked if he&#x27;ll sign it (Wall Street Journal)</title>
+<link>https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?st=hLZRow&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5c77v366e2g</guid>
+<pubDate>Tue, 22 Dec 2026 23:25:53 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI&#x27;s funding issues raise questions about whether Oracle&#x27;s top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?st=WTBVGi&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5c6oj6xgz2j</guid>
+<pubDate>Tue, 22 Dec 2026 23:16:10 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Trump has given little indication of whether he will sign the chip export control bills; chip companies are broadly resigned to the bills becoming law (Politico)</title>
+<link>https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5c46mva5x2r</guid>
+<pubDate>Tue, 22 Dec 2026 22:31:30 +0000</pubDate>
+<description>From www.politico.com</description>
+<content:encoded><![CDATA[<p>From www.politico.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Brian Armstrong sparks backlash by calling most crypto tokens &quot;noise&quot;; critics note Coinbase still lists hundreds of tokens and say his realization came late (Muyao Shen/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/newsletters/2026-12-22/brian-armstrong-s-hard-truth-about-crypto-doesn-t-go-down-easy</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5c3uk2fav2g</guid>
+<pubDate>Tue, 22 Dec 2026 22:25:51 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)</title>
+<link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5c2qvuli72l</guid>
+<pubDate>Tue, 22 Dec 2026 22:05:56 +0000</pubDate>
+<description>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</description>
+<content:encoded><![CDATA[<p><img src="https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000" alt="" /></p><p>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</p>]]></content:encoded>
+<media:content url="https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000" medium="image" />
+<media:thumbnail url="https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000" />
+</item>
+<item>
+<title>CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal)</title>
+<link>https://www.wsj.com/pro/cybersecurity/delayed-cyber-rules-leave-infrastructure-operators-on-standby-c4016732</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bznj2mcd2r</guid>
+<pubDate>Tue, 22 Dec 2026 21:46:08 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)</title>
 <link>https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html</link>
@@ -394,8 +470,8 @@
 <link>https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n57w2ld2eu2t</guid>
 <pubDate>Tue, 22 Dec 2026 01:36:32 +0000</pubDate>
-<description>From www.hewa.is</description>
-<content:encoded><![CDATA[<p>From www.hewa.is</p>]]></content:encoded>
+<description>A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a U.S. news outlet.</description>
+<content:encoded><![CDATA[<p>A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a U.S. news outlet.</p>]]></content:encoded>
 </item>
 <item>
 <title>Google launches Antigravity apps for Android and iOS; they&#x27;re not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)</title>
@@ -816,88 +892,6 @@
 <pubDate>Mon, 21 Dec 2026 04:40:34 +0000</pubDate>
 <description>From www.wsj.com</description>
 <content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies (Fabian Koh/Channel NewsAsia)</title>
-<link>https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ojivm7o23</guid>
-<pubDate>Mon, 21 Dec 2026 04:16:23 +0000</pubDate>
-<description>The senior minister says Singapore is also considering legislative changes to tighten conditions over chips, though any new laws against illicit trade would be in its own interests and not in response to recent American rules.</description>
-<content:encoded><![CDATA[<p><img src="https://dam.mediacorp.sg/image/upload/s--MY2Z6yRz--/c_crop,h_900,w_1600,x_0,y_72/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/shanmugam_chips_009.JPG?itok=mZSqyyZB" alt="" /></p><p>The senior minister says Singapore is also considering legislative changes to tighten conditions over chips, though any new laws against illicit trade would be in its own interests and not in response to recent American rules.</p>]]></content:encoded>
-<media:content url="https://dam.mediacorp.sg/image/upload/s--MY2Z6yRz--/c_crop,h_900,w_1600,x_0,y_72/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/shanmugam_chips_009.JPG?itok=mZSqyyZB" medium="image" />
-<media:thumbnail url="https://dam.mediacorp.sg/image/upload/s--MY2Z6yRz--/c_crop,h_900,w_1600,x_0,y_72/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/18/shanmugam_chips_009.JPG?itok=mZSqyyZB" />
-</item>
-<item>
-<title>Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post)</title>
-<link>https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55nedtnl523</guid>
-<pubDate>Mon, 21 Dec 2026 03:55:36 +0000</pubDate>
-<description>The online healthcare provider is likely to push ahead with its intention to go public in the second half of next year, according to sources.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/b3fbf9fc-0e55-4386-a4ce-7d20fec27240_82dfaf00.jpg?itok=2eQx1buc&amp;v=1797811332" alt="" /></p><p>The online healthcare provider is likely to push ahead with its intention to go public in the second half of next year, according to sources.</p>]]></content:encoded>
-<media:content url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/b3fbf9fc-0e55-4386-a4ce-7d20fec27240_82dfaf00.jpg?itok=2eQx1buc&amp;v=1797811332" medium="image" />
-<media:thumbnail url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/b3fbf9fc-0e55-4386-a4ce-7d20fec27240_82dfaf00.jpg?itok=2eQx1buc&amp;v=1797811332" />
-</item>
-<item>
-<title>AI Clearing, which uses AI to track construction on energy and infrastructure projects by analyzing drone imagery and job site data, raised a $32M Series B (Katie Fehrenbacher/Axios)</title>
-<link>https://www.axios.com/pro/climate-deals/2026/12/15/ai-clearing-funding-construction</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55mjhwz3x2t</guid>
-<pubDate>Mon, 21 Dec 2026 03:40:35 +0000</pubDate>
-<description>From www.axios.com</description>
-<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures (Alice Tecotzky/Business Insider)</title>
-<link>https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ktvotrg2e</guid>
-<pubDate>Mon, 21 Dec 2026 03:10:37 +0000</pubDate>
-<description>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</description>
-<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" alt="" /></p><p>Spectral Labs has raised $27 million and built Quartz, a new environment for engineers to design physical objects, like planes, using AI agents.</p>]]></content:encoded>
-<media:content url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" medium="image" />
-<media:thumbnail url="https://i.insider.com/6b2007b42c53415359496612?width=1200&amp;format=jpeg" />
-</item>
-<item>
-<title>OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; (Richard Lawler/The Verge)</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ivricvg25</guid>
-<pubDate>Mon, 21 Dec 2026 02:35:52 +0000</pubDate>
-<description>Timothée Chalamet will not be happy about this.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Timothée Chalamet will not be happy about this.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)</title>
-<link>https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55gytxo7b2b</guid>
-<pubDate>Mon, 21 Dec 2026 02:01:48 +0000</pubDate>
-<description>From www.axios.com</description>
-<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>SchoolDash: just 32% of 6,439 secondary schools and colleges in England made &quot;substantive&quot; AI policy references on their websites; &lt;1% said they had banned AI (Andrew Jack/Financial Times)</title>
-<link>https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55ehlocop2q</guid>
-<pubDate>Mon, 21 Dec 2026 01:16:22 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)</title>
-<link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55b3zc3xp2f</guid>
-<pubDate>Mon, 21 Dec 2026 00:16:12 +0000</pubDate>
-<description>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" alt="" /></p><p>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</p>]]></content:encoded>
-<media:content url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" medium="image" />
-<media:thumbnail url="https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png" />
-</item>
-<item>
-<title>Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom&#x27;s sustainability (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n55aiwl6y42i</guid>
-<pubDate>Mon, 21 Dec 2026 00:05:32 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
