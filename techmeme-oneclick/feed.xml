@@ -5,8 +5,64 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 14:59:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:32:07 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)</title>
+<link>https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gwf2bxnz25</guid>
+<pubDate>Thu, 24 Dec 2026 20:31:01 +0000</pubDate>
+<description>Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.</description>
+<content:encoded><![CDATA[<p><img src="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" alt="" /></p><p>Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.</p>]]></content:encoded>
+<media:content url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" medium="image" />
+<media:thumbnail url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" />
+</item>
+<item>
+<title>Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gugjk4zi2n</guid>
+<pubDate>Thu, 24 Dec 2026 19:56:03 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via &quot;Cyber Effects as a Service&quot; (Dustin Volz/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gsquxkpk2r</guid>
+<pubDate>Thu, 24 Dec 2026 19:26:03 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it &quot;can cause lots of problems&quot; (NBC News)</title>
+<link>https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gpoipbx32v</guid>
+<pubDate>Thu, 24 Dec 2026 18:31:02 +0000</pubDate>
+<description>“I’m not going to do a veto,” the president told NBC News.</description>
+<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" alt="" /></p><p>“I’m not going to do a veto,” the president told NBC News.</p>]]></content:encoded>
+<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" medium="image" />
+<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" />
+</item>
+<item>
+<title>Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)</title>
+<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gliam7ki2a</guid>
+<pubDate>Thu, 24 Dec 2026 17:15:58 +0000</pubDate>
+<description>Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.</description>
+<content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" alt="" /></p><p>Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.</p>]]></content:encoded>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" medium="image" />
+<media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" />
+</item>
+<item>
+<title>OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)</title>
+<link>https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ghu2qxk42w</guid>
+<pubDate>Thu, 24 Dec 2026 16:10:59 +0000</pubDate>
+<description>OpenAI has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion.</description>
+<content:encoded><![CDATA[<p><img src="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" alt="" /></p><p>OpenAI has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion.</p>]]></content:encoded>
+<media:content url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" medium="image" />
+<media:thumbnail url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" />
+</item>
 <item>
 <title>US lawmakers are preparing bipartisan chip bills for 2027 despite Trump&#x27;s warnings they could cause a trade war and China&#x27;s threats to cut off rare earths (Ari Hawkins/Politico)</title>
 <link>https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435</link>
@@ -832,56 +888,6 @@
 <pubDate>Tue, 22 Dec 2026 11:31:03 +0000</pubDate>
 <description>From www.axios.com</description>
 <content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Pickle, a six-person startup that develops South Korea&#x27;s most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch (Yoolim Lee/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5awykgw2k2e</guid>
-<pubDate>Tue, 22 Dec 2026 11:25:57 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)</title>
-<link>https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5awqjmgsa2v</guid>
-<pubDate>Tue, 22 Dec 2026 11:21:28 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Germany-based surveillance drone maker Quantum Systems extends its $1.2B Series D in July, boosting its valuation from $8B to $11B, as it plans an IPO (Mark Bergen/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5awh6ahic2s</guid>
-<pubDate>Tue, 22 Dec 2026 11:16:14 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Anthropic says ~50% of its AI R&amp;D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)</title>
-<link>https://www.anthropic.com/research/ai-changing-ai-research</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aw5xcw4w2q</guid>
-<pubDate>Tue, 22 Dec 2026 11:11:05 +0000</pubDate>
-<description>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg" alt="" /></p><p>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg" medium="image" />
-<media:thumbnail url="https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg" />
-</item>
-<item>
-<title>Claude Code&#x27;s creator says &quot;we are entering the software singularity&quot; where &quot;software becomes faster to build than to plan&quot;, signaling &quot;a general singularity&quot; (Boris Cherny/Boris Cherny&#x27;s Blog)</title>
-<link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5avuyzhmx23</guid>
-<pubDate>Tue, 22 Dec 2026 11:06:05 +0000</pubDate>
-<description>In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.</description>
-<content:encoded><![CDATA[<p>In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Google is testing changes to its AI ads to improve AI Overviews and AI Mode click-throughs, including experimenting with ad placement within an answer (Wall Street Journal)</title>
-<link>https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wFYd59&amp;reflink=desktopwebshare_permalink</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5avqmsgkb2s</guid>
-<pubDate>Tue, 22 Dec 2026 11:03:38 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
