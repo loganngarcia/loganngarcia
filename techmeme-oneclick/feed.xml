@@ -5,8 +5,96 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 07:22:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:59:53 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>US lawmakers are preparing bipartisan chip bills for 2027 despite Trump&#x27;s warnings they could cause a trade war and China&#x27;s threats to cut off rare earths (Ari Hawkins/Politico)</title>
+<link>https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gcajrc6b23</guid>
+<pubDate>Thu, 24 Dec 2026 14:30:35 +0000</pubDate>
+<description>From www.politico.com</description>
+<content:encoded><![CDATA[<p>From www.politico.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance&#x27;s CEO as the head of the AI unit Seed (The Information)</title>
+<link>https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5g6vzovv22g</guid>
+<pubDate>Thu, 24 Dec 2026 13:31:01 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)</title>
+<link>https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5g25lngq42n</guid>
+<pubDate>Thu, 24 Dec 2026 12:05:46 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)</title>
+<link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fy6qe37b2t</guid>
+<pubDate>Thu, 24 Dec 2026 11:30:38 +0000</pubDate>
+<description>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</description>
+<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png" alt="" /></p><p>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</p>]]></content:encoded>
+<media:content url="https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png" medium="image" />
+<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png" />
+</item>
+<item>
+<title>Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have &quot;substantially different creative writing styles&quot; (Pangram)</title>
+<link>https://www.pangram.com/research/model-card/pangram-4-2</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fx3jutox2l</guid>
+<pubDate>Thu, 24 Dec 2026 11:10:56 +0000</pubDate>
+<description>Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is an update to Pangram 4.1, shipping some minor bug fixes as well as a large augment to our synthetic training data set with generations from the latest frontier AI models.</description>
+<content:encoded><![CDATA[<p><img src="https://www.pangram.com/api/og/model-card/pangram-4-2" alt="" /></p><p>Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is an update to Pangram 4.1, shipping some minor bug fixes as well as a large augment to our synthetic training data set with generations from the latest frontier AI models.</p>]]></content:encoded>
+<media:content url="https://www.pangram.com/api/og/model-card/pangram-4-2" medium="image" />
+<media:thumbnail url="https://www.pangram.com/api/og/model-card/pangram-4-2" />
+</item>
+<item>
+<title>Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fubjqtme2l</guid>
+<pubDate>Thu, 24 Dec 2026 10:20:36 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)</title>
+<link>https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fm6vithc2n</guid>
+<pubDate>Thu, 24 Dec 2026 07:55:58 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)</title>
+<link>https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&amp;reflink=article_copyURL_share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fldy2cq225</guid>
+<pubDate>Thu, 24 Dec 2026 07:40:55 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)</title>
+<link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fksxppzm2t</guid>
+<pubDate>Thu, 24 Dec 2026 07:31:24 +0000</pubDate>
+<description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</description>
+<content:encoded><![CDATA[<p><img src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt="" /></p><p>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</p>]]></content:encoded>
+<media:content url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" medium="image" />
+<media:thumbnail url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" />
+</item>
+<item>
+<title>Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fkjhjosj2o</guid>
+<pubDate>Thu, 24 Dec 2026 07:26:05 +0000</pubDate>
+<description>AI-powered attacks are getting cheaper, but they&#x27;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</description>
+<content:encoded><![CDATA[<p><img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" alt="" /></p><p>AI-powered attacks are getting cheaper, but they&#x27;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p>]]></content:encoded>
+<media:content url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" medium="image" />
+<media:thumbnail url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" />
+</item>
 <item>
 <title>A review of Anthropic&#x27;s 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues &quot;proved in Lean&quot; labels mask major gaps (Symbolic Software)</title>
 <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
@@ -794,94 +882,6 @@
 <pubDate>Tue, 22 Dec 2026 11:03:38 +0000</pubDate>
 <description>From www.wsj.com</description>
 <content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Seoul-based Dalpha, which builds social AI world models that simulate and predict human decision-making and consumer responses, raised a $35M Series A (Kyt Dotson/SiliconANGLE)</title>
-<link>https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5avdfe3z523</guid>
-<pubDate>Tue, 22 Dec 2026 10:56:14 +0000</pubDate>
-<description>Dalpha raises $35M to build AI that can predict human behavior - SiliconANGLE</description>
-<content:encoded><![CDATA[<p><img src="https://images.siliconangle.com/blogs.dir/1/files/2024/09/Designer-14.jpeg" alt="" /></p><p>Dalpha raises $35M to build AI that can predict human behavior - SiliconANGLE</p>]]></content:encoded>
-<media:content url="https://images.siliconangle.com/blogs.dir/1/files/2024/09/Designer-14.jpeg" medium="image" />
-<media:thumbnail url="https://images.siliconangle.com/blogs.dir/1/files/2024/09/Designer-14.jpeg" />
-</item>
-<item>
-<title>Dutch prosecutors accuse ShinyHunters leader Pepijn van der Stap of a murder-for-hire plot that targeted an ex-Google researcher and an ex-ShinyHunters member (Andy Greenberg/Wired)</title>
-<link>https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5av2ikxwm2a</guid>
-<pubDate>Tue, 22 Dec 2026 10:51:15 +0000</pubDate>
-<description>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.</description>
-<content:encoded><![CDATA[<p><img src="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/191:100/w_1280,c_limit/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" alt="" /></p><p>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.</p>]]></content:encoded>
-<media:content url="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/191:100/w_1280,c_limit/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" medium="image" />
-<media:thumbnail url="https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/191:100/w_1280,c_limit/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg" />
-</item>
-<item>
-<title>SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B (CNBC)</title>
-<link>https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aus3ygiq23</guid>
-<pubDate>Tue, 22 Dec 2026 10:46:34 +0000</pubDate>
-<description>After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&amp;w=1920&amp;h=1080" alt="" /></p><p>After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.</p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&amp;w=1920&amp;h=1080" medium="image" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>China&#x27;s Commerce Ministry condemns newly passed US chip curbs as a &quot;frenzy of restrictions and roadblocks&quot;, warning Beijing will enact &quot;countermeasures&quot; (Nectar Gan/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5auilamxt2j</guid>
-<pubDate>Tue, 22 Dec 2026 10:41:14 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>ASML says the MATCH Act does not trigger immediate operational changes, but threatens its ability to service tools in China, creating IP and supply chain risks (ASML)</title>
-<link>https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aqcksuds2j</guid>
-<pubDate>Tue, 22 Dec 2026 09:26:17 +0000</pubDate>
-<description>From investor.asml.com</description>
-<content:encoded><![CDATA[<p>From investor.asml.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)</title>
-<link>https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aphnu5c32j</guid>
-<pubDate>Tue, 22 Dec 2026 09:11:14 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement (Anthropic)</title>
-<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ap4ulpcg2t</guid>
-<pubDate>Tue, 22 Dec 2026 09:05:12 +0000</pubDate>
-<description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" alt="" /></p><p>What we learned from holding a new frontier model back from capabilities research for 14 days.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" medium="image" />
-<media:thumbnail url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" />
-</item>
-<item>
-<title>Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html?unlocked_article_code=1</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ajuva6cp2j</guid>
-<pubDate>Tue, 22 Dec 2026 07:31:16 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Analysis: UK financial firms reported 241 material cyber incidents in the first 11 months of 2026, including a record 89 in November, as AI-powered attacks rose (Financial Times)</title>
-<link>https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5aiinneua25</guid>
-<pubDate>Tue, 22 Dec 2026 07:06:32 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: China&#x27;s state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls (Cheng Leng/Financial Times)</title>
-<link>https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5agsxbjfo23</guid>
-<pubDate>Tue, 22 Dec 2026 06:36:30 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
