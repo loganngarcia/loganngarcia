@@ -5,8 +5,92 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:56:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:01:53 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/47d94a49f1d0630cd253.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gwf2bxnz25</guid>
+<pubDate>Thu, 24 Dec 2026 20:31:01 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/" rel="related" type="text/html" />
+<description>Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.</description>
+<content:encoded><![CDATA[<p><img src="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" alt="" /></p><p>Exposed attacker servers uncovered by SOCRadar reveal five campaigns where autonomous AI agents running ARTEX probed 51 U.S. government organizations, breached defense suppliers, and exploited the NemesIIS flaw.</p><p><a href="https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" />
+<enclosure url="https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/6a4ae15971d18a8fe411.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gugjk4zi2n</guid>
+<pubDate>Thu, 24 Dec 2026 19:56:03 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html" rel="related" type="text/html" />
+<description>The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F23%2Fmultimedia%2F00met-hochul-data-centers-twjb%2F00met-hochul-data-centers-twjb-facebookJumbo.jpg" alt="" /></p><p>The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.</p><p><a href="https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F23%2Fmultimedia%2F00met-hochul-data-centers-twjb%2F00met-hochul-data-centers-twjb-facebookJumbo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F23%2Fmultimedia%2F00met-hochul-data-centers-twjb%2F00met-hochul-data-centers-twjb-facebookJumbo.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F23%2Fmultimedia%2F00met-hochul-data-centers-twjb%2F00met-hochul-data-centers-twjb-facebookJumbo.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via "Cyber Effects as a Service" (Dustin Volz/New York Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8a3bc723d0e71f9651c0.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gsquxkpk2r</guid>
+<pubDate>Thu, 24 Dec 2026 19:26:03 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html" rel="related" type="text/html" />
+<description>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" alt="" /></p><p>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</p><p><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ff22f2f3f1f27432d0c1.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gpoipbx32v</guid>
+<pubDate>Thu, 24 Dec 2026 18:31:02 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312" rel="related" type="text/html" />
+<description>“I’m not going to do a veto,” the president told NBC News.</description>
+<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" alt="" /></p><p>“I’m not going to do a veto,” the president told NBC News.</p><p><a href="https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" />
+<enclosure url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/faf1780da4d82ad2e6e9.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gliam7ki2a</guid>
+<pubDate>Thu, 24 Dec 2026 17:15:58 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html" rel="related" type="text/html" />
+<description>Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.</description>
+<content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" alt="" /></p><p>Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.</p><p><a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" />
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/86c25bcbd4db9791389c.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ghu2qxk42w</guid>
+<pubDate>Thu, 24 Dec 2026 16:10:59 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms" rel="related" type="text/html" />
+<description>OpenAI has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion.</description>
+<content:encoded><![CDATA[<p><img src="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" alt="" /></p><p>OpenAI has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion.</p><p><a href="https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" />
+<enclosure url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/88c94ceda966057875ee.html</link>
@@ -295,8 +379,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/" rel="related" type="text/html" />
-<description>The threat of more friction persisted as Beijing weighed retaliation against new US legislation curbing China's access to ‌advanced artificial intelligence chips.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F7S7ZWOFIIZIWJF5Z3OFHBSZO64.jpg%3Fauth%3Df58ef10f571da2e089654506640cc910e599fba43a328b4f4456392358e39322%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The threat of more friction persisted as Beijing weighed retaliation against new US legislation curbing China's access to ‌advanced artificial intelligence chips.</p><p><a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">Open Original Article</a></p>]]></content:encoded>
+<description>The agreement comes as China considers broad new controls on exporting rare earths.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F7S7ZWOFIIZIWJF5Z3OFHBSZO64.jpg%3Fauth%3Df58ef10f571da2e089654506640cc910e599fba43a328b4f4456392358e39322%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The agreement comes as China considers broad new controls on exporting rare earths.</p><p><a href="https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F7S7ZWOFIIZIWJF5Z3OFHBSZO64.jpg%3Fauth%3Df58ef10f571da2e089654506640cc910e599fba43a328b4f4456392358e39322%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F7S7ZWOFIIZIWJF5Z3OFHBSZO64.jpg%3Fauth%3Df58ef10f571da2e089654506640cc910e599fba43a328b4f4456392358e39322%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2F7S7ZWOFIIZIWJF5Z3OFHBSZO64.jpg%3Fauth%3Df58ef10f571da2e089654506640cc910e599fba43a328b4f4456392358e39322%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
@@ -324,10 +408,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/" rel="related" type="text/html" />
 <description>Correspondence released by the financial regulator shows that it asked Anthropic’s CEO to adopt the term SI.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fwapo%252FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1200" alt="" /></p><p>Correspondence released by the financial regulator shows that it asked Anthropic’s CEO to adopt the term SI.</p><p><a href="https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fwapo%252FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1200" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fwapo%252FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1200" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fwapo%252FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1200" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1440" alt="" /></p><p>Correspondence released by the financial regulator shows that it asked Anthropic’s CEO to adopt the term SI.</p><p><a href="https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1440" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1440" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.washingtonpost.com%2Fwp-apps%2Fimrs.php%3Fsrc%3Dhttps%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FVRS6UWTQADCMZS6UWGOIJ6CDEA.jpg%26w%3D1440" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)</title>
@@ -815,90 +899,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Feced7c25-15f4-4101-be02-e2e3aecd656c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Feced7c25-15f4-4101-be02-e2e3aecd656c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Feced7c25-15f4-4101-be02-e2e3aecd656c.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3a7f556b66288217bd1b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5d2m3pmdg2e</guid>
-<pubDate>Wed, 23 Dec 2026 07:35:54 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.dwarkesh.com/p/sergey-levine-2" rel="related" type="text/html" />
-<description>Watch now (71 mins) | The most important and neglected trend in AI.</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" alt="" /></p><p>Watch now (71 mins) | The most important and neglected trend in AI.</p><p><a href="https://www.dwarkesh.com/p/sergey-levine-2">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" medium="image" type="image/png" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" />
-<enclosure url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/93ff89daa89784253496.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cz7b4bn22g</guid>
-<pubDate>Wed, 23 Dec 2026 07:10:50 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded" rel="related" type="text/html" />
-<description>Makers of genetic sequencers, beakers and test tubes add $270bn to market valuations in 2026, according to FT analysis</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Faee244cb-865c-443a-a6d1-5a9d8250422f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Makers of genetic sequencers, beakers and test tubes add $270bn to market valuations in 2026, according to FT analysis</p><p><a href="https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Faee244cb-865c-443a-a6d1-5a9d8250422f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Faee244cb-865c-443a-a6d1-5a9d8250422f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Faee244cb-865c-443a-a6d1-5a9d8250422f.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's "Hot" list (JFrog Security Research)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b2b0f38674dc67702d25.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cu6p33j62e</guid>
-<pubDate>Wed, 23 Dec 2026 05:41:02 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" rel="related" type="text/html" />
-<description>JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.</description>
-<content:encoded><![CDATA[<p><img src="https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png" alt="" /></p><p>JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.</p><p><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png" medium="image" type="image/png" />
-<media:thumbnail url="https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png" />
-<enclosure url="https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2bed31aabf7ad9aa3d12.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5csirp53r2w</guid>
-<pubDate>Wed, 23 Dec 2026 05:10:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.anthropic.com/research/oss-scanner-dec-2026" rel="related" type="text/html" />
-<description>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" alt="" /></p><p>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.</p><p><a href="https://www.anthropic.com/research/oss-scanner-dec-2026">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" />
-<enclosure url="https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/276592fdf77fe85ee3d2.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5crf3p4ml23</guid>
-<pubDate>Wed, 23 Dec 2026 04:50:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108" rel="related" type="text/html" />
-<description>Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration</description>
-<content:encoded><![CDATA[<p><img src="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt="" /></p><p>Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration</p><p><a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" />
-<enclosure url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4a4483c68c1e1d81d2ae.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cqchpzhn2v</guid>
-<pubDate>Wed, 23 Dec 2026 04:31:33 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw" rel="related" type="text/html" />
-<description>On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came just days after the...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiBKIdQ9QSMCs%2Fv2%2F1200x800.jpg" alt="" /></p><p>On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came just days after the...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiBKIdQ9QSMCs%2Fv2%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiBKIdQ9QSMCs%2Fv2%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiBKIdQ9QSMCs%2Fv2%2F1200x800.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>This Week in Humanoids: Figure’s 400-Robot Loop, Physical Intelligence’s π1 and Atlas at Hyundai</title>
@@ -2035,20 +2035,6 @@
 <enclosure url="https://img.alicdn.com/imgextra/i3/O1CN01jzXzt71RYqOIWUmj4_!!6000000002124-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
-<title>Qwen-RobotManip: Alignment Unlocks Scale for Robotic Manipulation Foundation Models</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7811be57258b7e177b45.html</link>
-<guid isPermaLink="false">combined:db3b2372f7c42dac69f51340c87df46dd96a6137</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotmanip" rel="related" type="text/html" />
-<description>Qwen-Omni × Qwen-RobotManip — Qwen-Omni observes the scene, randomly proposes manipulation tasks via speech, and judges execution in real time. Each video shows Qwen-RobotManip completing tasks on the fly with no pre-defined task list, demonstrating open-ended instruction following and generalization. Qwen-RobotManip is validated across various real-robot platforms and tasks, demonstrating str</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" alt="" /></p><p>Qwen-Omni × Qwen-RobotManip — Qwen-Omni observes the scene, randomly proposes manipulation tasks via speech, and judges execution in real time. Each video shows Qwen-RobotManip completing tasks on the fly with no pre-defined task list, demonstrating open-ended instruction following and generalization. Qwen-RobotManip is validated across various real-robot platforms and tasks, demonstrating str</p><p><a href="https://qwen.ai/blog?id=qwen-robotmanip">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
 <title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
 <guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
@@ -2075,6 +2061,20 @@
 <media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Qwen-RobotManip: Alignment Unlocks Scale for Robotic Manipulation Foundation Models</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7811be57258b7e177b45.html</link>
+<guid isPermaLink="false">combined:db3b2372f7c42dac69f51340c87df46dd96a6137</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotmanip" rel="related" type="text/html" />
+<description>Qwen-Omni × Qwen-RobotManip — Qwen-Omni observes the scene, randomly proposes manipulation tasks via speech, and judges execution in real time. Each video shows Qwen-RobotManip completing tasks on the fly with no pre-defined task list, demonstrating open-ended instruction following and generalization. Qwen-RobotManip is validated across various real-robot platforms and tasks, demonstrating str</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" alt="" /></p><p>Qwen-Omni × Qwen-RobotManip — Qwen-Omni observes the scene, randomly proposes manipulation tasks via speech, and judges execution in real time. Each video shows Qwen-RobotManip completing tasks on the fly with no pre-defined task list, demonstrating open-ended instruction following and generalization. Qwen-RobotManip is validated across various real-robot platforms and tasks, demonstrating str</p><p><a href="https://qwen.ai/blog?id=qwen-robotmanip">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
