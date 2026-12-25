@@ -5,8 +5,76 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:04:06 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:42:07 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Coinbase says attackers exploited a bug to steal a &quot;small amount&quot; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)</title>
+<link>https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5isz2pkv42j</guid>
+<pubDate>Fri, 25 Dec 2026 14:35:58 +0000</pubDate>
+<description>Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.</description>
+<content:encoded><![CDATA[<p><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" alt="" /></p><p>Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.</p>]]></content:encoded>
+<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" medium="image" />
+<media:thumbnail url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" />
+</item>
+<item>
+<title>China threatens &quot;resolute countermeasures&quot; if Trump signs the chip controls bill; Trump earlier played down risks, saying &quot;China and I have a good relationship&quot; (Reuters)</title>
+<link>https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5is66ow5k2g</guid>
+<pubDate>Fri, 25 Dec 2026 14:20:56 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: the Frontier Model Forum is coordinating AI firms&#x27; compliance with Trump&#x27;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)</title>
+<link>https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5inxkyb5l23</guid>
+<pubDate>Fri, 25 Dec 2026 13:05:39 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)</title>
+<link>https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ijs2pcyb2e</guid>
+<pubDate>Fri, 25 Dec 2026 11:50:59 +0000</pubDate>
+<description>From www.inc.com</description>
+<content:encoded><![CDATA[<p>From www.inc.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)</title>
+<link>https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ii4gocmo2j</guid>
+<pubDate>Fri, 25 Dec 2026 11:20:59 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Pope Leo XIV warns of AI risks in his Christmas sermon, decrying &quot;the tendency to subjugate human life to economic interests and the pursuit of power&quot; (Joshua McElwee/Reuters)</title>
+<link>https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5igp4aguf2g</guid>
+<pubDate>Fri, 25 Dec 2026 10:55:39 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Anthropic&#x27;s Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&amp;smid=nytcore-ios-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5iddsxqzv2a</guid>
+<pubDate>Fri, 25 Dec 2026 09:55:38 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)</title>
+<link>https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5i2fodild2l</guid>
+<pubDate>Fri, 25 Dec 2026 07:15:37 +0000</pubDate>
+<description>X Articles are now open to all users, not just Premium subscribers, with a new iPhone editor and Android next. Here&#x27;s who can earn money from them, and how.</description>
+<content:encoded><![CDATA[<p><img src="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/x-articles-free-hero.jpg?resize=1200%2C630&amp;ssl=1" alt="" /></p><p>X Articles are now open to all users, not just Premium subscribers, with a new iPhone editor and Android next. Here&#x27;s who can earn money from them, and how.</p>]]></content:encoded>
+<media:content url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/x-articles-free-hero.jpg?resize=1200%2C630&amp;ssl=1" medium="image" />
+<media:thumbnail url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/x-articles-free-hero.jpg?resize=1200%2C630&amp;ssl=1" />
+</item>
 <item>
 <title>How Supermicro, one of Nvidia&#x27;s oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)</title>
 <link>https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&amp;smid=url-share</link>
@@ -191,9 +259,9 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fkaalrha2v</guid>
 <pubDate>Thu, 24 Dec 2026 07:20:55 +0000</pubDate>
 <description>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</description>
-<content:encoded><![CDATA[<p><img src="https://symbolic.software/og/post_hu_6d96ea2afa360c91.png" alt="" /></p><p>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</p>]]></content:encoded>
-<media:content url="https://symbolic.software/og/post_hu_6d96ea2afa360c91.png" medium="image" />
-<media:thumbnail url="https://symbolic.software/og/post_hu_6d96ea2afa360c91.png" />
+<content:encoded><![CDATA[<p><img src="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" alt="" /></p><p>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</p>]]></content:encoded>
+<media:content url="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" medium="image" />
+<media:thumbnail url="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" />
 </item>
 <item>
 <title>New US export controls further dim Nvidia&#x27;s China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)</title>
@@ -614,10 +682,8 @@
 <link>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5crf3p4ml23</guid>
 <pubDate>Wed, 23 Dec 2026 04:50:55 +0000</pubDate>
-<description>Stolen application credentials used to rifle through customers&#x27; Microsoft environments, with no timeline for service restoration</description>
-<content:encoded><![CDATA[<p><img src="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt="" /></p><p>Stolen application credentials used to rifle through customers&#x27; Microsoft environments, with no timeline for service restoration</p>]]></content:encoded>
-<media:content url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" medium="image" />
-<media:thumbnail url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" />
+<description>From www.theregister.com</description>
+<content:encoded><![CDATA[<p>From www.theregister.com</p>]]></content:encoded>
 </item>
 <item>
 <title>Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)</title>
@@ -816,80 +882,6 @@
 <content:encoded><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Social%20post.png" alt="" /></p><p>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</p>]]></content:encoded>
 <media:content url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" medium="image" />
 <media:thumbnail url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" />
-</item>
-<item>
-<title>A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)</title>
-<link>https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bilktpfx2v</guid>
-<pubDate>Tue, 22 Dec 2026 16:40:49 +0000</pubDate>
-<description>From www.politico.com</description>
-<content:encoded><![CDATA[<p>From www.politico.com</p>]]></content:encoded>
-</item>
-<item>
-<title>On a podcast, Jensen Huang says he worked with Nvidia&#x27;s board to create a succession plan with an &quot;interim chief operating team&quot; if he is &quot;hit by a bus&quot; (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bgn3ql262e</guid>
-<pubDate>Tue, 22 Dec 2026 16:05:53 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Congress&#x27; chip export rules are a win for bipartisanship, OpenAI, Anthropic, and Micron, and a loss for Jensen Huang, the Trump administration, and China (Punchbowl News)</title>
-<link>https://punchbowl.news/article/tech/winners-losers-congress-chips-package/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bfa7r7xc2j</guid>
-<pubDate>Tue, 22 Dec 2026 15:40:47 +0000</pubDate>
-<description>The Jensen Huang scandal was a game changer in getting export control legislation across the finish line in Congress.</description>
-<content:encoded><![CDATA[<p><img src="https://punchbowl.news/wp-content/uploads/12326-AM-3-20261203-050512am.jpg" alt="" /></p><p>The Jensen Huang scandal was a game changer in getting export control legislation across the finish line in Congress.</p>]]></content:encoded>
-<media:content url="https://punchbowl.news/wp-content/uploads/12326-AM-3-20261203-050512am.jpg" medium="image" />
-<media:thumbnail url="https://punchbowl.news/wp-content/uploads/12326-AM-3-20261203-050512am.jpg" />
-</item>
-<item>
-<title>The US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum (Sergiu Gatlan/BleepingComputer)</title>
-<link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bbm3rstd2f</guid>
-<pubDate>Tue, 22 Dec 2026 14:35:51 +0000</pubDate>
-<description>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.</description>
-<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg" alt="" /></p><p>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.</p>]]></content:encoded>
-<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg" medium="image" />
-<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg" />
-</item>
-<item>
-<title>Xbox says it is investigating a major global Xbox Live outage starting at around 5:30am ET, blocking users from signing into accounts and accessing most games (Jess Weatherbed/The Verge)</title>
-<link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5b7csknm72t</guid>
-<pubDate>Tue, 22 Dec 2026 13:54:51 +0000</pubDate>
-<description>Xbox CTO Scott Van Vliet says the outage occured after cloud servers fell out of sync with each other.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" alt="" /></p><p>Xbox CTO Scott Van Vliet says the outage occured after cloud servers fell out of sync with each other.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.728364100735%2C100%2C78.54327179853&amp;w=1200" />
-</item>
-<item>
-<title>The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike (David Pierce/The Verge)</title>
-<link>https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5b55ndc3t23</guid>
-<pubDate>Tue, 22 Dec 2026 13:16:11 +0000</pubDate>
-<description>It was never going to replace Chrome — but it might have made Chrome just a little bit better.</description>
-<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>It was never going to replace Chrome — but it might have made Chrome just a little bit better.</p>]]></content:encoded>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
-<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5b4g4b4sd23</guid>
-<pubDate>Tue, 22 Dec 2026 13:03:01 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)</title>
-<link>https://www.vals.ai/research/hand-built-language-model</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5b37laqr72q</guid>
-<pubDate>Tue, 22 Dec 2026 12:41:28 +0000</pubDate>
-<description>How 200 agents hand-built a 1,024-layer transformer with no training, the rules, the scores on enwik8 and standard benchmarks, what the weights look like, and how it does on new problems.</description>
-<content:encoded><![CDATA[<p><img src="https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif" alt="" /></p><p>How 200 agents hand-built a 1,024-layer transformer with no training, the rules, the scores on enwik8 and standard benchmarks, what the weights look like, and how it does on new problems.</p>]]></content:encoded>
-<media:content url="https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif" medium="image" />
-<media:thumbnail url="https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif" />
 </item>
 </channel>
 </rss>
