@@ -5,8 +5,34 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 00:41:37 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 07:04:06 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>How Supermicro, one of Nvidia&#x27;s oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5hsxnpdd72g</guid>
+<pubDate>Fri, 25 Dec 2026 05:02:31 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&#x27;s $500B Ohio data center falls behind schedule (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5hoxpaixw25</guid>
+<pubDate>Fri, 25 Dec 2026 03:50:57 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#x27;re benefitting from their content without sharing the benefits($$)&quot; (Dominic Preston/The Verge)</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5hgli5taz2w</guid>
+<pubDate>Fri, 25 Dec 2026 01:20:57 +0000</pubDate>
+<description>An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿</description>
+<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿</p>]]></content:encoded>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
+<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
+</item>
 <item>
 <title>METR&#x27;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)</title>
 <link>https://x.com/ajeya_cotra/status/2135506377087070252</link>
@@ -864,30 +890,6 @@
 <content:encoded><![CDATA[<p><img src="https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif" alt="" /></p><p>How 200 agents hand-built a 1,024-layer transformer with no training, the rules, the scores on enwik8 and standard benchmarks, what the weights look like, and how it does on new problems.</p>]]></content:encoded>
 <media:content url="https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif" medium="image" />
 <media:thumbnail url="https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif" />
-</item>
-<item>
-<title>Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times)</title>
-<link>https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5b2e7oic723</guid>
-<pubDate>Tue, 22 Dec 2026 12:26:10 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to &quot;find common ground&quot; before the law is enforced (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html?unlocked_article_code=1.Z1E.N2Cf.jEe0QwMA1euW&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5azs3hsdo2b</guid>
-<pubDate>Tue, 22 Dec 2026 12:16:02 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5axta7xmb2i</guid>
-<pubDate>Tue, 22 Dec 2026 11:40:53 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
