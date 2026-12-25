@@ -5,8 +5,34 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 14:42:07 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:15:02 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)</title>
+<link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jcezbxhw2j</guid>
+<pubDate>Fri, 25 Dec 2026 19:11:05 +0000</pubDate>
+<description>Google security researchers discovered a backdoor planted a year ago in Debian&#x27;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.</description>
+<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" alt="" /></p><p>Google security researchers discovered a backdoor planted a year ago in Debian&#x27;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.</p>]]></content:encoded>
+<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" medium="image" />
+<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" />
+</item>
+<item>
+<title>China&#x27;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)</title>
+<link>https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&amp;sharetype=gift&amp;token=9562a1b8-c24d-4085-b78e-9e32594bc7e4</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5j4jgl2md23</guid>
+<pubDate>Fri, 25 Dec 2026 17:26:11 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Amazon is in talks to connect with OpenAI&#x27;s and Meta&#x27;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)</title>
+<link>https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&amp;segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&amp;shareType=enterprise&amp;shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5iwdwoedr2g</guid>
+<pubDate>Fri, 25 Dec 2026 15:35:43 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Coinbase says attackers exploited a bug to steal a &quot;small amount&quot; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)</title>
 <link>https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe</link>
@@ -682,8 +708,10 @@
 <link>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5crf3p4ml23</guid>
 <pubDate>Wed, 23 Dec 2026 04:50:55 +0000</pubDate>
-<description>From www.theregister.com</description>
-<content:encoded><![CDATA[<p>From www.theregister.com</p>]]></content:encoded>
+<description>Stolen application credentials used to rifle through customers&#x27; Microsoft environments, with no timeline for service restoration</description>
+<content:encoded><![CDATA[<p><img src="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt="" /></p><p>Stolen application credentials used to rifle through customers&#x27; Microsoft environments, with no timeline for service restoration</p>]]></content:encoded>
+<media:content url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" medium="image" />
+<media:thumbnail url="https://image.theregister.com/5308391.jpg?imageId=5308391&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" />
 </item>
 <item>
 <title>Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg)</title>
@@ -856,32 +884,6 @@
 <pubDate>Tue, 22 Dec 2026 19:01:27 +0000</pubDate>
 <description>From www.bloomberg.com</description>
 <content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Congress&#x27; AI policy feels like bringing a chainsaw to surgery, as it unanimously passes chip curbs and Democrats seek DOJ scrutiny of Nvidia&#x27;s Hugging Face deal (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5boqgg6j72e</guid>
-<pubDate>Tue, 22 Dec 2026 18:30:55 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>An interview with Jensen Huang about his return to Nvidia, the company&#x27;s plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)</title>
-<link>https://www.youtube.com/watch?v=RW2ExRs1U3o</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bmiqebu62v</guid>
-<pubDate>Tue, 22 Dec 2026 17:50:49 +0000</pubDate>
-<description>From www.youtube.com</description>
-<content:encoded><![CDATA[<p>From www.youtube.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)</title>
-<link>https://mistral.ai/news/mistral-discovery/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bjrq27gu2f</guid>
-<pubDate>Tue, 22 Dec 2026 17:02:09 +0000</pubDate>
-<description>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</description>
-<content:encoded><![CDATA[<p><img src="https://mistral.ai/cms-media/api/media/file/Social%20post.png" alt="" /></p><p>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</p>]]></content:encoded>
-<media:content url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" medium="image" />
-<media:thumbnail url="https://mistral.ai/cms-media/api/media/file/Social%20post.png" />
 </item>
 </channel>
 </rss>
