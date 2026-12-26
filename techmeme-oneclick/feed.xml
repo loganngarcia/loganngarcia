@@ -5,8 +5,26 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:15:02 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:10:32 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)</title>
+<link>https://x.com/wufang40615703/status/2136311263143874671</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jo4cvx5d2s</guid>
+<pubDate>Fri, 25 Dec 2026 22:40:58 +0000</pubDate>
+<description>From x.com</description>
+<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
+</item>
+<item>
+<title>New US chip export controls could delay Xi Jinping&#x27;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)</title>
+<link>https://www.noahpinion.blog/p/export-controls-can-help-prevent</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jis7ivsh2e</guid>
+<pubDate>Fri, 25 Dec 2026 21:05:50 +0000</pubDate>
+<description>And in the long run, they will make the U.S. more resilient.</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" alt="" /></p><p>And in the long run, they will make the U.S. more resilient.</p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" medium="image" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" />
+</item>
 <item>
 <title>Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)</title>
 <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
@@ -864,24 +882,6 @@
 <link>https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5btiy6bqe2o</guid>
 <pubDate>Tue, 22 Dec 2026 19:56:13 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Report: Anthropic&#x27;s frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)</title>
-<link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bseoqvrn2a</guid>
-<pubDate>Tue, 22 Dec 2026 19:35:56 +0000</pubDate>
-<description>METR researchers embedded at Anthropic assessed whether Anthropic&#x27;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.</description>
-<content:encoded><![CDATA[<p><img src="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" alt="" /></p><p>METR researchers embedded at Anthropic assessed whether Anthropic&#x27;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.</p>]]></content:encoded>
-<media:content url="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" medium="image" />
-<media:thumbnail url="https://metr.org/assets/images/anthropic-control-assessment/share-card.png" />
-</item>
-<item>
-<title>A judge pauses an NYC law requiring Uber, Amazon, and others to give workers notice before deactivation, finding the companies are likely to win their challenge (Spencer Soper/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/nyc-s-delivery-driver-deactivation-law-put-on-hold-by-judge</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bqh2ebbm2o</guid>
-<pubDate>Tue, 22 Dec 2026 19:01:27 +0000</pubDate>
 <description>From www.bloomberg.com</description>
 <content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
