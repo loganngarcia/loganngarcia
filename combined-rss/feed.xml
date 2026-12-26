@@ -5,8 +5,33 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:37:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:33:36 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/304a21fef943bfa852bb.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jo4cvx5d2s</guid>
+<pubDate>Fri, 25 Dec 2026 22:40:58 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://x.com/wufang40615703/status/2136311263143874671" rel="related" type="text/html" />
+<description>A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us. We only caught this after manually inspecting individual samples. Restoring the missing information substantially…</description>
+<content:encoded><![CDATA[<p>A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us. We only caught this after manually inspecting individual samples. Restoring the missing information substantially…</p><p><a href="https://x.com/wufang40615703/status/2136311263143874671">Open Original Article</a></p>]]></content:encoded>
+</item>
+<item>
+<title>New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bdc36d07f04168f2592a.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jis7ivsh2e</guid>
+<pubDate>Fri, 25 Dec 2026 21:05:50 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.noahpinion.blog/p/export-controls-can-help-prevent" rel="related" type="text/html" />
+<description>And in the long run, they will make the U.S. more resilient.</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" alt="" /></p><p>And in the long run, they will make the U.S. more resilient.</p><p><a href="https://www.noahpinion.blog/p/export-controls-can-help-prevent">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" />
+<enclosure url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4a3ad37d1c0fc8acb40d.html</link>
@@ -127,8 +152,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/" rel="related" type="text/html" />
-<description>Pope Leo exhorted the ‌world in a fervent Christmas message on Friday to "wake up" to risks from artificial intelligence and to human suffering in Ukraine and Gaza.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHZJR2RZ6URN6RK6EWGU7RWEKG4.jpg%3Fauth%3D4126c1fc42d060d9fc38b175b18a095bde5001b39593c02e360b6d324376cb82%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Pope Leo exhorted the ‌world in a fervent Christmas message on Friday to "wake up" to risks from artificial intelligence and to human suffering in Ukraine and Gaza.</p><p><a href="https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/">Open Original Article</a></p>]]></content:encoded>
+<description>Pope Leo said the pace of technological advancement amid the world's conflicts 'demands an ​awakening of our consciences'</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHZJR2RZ6URN6RK6EWGU7RWEKG4.jpg%3Fauth%3D4126c1fc42d060d9fc38b175b18a095bde5001b39593c02e360b6d324376cb82%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Pope Leo said the pace of technological advancement amid the world's conflicts 'demands an ​awakening of our consciences'</p><p><a href="https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHZJR2RZ6URN6RK6EWGU7RWEKG4.jpg%3Fauth%3D4126c1fc42d060d9fc38b175b18a095bde5001b39593c02e360b6d324376cb82%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHZJR2RZ6URN6RK6EWGU7RWEKG4.jpg%3Fauth%3D4126c1fc42d060d9fc38b175b18a095bde5001b39593c02e360b6d324376cb82%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FHZJR2RZ6URN6RK6EWGU7RWEKG4.jpg%3Fauth%3D4126c1fc42d060d9fc38b175b18a095bde5001b39593c02e360b6d324376cb82%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
@@ -254,10 +279,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html" rel="related" type="text/html" />
 <description>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" alt="" /></p><p>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</p><p><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" alt="" /></p><p>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</p><p><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News)</title>
@@ -464,10 +489,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef" rel="related" type="text/html" />
 <description>New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</description>
-<content:encoded><![CDATA[<p><img src="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" alt="" /></p><p>New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</p><p><a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" />
-<enclosure url="https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg?source=next-barrier-page&amp;fit=scale-down&amp;quality=highest&amp;width=700&amp;dpr=1" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</p><p><a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)</title>
@@ -871,34 +896,6 @@
 <media:content url="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" />
 <enclosure url="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/48e6b438add4efb74d06.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ds3g6ftc2w</guid>
-<pubDate>Wed, 23 Dec 2026 14:36:04 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war" rel="related" type="text/html" />
-<description>The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!XqR7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d051ffc-c1c9-4195-98d5-792cd0c771db_1672x941.png" alt="" /></p><p>The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More</p><p><a href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!XqR7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d051ffc-c1c9-4195-98d5-792cd0c771db_1672x941.png" medium="image" type="image/png" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!XqR7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d051ffc-c1c9-4195-98d5-792cd0c771db_1672x941.png" />
-<enclosure url="https://substackcdn.com/image/fetch/$s_!XqR7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d051ffc-c1c9-4195-98d5-792cd0c771db_1672x941.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Investigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/cd1460de7e8144553147.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5dnniznx52l</guid>
-<pubDate>Wed, 23 Dec 2026 13:16:42 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets" rel="related" type="text/html" />
-<description>To show it does more than just sports betting, the company promoted businesses it said were using its prediction markets to protect against risk. A lot of them say they did no such thing.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiKWYiH6rXu_U%2Fv0%2F1200x630.jpg" alt="" /></p><p>To show it does more than just sports betting, the company promoted businesses it said were using its prediction markets to protect against risk. A lot of them say they did no such thing.</p><p><a href="https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiKWYiH6rXu_U%2Fv0%2F1200x630.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiKWYiH6rXu_U%2Fv0%2F1200x630.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiKWYiH6rXu_U%2Fv0%2F1200x630.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>This Week in Humanoids: Figure’s 400-Robot Loop, Physical Intelligence’s π1 and Atlas at Hyundai</title>
@@ -2035,6 +2032,20 @@
 <enclosure url="https://img.alicdn.com/imgextra/i3/O1CN01jzXzt71RYqOIWUmj4_!!6000000002124-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
+<title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
+<guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotworld" rel="related" type="text/html" />
+<description>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" alt="" /></p><p>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</p><p><a href="https://qwen.ai/blog?id=qwen-robotworld">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
 <title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
 <guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
@@ -2061,20 +2072,6 @@
 <media:content url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
-<guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotworld" rel="related" type="text/html" />
-<description>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" alt="" /></p><p>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</p><p><a href="https://qwen.ai/blog?id=qwen-robotworld">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
