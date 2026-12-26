@@ -5,8 +5,36 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:33:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:36:48 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a9c3f80d0305515cd5f4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5k43kuduk2o</guid>
+<pubDate>Sat, 26 Dec 2026 02:51:05 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
+<description>A trove of the operatives’ own data shows them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-54227245%2Fsocial" alt="" /></p><p>A trove of the operatives’ own data shows them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million.</p><p><a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-54227245%2Fsocial" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-54227245%2Fsocial" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-54227245%2Fsocial" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/50d7e2511d98d1fe5dee.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jwruubj62g</guid>
+<pubDate>Sat, 26 Dec 2026 01:16:11 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.thecut.com/article/confessions-broke-influencer-class.html" rel="related" type="text/html" />
+<description>“I have to keep making content for now, even if I’m losing money. Otherwise I’ll look like an even bigger loser.”</description>
+<content:encoded><![CDATA[<p><img src="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" alt="" /></p><p>“I have to keep making content for now, even if I’m losing money. Otherwise I’ll look like an even bigger loser.”</p><p><a href="https://www.thecut.com/article/confessions-broke-influencer-class.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" />
+<enclosure url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/304a21fef943bfa852bb.html</link>
@@ -138,8 +166,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/" rel="related" type="text/html" />
-<description>South Korea's customs agency said on Friday that ​a suspected AI-powered hack had breached its online ‌declaration system for travellers, exposing the personal data of an estimated 860,000 people.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FCEUXOF5T3FIDLIBPO5O6G6TCVI.jpg%3Fauth%3Dd2a5680bb50b282981dd5af6ffba2f1cecc684bf7a923a25e0f8672d58b8f511%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>South Korea's customs agency said on Friday that ​a suspected AI-powered hack had breached its online ‌declaration system for travellers, exposing the personal data of an estimated 860,000 people.</p><p><a href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/">Open Original Article</a></p>]]></content:encoded>
+<description>The suspected hack comes amid a wave of cyberattacks in South Korea in recent months.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FCEUXOF5T3FIDLIBPO5O6G6TCVI.jpg%3Fauth%3Dd2a5680bb50b282981dd5af6ffba2f1cecc684bf7a923a25e0f8672d58b8f511%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The suspected hack comes amid a wave of cyberattacks in South Korea in recent months.</p><p><a href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FCEUXOF5T3FIDLIBPO5O6G6TCVI.jpg%3Fauth%3Dd2a5680bb50b282981dd5af6ffba2f1cecc684bf7a923a25e0f8672d58b8f511%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FCEUXOF5T3FIDLIBPO5O6G6TCVI.jpg%3Fauth%3Dd2a5680bb50b282981dd5af6ffba2f1cecc684bf7a923a25e0f8672d58b8f511%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FCEUXOF5T3FIDLIBPO5O6G6TCVI.jpg%3Fauth%3Dd2a5680bb50b282981dd5af6ffba2f1cecc684bf7a923a25e0f8672d58b8f511%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
@@ -279,10 +307,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html" rel="related" type="text/html" />
 <description>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" alt="" /></p><p>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</p><p><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-largeHorizontalJumbo.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" alt="" /></p><p>A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.</p><p><a href="https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F24%2Fmultimedia%2F24dc-cyber01-photo-jtvp%2F24dc-cyber01-photo-jtvp-facebookJumbo.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News)</title>
@@ -812,34 +840,6 @@
 <media:content url="https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600" />
 <enclosure url="https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/026de195031cf1b0fe5e.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5dw2gw7gn2g</guid>
-<pubDate>Wed, 23 Dec 2026 15:47:06 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" rel="related" type="text/html" />
-<description>“We’re in coalition-building mode,” one advocate said.</description>
-<content:encoded><![CDATA[<p><img src="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>“We’re in coalition-building mode,” one advocate said.</p><p><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
-<enclosure url="https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8aa1e3f34a5829ab92b7.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5dsvvxaki23</guid>
-<pubDate>Wed, 23 Dec 2026 14:50:53 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky" rel="related" type="text/html" />
-<description>Former Overwatch pro Félix "xQc" Lengyel has AI "vibe-coded" a clone of indie game Basement to the Sky live, on camera, to a large audience.</description>
-<content:encoded><![CDATA[<p><img src="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" alt="" /></p><p>Former Overwatch pro Félix "xQc" Lengyel has AI "vibe-coded" a clone of indie game Basement to the Sky live, on camera, to a large audience.</p><p><a href="https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" />
-<enclosure url="https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
