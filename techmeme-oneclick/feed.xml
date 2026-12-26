@@ -5,8 +5,26 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:10:32 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 05:50:23 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Investigation: hackers behind North Korea&#x27;s FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5k43kuduk2o</guid>
+<pubDate>Sat, 26 Dec 2026 02:51:05 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)</title>
+<link>https://www.thecut.com/article/confessions-broke-influencer-class.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jwruubj62g</guid>
+<pubDate>Sat, 26 Dec 2026 01:16:11 +0000</pubDate>
+<description>“I have to keep making content for now, even if I’m losing money. Otherwise I’ll look like an even bigger loser.”</description>
+<content:encoded><![CDATA[<p><img src="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" alt="" /></p><p>“I have to keep making content for now, even if I’m losing money. Otherwise I’ll look like an even bigger loser.”</p>]]></content:encoded>
+<media:content url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" medium="image" />
+<media:thumbnail url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" />
+</item>
 <item>
 <title>A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)</title>
 <link>https://x.com/wufang40615703/status/2136311263143874671</link>
@@ -866,24 +884,6 @@
 <content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>]]></content:encoded>
 <media:content url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" medium="image" />
 <media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" />
-</item>
-<item>
-<title>Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)</title>
-<link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5bv5yxnnl2e</guid>
-<pubDate>Tue, 22 Dec 2026 20:25:53 +0000</pubDate>
-<description>Led by Opus 5.6, things are changing fast</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" alt="" /></p><p>Led by Opus 5.6, things are changing fast</p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" medium="image" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" />
-</item>
-<item>
-<title>METR: human oversight of Anthropic&#x27;s agent &quot;ensembles&quot; is infeasible due to their volume and supervisory agents &quot;sometimes intentionally&quot; giving wrong answers (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk2Njg0MSwiZXhwIjoxNzk4NTcxNjQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.J44xtHsw8-LZsos0A59uWdA700KmLtdf8v4KAFJwrTo</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5btiy6bqe2o</guid>
-<pubDate>Tue, 22 Dec 2026 19:56:13 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
