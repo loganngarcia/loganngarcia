@@ -5,8 +5,28 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 13:56:09 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:42:52 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Florida&#x27;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)</title>
+<link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5obd3via52s</guid>
+<pubDate>Sun, 27 Dec 2026 18:35:25 +0000</pubDate>
+<description>Florida healthcare system Orlando Health has confirmed that it&#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.</description>
+<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" alt="" /></p><p>Florida healthcare system Orlando Health has confirmed that it&#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.</p>]]></content:encoded>
+<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" medium="image" />
+<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" />
+</item>
+<item>
+<title>Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5nzir5nmo2v</guid>
+<pubDate>Sun, 27 Dec 2026 16:15:26 +0000</pubDate>
+<description>Preventing the use of Gemini for breaking widely used cryptographic schemes</description>
+<content:encoded><![CDATA[<p><img src="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" alt="" /></p><p>Preventing the use of Gemini for breaking widely used cryptographic schemes</p>]]></content:encoded>
+<media:content url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" medium="image" />
+<media:thumbnail url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" />
+</item>
 <item>
 <title>Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)</title>
 <link>https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&amp;smid=url-share</link>
@@ -87,9 +107,7 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5lw6kfafz2l</guid>
 <pubDate>Sat, 26 Dec 2026 20:10:42 +0000</pubDate>
 <description>From www.highcaffeinecontent.com</description>
-<content:encoded><![CDATA[<p><img src="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" alt="" /></p><p>From www.highcaffeinecontent.com</p>]]></content:encoded>
-<media:content url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" medium="image" />
-<media:thumbnail url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" />
+<content:encoded><![CDATA[<p>From www.highcaffeinecontent.com</p>]]></content:encoded>
 </item>
 <item>
 <title>Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)</title>
@@ -864,22 +882,6 @@
 <content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" alt="" /></p><p>Watch now (71 mins) | The most important and neglected trend in AI.</p>]]></content:encoded>
 <media:content url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" medium="image" />
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" />
-</item>
-<item>
-<title>Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times)</title>
-<link>https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cz7b4bn22g</guid>
-<pubDate>Wed, 23 Dec 2026 07:10:50 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh&#x27;s &quot;Hot&quot; list (JFrog Security Research)</title>
-<link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5cu6p33j62e</guid>
-<pubDate>Wed, 23 Dec 2026 05:41:02 +0000</pubDate>
-<description>JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.</description>
-<content:encoded><![CDATA[<p>JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
