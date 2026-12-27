@@ -5,8 +5,34 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 18:42:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:40:56 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Trump says he won&#x27;t sign the chip export bill, which passed unanimously, because it does &quot;serious damage&quot; to US-China ties, but will let it move forward (Kevin Liptak/CNN)</title>
+<link>https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5onmjf3rn2o</guid>
+<pubDate>Sun, 27 Dec 2026 22:15:26 +0000</pubDate>
+<description>President Donald Trump is backtracking on his previous pledge to sign a bill limiting the export of advanced chips to China, saying on Sunday that it was unnecessary and could damage the US relationship with China.</description>
+<content:encoded><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309587385-20261227213648441.jpg?c=16x9&amp;q=w_800,c_fill" alt="" /></p><p>President Donald Trump is backtracking on his previous pledge to sign a bill limiting the export of advanced chips to China, saying on Sunday that it was unnecessary and could damage the US relationship with China.</p>]]></content:encoded>
+<media:content url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309587385-20261227213648441.jpg?c=16x9&amp;q=w_800,c_fill" medium="image" />
+<media:thumbnail url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309587385-20261227213648441.jpg?c=16x9&amp;q=w_800,c_fill" />
+</item>
+<item>
+<title>Sources: a text sent on Trump&#x27;s behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan &quot;inevitable&quot;, days after he said he&#x27;d sign it (Alex Isenstadt/Axios)</title>
+<link>https://www.axios.com/2026/12/27/trump-china-taiwan-invasion</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5oillupar2t</guid>
+<pubDate>Sun, 27 Dec 2026 20:45:27 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)</title>
+<link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ogvxk3vo2a</guid>
+<pubDate>Sun, 27 Dec 2026 20:15:27 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Florida&#x27;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)</title>
 <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
@@ -854,34 +880,6 @@
 <pubDate>Wed, 23 Dec 2026 09:20:58 +0000</pubDate>
 <description>From www.reuters.com</description>
 <content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models&#x27; capabilities 11.2 months later on average (Avery Yen/Epoch AI)</title>
-<link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5d7my3cz32v</guid>
-<pubDate>Wed, 23 Dec 2026 09:05:52 +0000</pubDate>
-<description>Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.</description>
-<content:encoded><![CDATA[<p><img src="https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png" alt="" /></p><p>Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.</p>]]></content:encoded>
-<media:content url="https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png" medium="image" />
-<media:thumbnail url="https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png" />
-</item>
-<item>
-<title>PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times)</title>
-<link>https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5d7337ufl2l</guid>
-<pubDate>Wed, 23 Dec 2026 08:55:52 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast)</title>
-<link>https://www.dwarkesh.com/p/sergey-levine-2</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5d2m3pmdg2e</guid>
-<pubDate>Wed, 23 Dec 2026 07:35:54 +0000</pubDate>
-<description>Watch now (71 mins) | The most important and neglected trend in AI.</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" alt="" /></p><p>Watch now (71 mins) | The most important and neglected trend in AI.</p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" medium="image" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!6ATc!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4662:0.5!/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F230458923%2F6f8b924a-0950-4458-b198-ebaa4d400f9f%2Ftranscoded-1797959649.png" />
 </item>
 </channel>
 </rss>
