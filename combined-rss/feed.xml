@@ -5,8 +5,50 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 23:06:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 02:48:32 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/699f780c12092dd5b410.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ozxwfanz2o</guid>
+<pubDate>Mon, 28 Dec 2026 01:56:34 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company" rel="related" type="text/html" />
+<description>Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" alt="" /></p><p>Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.</p><p><a href="https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" medium="image" type="image/png" />
+<media:thumbnail url="https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" />
+<enclosure url="https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" type="image/png" length="0" />
+</item>
+<item>
+<title>A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/754a507ec2f184ad4b27.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ovysitql2g</guid>
+<pubDate>Mon, 28 Dec 2026 00:45:29 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T" rel="related" type="text/html" />
+<description>Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons. Critics say he is driving off jobs; supporters say he is filling a void Washington won’t.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-38823110%2Fsocial" alt="" /></p><p>Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons. Critics say he is driving off jobs; supporters say he is filling a void Washington won’t.</p><p><a href="https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-38823110%2Fsocial" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-38823110%2Fsocial" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-38823110%2Fsocial" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/16d8b830148a388d947a.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5oqgjmme32t</guid>
+<pubDate>Sun, 27 Dec 2026 23:05:46 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says" rel="related" type="text/html" />
+<description>Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FilKnP8h85YkQ%2Fv1%2F1200x805.jpg" alt="" /></p><p>Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FilKnP8h85YkQ%2Fv1%2F1200x805.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FilKnP8h85YkQ%2Fv1%2F1200x805.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FilKnP8h85YkQ%2Fv1%2F1200x805.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Trump says he won't sign the chip export bill, which passed unanimously, because it does "serious damage" to US-China ties, but will let it move forward (Kevin Liptak/CNN)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ea8f0dbdf2337267822b.html</link>
@@ -212,10 +254,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" rel="related" type="text/html" />
 <description>Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it’s a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.</description>
-<content:encoded><![CDATA[<p><img src="https://hccdata.s3.amazonaws.com/blog/20261224-iPhone.jpg" alt="" /></p><p>Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it’s a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.</p><p><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://hccdata.s3.amazonaws.com/blog/20261224-iPhone.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://hccdata.s3.amazonaws.com/blog/20261224-iPhone.jpg" />
-<enclosure url="https://hccdata.s3.amazonaws.com/blog/20261224-iPhone.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" alt="" /></p><p>Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it’s a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.</p><p><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" />
+<enclosure url="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)</title>
@@ -446,8 +488,11 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/" rel="related" type="text/html" />
-<description>China threatens "resolute countermeasures" if Trump signs the chip controls bill; Trump earlier played down risks, saying "China and I have a good relationship" (Reuters)</description>
-<content:encoded><![CDATA[<p>China threatens "resolute countermeasures" if Trump signs the chip controls bill; Trump earlier played down risks, saying "China and I have a good relationship" (Reuters)</p><p><a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/">Open Original Article</a></p>]]></content:encoded>
+<description>His comments drew a warning of countermeasures from Beijing and ‌raised the prospect of renewed trade tensions between the world's two biggest economies.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>His comments drew a warning of countermeasures from Beijing and ‌raised the prospect of renewed trade tensions between the world's two biggest economies.</p><p><a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)</title>
@@ -798,48 +843,6 @@
 <media:content url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" />
 <enclosure url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a6dd26e2925d31230baf.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fkjhjosj2o</guid>
-<pubDate>Thu, 24 Dec 2026 07:26:05 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" rel="related" type="text/html" />
-<description>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</description>
-<content:encoded><![CDATA[<p><img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" alt="" /></p><p>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p><p><a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" medium="image" type="image/png" />
-<media:thumbnail url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" />
-<enclosure url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" type="image/png" length="0" />
-</item>
-<item>
-<title>A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues "proved in Lean" labels mask major gaps (Symbolic Software)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d9b9c1be5ee8a29ebb00.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fkaalrha2v</guid>
-<pubDate>Thu, 24 Dec 2026 07:20:55 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" rel="related" type="text/html" />
-<description>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</description>
-<content:encoded><![CDATA[<p><img src="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" alt="" /></p><p>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</p><p><a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" medium="image" type="image/png" />
-<media:thumbnail url="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" />
-<enclosure url="https://symbolic.software/og/post_hu_7161c36d29a49b0c.png" type="image/png" length="0" />
-</item>
-<item>
-<title>New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/a4b9fe733dc4a7daec16.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fjfejb7n2r</guid>
-<pubDate>Thu, 24 Dec 2026 07:05:54 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef" rel="related" type="text/html" />
-<description>New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer</p><p><a href="https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fe978690a-7746-4fe8-93a4-d9b83a0e70a1.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>They Just Solved 360° visual representations with JEPA</title>
