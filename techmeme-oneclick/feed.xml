@@ -5,8 +5,42 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 03:16:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:18:26 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5shyuqgux2r</guid>
+<pubDate>Tue, 29 Dec 2026 10:45:37 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Windows 3.1&#x27;s source code seems to have leaked on the Internet Archive; developers say it is Microsoft&#x27;s March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)</title>
+<link>https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sef4zzx72t</guid>
+<pubDate>Tue, 29 Dec 2026 09:40:54 +0000</pubDate>
+<description>More than 34 years after its launch, Microsoft&#x27;s original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD switches, cut audio, and a joking note about Gabe Newell.</description>
+<content:encoded><![CDATA[<p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" alt="" /></p><p>More than 34 years after its launch, Microsoft&#x27;s original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD switches, cut audio, and a joking note about Gabe Newell.</p>]]></content:encoded>
+<media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" medium="image" />
+<media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" />
+</item>
+<item>
+<title>A look at Ohio State&#x27;s bet on an &quot;AI first&quot; curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5s3ywnzb62w</guid>
+<pubDate>Tue, 29 Dec 2026 07:10:54 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)</title>
+<link>https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rqjpvvod25</guid>
+<pubDate>Tue, 29 Dec 2026 03:45:33 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Anthropic removes a Claude Desktop &quot;fraud prevention&quot; test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)</title>
 <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
@@ -308,8 +342,10 @@
 <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5nzir5nmo2v</guid>
 <pubDate>Sun, 27 Dec 2026 16:15:26 +0000</pubDate>
-<description>From deepmind.google</description>
-<content:encoded><![CDATA[<p>From deepmind.google</p>]]></content:encoded>
+<description>Preventing the use of Gemini for breaking widely used cryptographic schemes</description>
+<content:encoded><![CDATA[<p><img src="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" alt="" /></p><p>Preventing the use of Gemini for breaking widely used cryptographic schemes</p>]]></content:encoded>
+<media:content url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" medium="image" />
+<media:thumbnail url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" />
 </item>
 <item>
 <title>Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)</title>
@@ -391,9 +427,7 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5lw6kfafz2l</guid>
 <pubDate>Sat, 26 Dec 2026 20:10:42 +0000</pubDate>
 <description>From www.highcaffeinecontent.com</description>
-<content:encoded><![CDATA[<p><img src="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" alt="" /></p><p>From www.highcaffeinecontent.com</p>]]></content:encoded>
-<media:content url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" medium="image" />
-<media:thumbnail url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" />
+<content:encoded><![CDATA[<p>From www.highcaffeinecontent.com</p>]]></content:encoded>
 </item>
 <item>
 <title>Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)</title>
@@ -842,42 +876,6 @@
 <content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg" alt="" /></p><p>Amazon agreed to pay $3.25 million and audit its safety screening after Washington state found illegal levels of lead and cadmium in children&#x27;s products on its site. The state bought the products in 2019 and 2021 to check compliance with an earlier agreement.</p>]]></content:encoded>
 <media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg" medium="image" />
 <media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg" />
-</item>
-<item>
-<title>METR: agents powered by Anthropic&#x27;s Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)</title>
-<link>https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5f6j3p6aw2o</guid>
-<pubDate>Thu, 24 Dec 2026 03:51:08 +0000</pubDate>
-<description>Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations</description>
-<content:encoded><![CDATA[<p><img src="https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=98ece2b69a1ac1de7e307de1b1712ae7" alt="" /></p><p>Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations</p>]]></content:encoded>
-<media:content url="https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=98ece2b69a1ac1de7e307de1b1712ae7" medium="image" />
-<media:thumbnail url="https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=98ece2b69a1ac1de7e307de1b1712ae7" />
-</item>
-<item>
-<title>Larry Ellison&#x27;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)</title>
-<link>http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5eyvvj2sc2g</guid>
-<pubDate>Thu, 24 Dec 2026 02:10:55 +0000</pubDate>
-<description>From www.forbes.com</description>
-<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)</title>
-<link>https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ew4l2u272w</guid>
-<pubDate>Thu, 24 Dec 2026 01:20:58 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG&#x27;s November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)</title>
-<link>https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5eu64digg2r</guid>
-<pubDate>Thu, 24 Dec 2026 00:46:02 +0000</pubDate>
-<description>The end to the lawsuits targeting privacy concerns against the popular online community and the Big Three automaker comes as Ken Paxton prepares to leave the attorney general’s office.</description>
-<content:encoded><![CDATA[<p><img src="https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20240624-Roblox-REUTERS.jpg?fit=2560%2C1920&amp;ssl=1&amp;quality=100&amp;w=1200&amp;h=630" alt="" /></p><p>The end to the lawsuits targeting privacy concerns against the popular online community and the Big Three automaker comes as Ken Paxton prepares to leave the attorney general’s office.</p>]]></content:encoded>
-<media:content url="https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20240624-Roblox-REUTERS.jpg?fit=2560%2C1920&amp;ssl=1&amp;quality=100&amp;w=1200&amp;h=630" medium="image" />
-<media:thumbnail url="https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20240624-Roblox-REUTERS.jpg?fit=2560%2C1920&amp;ssl=1&amp;quality=100&amp;w=1200&amp;h=630" />
 </item>
 </channel>
 </rss>
