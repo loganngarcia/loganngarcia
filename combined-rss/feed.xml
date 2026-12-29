@@ -5,8 +5,36 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:01:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:38:58 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/02098b1a61cb41f2b295.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rjnhzty62o</guid>
+<pubDate>Tue, 29 Dec 2026 01:42:23 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" rel="related" type="text/html" />
+<description>We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.</description>
+<content:encoded><![CDATA[<p><img src="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" alt="" /></p><p>We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.</p><p><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" medium="image" type="image/png" />
+<media:thumbnail url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" />
+<enclosure url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e9a076c9b18d25182a8e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rgrpz44q2e</guid>
+<pubDate>Tue, 29 Dec 2026 00:51:04 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1" rel="related" type="text/html" />
+<description>Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers</p><p><a href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/919cf138cf122381aa75.html</link>
@@ -713,10 +741,10 @@
 <category>Techmeme</category>
 <atom:link href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era" rel="related" type="text/html" />
 <description>Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it’s a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.highcaffeinecontent.com%2Fimages%2FHCC_logo_256x160.jpg" alt="" /></p><p>Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it’s a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.</p><p><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.highcaffeinecontent.com%2Fimages%2FHCC_logo_256x160.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.highcaffeinecontent.com%2Fimages%2FHCC_logo_256x160.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.highcaffeinecontent.com%2Fimages%2FHCC_logo_256x160.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" alt="" /></p><p>Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it’s a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.</p><p><a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" />
+<enclosure url="https://highcaffeinecontent.com/blog/images/20261224-iPhone.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)</title>
@@ -924,34 +952,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/67097f57a6b9a89783ca.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5isz2pkv42j</guid>
-<pubDate>Fri, 25 Dec 2026 14:35:58 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe" rel="related" type="text/html" />
-<description>Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.</description>
-<content:encoded><![CDATA[<p><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" alt="" /></p><p>Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.</p><p><a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" medium="image" type="image/png" />
-<media:thumbnail url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" />
-<enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" type="image/png" length="0" />
-</item>
-<item>
-<title>China threatens "resolute countermeasures" if Trump signs the chip controls bill; Trump earlier played down risks, saying "China and I have a good relationship" (Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/dbfcaab286e0999de28d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5is66ow5k2g</guid>
-<pubDate>Fri, 25 Dec 2026 14:20:56 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/" rel="related" type="text/html" />
-<description>His comments drew a warning of countermeasures from Beijing and ‌raised the prospect of renewed trade tensions between the world's two biggest economies.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>His comments drew a warning of countermeasures from Beijing and ‌raised the prospect of renewed trade tensions between the world's two biggest economies.</p><p><a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRS5EJNYMEROPRJKKP3LDFPP63Q.jpg%3Fauth%3D96d8e6cee1f86f9e5b5ba4bd41bf719a78307690857fe28fa72139f9736b7a1c%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>They Just Solved 360° visual representations with JEPA</title>
@@ -2032,20 +2032,6 @@
 <enclosure url="https://img.alicdn.com/imgextra/i3/O1CN01jzXzt71RYqOIWUmj4_!!6000000002124-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
-<title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
-<guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotnav" rel="related" type="text/html" />
-<description>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" alt="" /></p><p>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</p><p><a href="https://qwen.ai/blog?id=qwen-robotnav">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
 <title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
 <guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
@@ -2072,6 +2058,20 @@
 <media:content url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01tCtYQc1DfLOL4aayA_!!6000000000243-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bf9d107d60e22e20fc60.html</link>
+<guid isPermaLink="false">combined:bae2852c27225ecef3b8bf77c00d73df697d5798</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotnav" rel="related" type="text/html" />
+<description>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" alt="" /></p><p>Agentic navigation systems require a base navigation model with a configurable navigation context protocol: instruction following, object search, target tracking, and autonomous driving share the same perception-planning backbone yet demand fundamentally different context strategies for consuming the visual stream. Like the Model Context Protocol for LLM tool use, a navigation model needs a standa</p><p><a href="https://qwen.ai/blog?id=qwen-robotnav">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
