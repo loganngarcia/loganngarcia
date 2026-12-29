@@ -5,8 +5,92 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 03:38:58 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:40:03 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b9d825587d9b69dc4a93.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5shyuqgux2r</guid>
+<pubDate>Tue, 29 Dec 2026 10:45:37 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value" rel="related" type="text/html" />
+<description>Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" alt="" /></p><p>Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/89f26e2a44491c10a8c6.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sef4zzx72t</guid>
+<pubDate>Tue, 29 Dec 2026 09:40:54 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html" rel="related" type="text/html" />
+<description>More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD switches, cut audio, and a joking note about Gabe Newell.</description>
+<content:encoded><![CDATA[<p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" alt="" /></p><p>More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD switches, cut audio, and a joking note about Gabe Newell.</p><p><a href="https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" />
+<enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Ant Group's Robbyant Raises RMB 6 Billion Series A for Robot AI Models</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8f031adb0198bb69b390.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/robbyant-rmb-6-billion-series-a</guid>
+<pubDate>Tue, 29 Dec 2026 08:26:28 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/robbyant-rmb-6-billion-series-a" rel="related" type="text/html" />
+<description>The round, worth about $895 million, drew more than 20 investors, including Lens Technology and China Telecom's AI fund. Robbyant did not disclose a valuation.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lingbot-touch-launch-video-padlock-tN918OGM8NCrjXEkCXg8xM6HGeyYav.webp" alt="" /></p><p>The round, worth about $895 million, drew more than 20 investors, including Lens Technology and China Telecom's AI fund. Robbyant did not disclose a valuation.</p><p><a href="https://www.humanoidsdaily.com/news/robbyant-rmb-6-billion-series-a">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lingbot-touch-launch-video-padlock-tN918OGM8NCrjXEkCXg8xM6HGeyYav.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lingbot-touch-launch-video-padlock-tN918OGM8NCrjXEkCXg8xM6HGeyYav.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lingbot-touch-launch-video-padlock-tN918OGM8NCrjXEkCXg8xM6HGeyYav.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>A look at Ohio State's bet on an "AI first" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3c3ec04cdc6d121f2b6b.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5s3ywnzb62w</guid>
+<pubDate>Tue, 29 Dec 2026 07:10:54 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22" rel="related" type="text/html" />
+<description>Universities say they need to embrace AI to stay relevant. Students and faculty struggle to figure out what that means for learning.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-71650390%2Fsocial" alt="" /></p><p>Universities say they need to embrace AI to stay relevant. Students and faculty struggle to figure out what that means for learning.</p><p><a href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-71650390%2Fsocial" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-71650390%2Fsocial" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-71650390%2Fsocial" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>AGIBOT Unveils NORA, a Humanoid Performer With Up to 103 Degrees of Freedom</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ebe2c591bf48e934da5e.html</link>
+<guid isPermaLink="false">https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer</guid>
+<pubDate>Tue, 29 Dec 2026 06:30:00 +0000</pubDate>
+<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
+<category>Humanoids Daily</category>
+<atom:link href="https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer" rel="related" type="text/html" />
+<description>AGIBOT's 1.74-meter NORA can sing, dance and remember visitors, the company says. The robot is a concept model, with a commercial version expected in 2027.</description>
+<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" alt="" /></p><p>AGIBOT's 1.74-meter NORA can sing, dance and remember visitors, the company says. The robot is a concept model, with a commercial version expected in 2027.</p><p><a href="https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" medium="image" type="image/webp" />
+<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" />
+<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" type="image/webp" length="0" />
+</item>
+<item>
+<title>Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2bbcaa5989d9a33de5a1.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rqjpvvod25</guid>
+<pubDate>Tue, 29 Dec 2026 03:45:33 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/" rel="related" type="text/html" />
+<description>Chinese AI ​company Robbyant, founded by fintech firm Ant Group, ‌said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Chinese AI ​company Robbyant, founded by fintech firm Ant Group, ‌said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.</p><p><a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/02098b1a61cb41f2b295.html</link>
@@ -127,8 +211,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/" rel="related" type="text/html" />
-<description>The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military, handing one of Beijing's leading ​chipmakers a victory just as Washington tries t...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUM6NUWO6VZLYHOAGK5YK43LAZI.jpg%3Fauth%3De2994487178747263b1e825d0e50cf85347973f07db407b447fe09c75fe9735b%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military, handing one of Beijing's leading ​chipmakers a victory just as Washington tries t...</p><p><a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">Open Original Article</a></p>]]></content:encoded>
+<description>The notice did not say that CXMT had been cleared of the allegations that led to ⁠its designation.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUM6NUWO6VZLYHOAGK5YK43LAZI.jpg%3Fauth%3De2994487178747263b1e825d0e50cf85347973f07db407b447fe09c75fe9735b%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The notice did not say that CXMT had been cleared of the allegations that led to ⁠its designation.</p><p><a href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUM6NUWO6VZLYHOAGK5YK43LAZI.jpg%3Fauth%3De2994487178747263b1e825d0e50cf85347973f07db407b447fe09c75fe9735b%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUM6NUWO6VZLYHOAGK5YK43LAZI.jpg%3Fauth%3De2994487178747263b1e825d0e50cf85347973f07db407b447fe09c75fe9735b%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FUM6NUWO6VZLYHOAGK5YK43LAZI.jpg%3Fauth%3De2994487178747263b1e825d0e50cf85347973f07db407b447fe09c75fe9735b%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
@@ -170,10 +254,10 @@
 <category>Techmeme</category>
 <atom:link href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled" rel="related" type="text/html" />
 <description>I am a fan of both Opus 5.6 and Astra 6.3.</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" alt="" /></p><p>I am a fan of both Opus 5.6 and Astra 6.3.</p><p><a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" medium="image" type="image/png" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" />
-<enclosure url="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" type="image/png" length="0" />
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wL__%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" alt="" /></p><p>I am a fan of both Opus 5.6 and Astra 6.3.</p><p><a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wL__%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wL__%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21wL__%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)</title>
@@ -404,8 +488,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink" rel="related" type="text/html" />
-<description>From scripted romance games to customized chatbots, virtual lovers are offering women emotional connection without the friction of human relationships.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA.5ojuG9nyU%2Fv0%2F1200x838.jpg" alt="" /></p><p>From scripted romance games to customized chatbots, virtual lovers are offering women emotional connection without the friction of human relationships.</p><p><a href="https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink">Open Original Article</a></p>]]></content:encoded>
+<description>[Skip to…</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA.5ojuG9nyU%2Fv0%2F1200x838.jpg" alt="" /></p><p>[Skip to…</p><p><a href="https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE4OTI0NSwiZXhwIjoxNzk4Nzk0MDQ1LCJhcnRpY2xlSWQiOiJUUUg0NFRLR1pBSk0wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.DxPZhQgHiIbc8SmE1bAlDFDQKTrgJO2oCcEj_P1MvSE&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA.5ojuG9nyU%2Fv0%2F1200x838.jpg" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA.5ojuG9nyU%2Fv0%2F1200x838.jpg" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiA.5ojuG9nyU%2Fv0%2F1200x838.jpg" type="image/jpeg" length="0" />
@@ -656,8 +740,8 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin" rel="related" type="text/html" />
-<description>From China’s payment systems to Japanese government data, hackers attacked new targets over the holiday weekend across Asia even as regulators and companies stepped up vigilance during the festive period.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" alt="" /></p><p>From China’s payment systems to Japanese government data, hackers attacked new targets over the holiday weekend across Asia even as regulators and companies stepped up vigilance during the festive period.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">Open Original Article</a></p>]]></content:encoded>
+<description>[Skip to content](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin#that-jump-content--default)</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" alt="" /></p><p>[Skip to content](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin#that-jump-content--default)</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fs3%2Flightsaber%2F_next%2Fstatic%2Fmedia%2Fsocial-default.d7363fa9.png" type="image/jpeg" length="0" />
@@ -896,62 +980,6 @@
 <atom:link href="https://x.com/wufang40615703/status/2136311263143874671" rel="related" type="text/html" />
 <description>A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us. We only caught this after manually inspecting individual samples. Restoring the missing information substantially…</description>
 <content:encoded><![CDATA[<p>A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us. We only caught this after manually inspecting individual samples. Restoring the missing information substantially…</p><p><a href="https://x.com/wufang40615703/status/2136311263143874671">Open Original Article</a></p>]]></content:encoded>
-</item>
-<item>
-<title>New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bdc36d07f04168f2592a.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jis7ivsh2e</guid>
-<pubDate>Fri, 25 Dec 2026 21:05:50 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.noahpinion.blog/p/export-controls-can-help-prevent" rel="related" type="text/html" />
-<description>And in the long run, they will make the U.S. more resilient.</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" alt="" /></p><p>And in the long run, they will make the U.S. more resilient.</p><p><a href="https://www.noahpinion.blog/p/export-controls-can-help-prevent">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" />
-<enclosure url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/4a3ad37d1c0fc8acb40d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jcezbxhw2j</guid>
-<pubDate>Fri, 25 Dec 2026 19:11:05 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/" rel="related" type="text/html" />
-<description>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.</description>
-<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" alt="" /></p><p>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.</p><p><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" />
-<enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d31b9f0d01cb3411addf.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5j4jgl2md23</guid>
-<pubDate>Fri, 25 Dec 2026 17:26:11 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&amp;sharetype=gift&amp;token=9562a1b8-c24d-4085-b78e-9e32594bc7e4" rel="related" type="text/html" />
-<description>Beijing is betting heavily on the technology but concerns of a bubble are emerging</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4577f848-b9bf-4b18-a99b-5f05ca69d59e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Beijing is betting heavily on the technology but concerns of a bubble are emerging</p><p><a href="https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&amp;sharetype=gift&amp;token=9562a1b8-c24d-4085-b78e-9e32594bc7e4">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4577f848-b9bf-4b18-a99b-5f05ca69d59e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4577f848-b9bf-4b18-a99b-5f05ca69d59e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F4577f848-b9bf-4b18-a99b-5f05ca69d59e.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3d5fc719c242dd059d6d.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5iwdwoedr2g</guid>
-<pubDate>Fri, 25 Dec 2026 15:35:43 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&amp;segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&amp;shareType=enterprise&amp;shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367" rel="related" type="text/html" />
-<description>The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI</p><p><a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&amp;segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&amp;shareType=enterprise&amp;shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>They Just Solved 360° visual representations with JEPA</title>
@@ -1318,20 +1346,6 @@
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/hyundai-wia-carbonsix-film-peeling-wheel-eirfW0sa3q82JQWV2qF0Jpy6YH1ZYa.webp" type="image/webp" length="0" />
 </item>
 <item>
-<title>Bigwave Robotics Puts UBTECH's Walker S2 to Work Feeding a Camshaft Straightening Machine in Korea</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/37ba8a41adc37cd0158a.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/bigwave-robotics-ubtech-walker-s2-korea-engine-parts-line</guid>
-<pubDate>Tue, 15 Dec 2026 20:10:17 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/bigwave-robotics-ubtech-walker-s2-korea-engine-parts-line" rel="related" type="text/html" />
-<description>The Korean integrator had a single Walker S2 load camshafts into a straightening machine, signal its PLC and walk about 10 meters to stack the finished parts. The customer, trial length and cycle times have not been disclosed.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/bigwave-walker-s2-straightening-cell-layout-RajQ0CKXBfzAVePQj2WTvyGUKZW3wV.webp" alt="" /></p><p>The Korean integrator had a single Walker S2 load camshafts into a straightening machine, signal its PLC and walk about 10 meters to stack the finished parts. The customer, trial length and cycle times have not been disclosed.</p><p><a href="https://www.humanoidsdaily.com/news/bigwave-robotics-ubtech-walker-s2-korea-engine-parts-line">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/bigwave-walker-s2-straightening-cell-layout-RajQ0CKXBfzAVePQj2WTvyGUKZW3wV.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/bigwave-walker-s2-straightening-cell-layout-RajQ0CKXBfzAVePQj2WTvyGUKZW3wV.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/bigwave-walker-s2-straightening-cell-layout-RajQ0CKXBfzAVePQj2WTvyGUKZW3wV.webp" type="image/webp" length="0" />
-</item>
-<item>
 <title>MiniMax M4 Just Made Frontier LLM on Chinese Chips Viable</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/adf969bde41f8cfb8377.html</link>
 <guid isPermaLink="false">combined:d5d2b329040905f993d84e144c3877245adf1083</guid>
@@ -1344,20 +1358,6 @@
 <media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" medium="image" type="image/png" />
 <media:thumbnail url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" />
 <enclosure url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/ad614f5f-ebce-4d58-be08-bf2849343674/issue_138.png?t=1797350349" type="image/png" length="0" />
-</item>
-<item>
-<title>This Week in Humanoids: Black Forest Labs Buys Mimic, GPT-6.3 on Real Humanoids and Digit 5 Heads to CES</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/c24ed0c5b56a08c05062.html</link>
-<guid isPermaLink="false">https://www.humanoidsdaily.com/news/weekly-newsletter-black-forest-labs-mimic-gpt-6-3-december-15</guid>
-<pubDate>Tue, 15 Dec 2026 17:02:12 +0000</pubDate>
-<source url="https://www.humanoidsdaily.com/">Humanoids Daily</source>
-<category>Humanoids Daily</category>
-<atom:link href="https://www.humanoidsdaily.com/news/weekly-newsletter-black-forest-labs-mimic-gpt-6-3-december-15" rel="related" type="text/html" />
-<description>Our December 15 newsletter covers Black Forest Labs’ acquisition of Mimic, GPT-6.3 Astra’s first robotics tests, Jared Kaplan’s 2027 prediction, Digit 5’s CES premiere and GENE.01 entering batch production.</description>
-<content:encoded><![CDATA[<p><img src="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-15-collage-mbjWBWX1Uji9B0ODjAszCU8U7e0lQP.webp" alt="" /></p><p>Our December 15 newsletter covers Black Forest Labs’ acquisition of Mimic, GPT-6.3 Astra’s first robotics tests, Jared Kaplan’s 2027 prediction, Digit 5’s CES premiere and GENE.01 entering batch production.</p><p><a href="https://www.humanoidsdaily.com/news/weekly-newsletter-black-forest-labs-mimic-gpt-6-3-december-15">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-15-collage-mbjWBWX1Uji9B0ODjAszCU8U7e0lQP.webp" medium="image" type="image/webp" />
-<media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-15-collage-mbjWBWX1Uji9B0ODjAszCU8U7e0lQP.webp" />
-<enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/newsletter-2026-12-15-collage-mbjWBWX1Uji9B0ODjAszCU8U7e0lQP.webp" type="image/webp" length="0" />
 </item>
 <item>
 <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
@@ -1941,8 +1941,8 @@
 <source url="https://sherwood.news/">Sherwood News</source>
 <category>Sherwood News</category>
 <atom:link href="https://sherwood.news/markets/wendys-meme-stock-wallstreetbets-reddit-surge/" rel="related" type="text/html" />
-<description>From flipping burgers to being flipped by retail traders.…</description>
-<content:encoded><![CDATA[<p><img src="https://sherwoodnews.imgix.net/mwphzyq69oso/en-US/assets/files/472433274_richmond-ca-the-dining-room-sits-empty-at-a-wendys-restaurant-on-may-7-2015-in-richmond.jpg?auto=compress%2Cformat&amp;cs=srgb" alt="" /></p><p>From flipping burgers to being flipped by retail traders.…</p><p><a href="https://sherwood.news/markets/wendys-meme-stock-wallstreetbets-reddit-surge/">Open Original Article</a></p>]]></content:encoded>
+<description>[![Image 4: Markets](https://sherwoodnews.imgix.net/logos/shwd-markets.png?auto=compress%2Cformat&amp;cs=srgb&amp;fit=max&amp;w=3840)](https://sherwood.news/markets/wendys-meme-stock-wallstreetbets-reddit-surge/)</description>
+<content:encoded><![CDATA[<p><img src="https://sherwoodnews.imgix.net/mwphzyq69oso/en-US/assets/files/472433274_richmond-ca-the-dining-room-sits-empty-at-a-wendys-restaurant-on-may-7-2015-in-richmond.jpg?auto=compress%2Cformat&amp;cs=srgb" alt="" /></p><p>[![Image 4: Markets](https://sherwoodnews.imgix.net/logos/shwd-markets.png?auto=compress%2Cformat&amp;cs=srgb&amp;fit=max&amp;w=3840)](https://sherwood.news/markets/wendys-meme-stock-wallstreetbets-reddit-surge/)</p><p><a href="https://sherwood.news/markets/wendys-meme-stock-wallstreetbets-reddit-surge/">Open Original Article</a></p>]]></content:encoded>
 <media:content url="https://sherwoodnews.imgix.net/mwphzyq69oso/en-US/assets/files/472433274_richmond-ca-the-dining-room-sits-empty-at-a-wendys-restaurant-on-may-7-2015-in-richmond.jpg?auto=compress%2Cformat&amp;cs=srgb" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://sherwoodnews.imgix.net/mwphzyq69oso/en-US/assets/files/472433274_richmond-ca-the-dining-room-sits-empty-at-a-wendys-restaurant-on-may-7-2015-in-richmond.jpg?auto=compress%2Cformat&amp;cs=srgb" />
 <enclosure url="https://sherwoodnews.imgix.net/mwphzyq69oso/en-US/assets/files/472433274_richmond-ca-the-dining-room-sits-empty-at-a-wendys-restaurant-on-may-7-2015-in-richmond.jpg?auto=compress%2Cformat&amp;cs=srgb" type="image/jpeg" length="0" />
@@ -2032,20 +2032,6 @@
 <enclosure url="https://img.alicdn.com/imgextra/i3/O1CN01jzXzt71RYqOIWUmj4_!!6000000002124-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
-<title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
-<guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotworld" rel="related" type="text/html" />
-<description>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" alt="" /></p><p>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</p><p><a href="https://qwen.ai/blog?id=qwen-robotworld">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
 <title>Qwen-RobotManip: Alignment Unlocks Scale for Robotic Manipulation Foundation Models</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7811be57258b7e177b45.html</link>
 <guid isPermaLink="false">combined:db3b2372f7c42dac69f51340c87df46dd96a6137</guid>
@@ -2072,6 +2058,20 @@
 <media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
+<guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotworld" rel="related" type="text/html" />
+<description>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" alt="" /></p><p>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</p><p><a href="https://qwen.ai/blog?id=qwen-robotworld">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
