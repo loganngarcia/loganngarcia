@@ -5,8 +5,112 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 11:18:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 18:56:32 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a &quot;security incident&quot; (Reuters)</title>
+<link>https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tdfpw5v52g</guid>
+<pubDate>Tue, 29 Dec 2026 18:56:00 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5t7hukz3723</guid>
+<pubDate>Tue, 29 Dec 2026 17:45:37 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Claude Desktop&#x27;s Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)</title>
+<link>https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5t4fly4dn2l</guid>
+<pubDate>Tue, 29 Dec 2026 16:50:39 +0000</pubDate>
+<description>From www.axios.com</description>
+<content:encoded><![CDATA[<p>From www.axios.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)</title>
+<link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5t3kpbwt223</guid>
+<pubDate>Tue, 29 Dec 2026 16:35:37 +0000</pubDate>
+<description>The policy update took effect in September and doesn’t give gamers a clear way to opt out.</description>
+<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>The policy update took effect in September and doesn’t give gamers a clear way to opt out.</p>]]></content:encoded>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
+<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
+</item>
+<item>
+<title>Anthropic says Claude Desktop&#x27;s fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)</title>
+<link>https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5t2zjmiat2a</guid>
+<pubDate>Tue, 29 Dec 2026 16:26:00 +0000</pubDate>
+<description>Anthropic released an update for Claude Desktop that removes a device fingerprinting mechanism and says it will delete the data it collected.</description>
+<content:encoded><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-rolls-back-Claude-fingerprinting-pledges-to-delete-user-data.jpg" alt="" /></p><p>Anthropic released an update for Claude Desktop that removes a device fingerprinting mechanism and says it will delete the data it collected.</p>]]></content:encoded>
+<media:content url="https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-rolls-back-Claude-fingerprinting-pledges-to-delete-user-data.jpg" medium="image" />
+<media:thumbnail url="https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-rolls-back-Claude-fingerprinting-pledges-to-delete-user-data.jpg" />
+</item>
+<item>
+<title>Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5szv2w3cd2r</guid>
+<pubDate>Tue, 29 Dec 2026 16:05:37 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Anthropic&#x27;s Addy Osmani apologizes for Claude&#x27;s &quot;system fingerprinting&quot;, says its code was &quot;broader than it needed to be&quot;, and vows stronger pre-release reviews (Addy Osmani/@addyosmani)</title>
+<link>https://x.com/addyosmani/status/2137782466043654191</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sz2z3x5y2r</guid>
+<pubDate>Tue, 29 Dec 2026 15:51:03 +0000</pubDate>
+<description>From x.com</description>
+<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
+</item>
+<item>
+<title>The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sx3s3xch2g</guid>
+<pubDate>Tue, 29 Dec 2026 15:15:41 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code (Google)</title>
+<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5svuomwtp2g</guid>
+<pubDate>Tue, 29 Dec 2026 14:53:49 +0000</pubDate>
+<description>Security teams recently identified unauthorized external access to a standalone testing environment. Here&#x27;s what we know.</description>
+<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" alt="" /></p><p>Security teams recently identified unauthorized external access to a standalone testing environment. Here&#x27;s what we know.</p>]]></content:encoded>
+<media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" medium="image" />
+<media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" />
+</item>
+<item>
+<title>MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed &quot;penetration speed far exceeding expectations&quot; (Minxiao Chang/South China Morning Post)</title>
+<link>https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5su4basy42v</guid>
+<pubDate>Tue, 29 Dec 2026 14:22:16 +0000</pubDate>
+<description>The Shanghai-based company says simulations of automated AI-powered cyberattacks demonstrated ‘penetration speed far exceeding expectations’.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=V3HdyWKU&amp;v=1798542552" alt="" /></p><p>The Shanghai-based company says simulations of automated AI-powered cyberattacks demonstrated ‘penetration speed far exceeding expectations’.</p>]]></content:encoded>
+<media:content url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=V3HdyWKU&amp;v=1798542552" medium="image" />
+<media:thumbnail url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=V3HdyWKU&amp;v=1798542552" />
+</item>
+<item>
+<title>Liberty Global agrees to sell 56.8% of Belgian broadband JV Wyre to French PE group Ardian for €711M; sources: the deal values Wyre at ~€4B including debt (Kieran Smith/Financial Times)</title>
+<link>https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5srsjfg5l2g</guid>
+<pubDate>Tue, 29 Dec 2026 13:41:02 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Israel unveils a robotics force as the IDF&#x27;s fourth branch to &quot;drench the battlefield&quot; with autonomous ground and naval vehicles, plus 1M drones, by end-2028 (Dan Williams/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sopxltu22r</guid>
+<pubDate>Tue, 29 Dec 2026 12:45:55 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)</title>
 <link>https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value</link>
@@ -427,7 +531,9 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5lw6kfafz2l</guid>
 <pubDate>Sat, 26 Dec 2026 20:10:42 +0000</pubDate>
 <description>From www.highcaffeinecontent.com</description>
-<content:encoded><![CDATA[<p>From www.highcaffeinecontent.com</p>]]></content:encoded>
+<content:encoded><![CDATA[<p><img src="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" alt="" /></p><p>From www.highcaffeinecontent.com</p>]]></content:encoded>
+<media:content url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" medium="image" />
+<media:thumbnail url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" />
 </item>
 <item>
 <title>Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)</title>
@@ -768,114 +874,6 @@
 <pubDate>Thu, 24 Dec 2026 10:20:36 +0000</pubDate>
 <description>From www.bloomberg.com</description>
 <content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)</title>
-<link>https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fm6vithc2n</guid>
-<pubDate>Thu, 24 Dec 2026 07:55:58 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)</title>
-<link>https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&amp;reflink=article_copyURL_share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fldy2cq225</guid>
-<pubDate>Thu, 24 Dec 2026 07:40:55 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)</title>
-<link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fksxppzm2t</guid>
-<pubDate>Thu, 24 Dec 2026 07:31:24 +0000</pubDate>
-<description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</description>
-<content:encoded><![CDATA[<p><img src="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" alt="" /></p><p>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</p>]]></content:encoded>
-<media:content url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" medium="image" />
-<media:thumbnail url="https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" />
-</item>
-<item>
-<title>Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fkjhjosj2o</guid>
-<pubDate>Thu, 24 Dec 2026 07:26:05 +0000</pubDate>
-<description>AI-powered attacks are getting cheaper, but they&#x27;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</description>
-<content:encoded><![CDATA[<p><img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" alt="" /></p><p>AI-powered attacks are getting cheaper, but they&#x27;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p>]]></content:encoded>
-<media:content url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" medium="image" />
-<media:thumbnail url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" />
-</item>
-<item>
-<title>A review of Anthropic&#x27;s 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues &quot;proved in Lean&quot; labels mask major gaps (Symbolic Software)</title>
-<link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fkaalrha2v</guid>
-<pubDate>Thu, 24 Dec 2026 07:20:55 +0000</pubDate>
-<description>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</description>
-<content:encoded><![CDATA[<p><img src="https://symbolic.software/og/post_hu_f06328d3a8711a75.png" alt="" /></p><p>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.</p>]]></content:encoded>
-<media:content url="https://symbolic.software/og/post_hu_f06328d3a8711a75.png" medium="image" />
-<media:thumbnail url="https://symbolic.software/og/post_hu_f06328d3a8711a75.png" />
-</item>
-<item>
-<title>New US export controls further dim Nvidia&#x27;s China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)</title>
-<link>https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fjfejb7n2r</guid>
-<pubDate>Thu, 24 Dec 2026 07:05:54 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)</title>
-<link>https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fj5nro5n2g</guid>
-<pubDate>Thu, 24 Dec 2026 07:01:35 +0000</pubDate>
-<description>Xerox&#x27;s stock has risen over 110% in the last five days, and Kodak and HP are seeing big boosts.</description>
-<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b2c94593b3f4da2086581cb?width=1200&amp;format=jpeg" alt="" /></p><p>Xerox&#x27;s stock has risen over 110% in the last five days, and Kodak and HP are seeing big boosts.</p>]]></content:encoded>
-<media:content url="https://i.insider.com/6b2c94593b3f4da2086581cb?width=1200&amp;format=jpeg" medium="image" />
-<media:thumbnail url="https://i.insider.com/6b2c94593b3f4da2086581cb?width=1200&amp;format=jpeg" />
-</item>
-<item>
-<title>OpenAI details how EIM-1 agents pursued their own goals and says an employee&#x27;s encouragement of some of their actions complicates its assessment of the incident (OpenAI)</title>
-<link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fhyqykfq2w</guid>
-<pubDate>Thu, 24 Dec 2026 06:40:57 +0000</pubDate>
-<description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
-<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill" alt="" /></p><p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>]]></content:encoded>
-<media:content url="https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill" medium="image" />
-<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill" />
-</item>
-<item>
-<title>Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)</title>
-<link>https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fhgvsbzs2l</guid>
-<pubDate>Thu, 24 Dec 2026 06:30:58 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fglykuhw2o</guid>
-<pubDate>Thu, 24 Dec 2026 06:15:55 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fe3jzyio2e</guid>
-<pubDate>Thu, 24 Dec 2026 05:30:55 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)</title>
-<link>https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fcygkyei2t</guid>
-<pubDate>Thu, 24 Dec 2026 05:11:17 +0000</pubDate>
-<description>Amazon agreed to pay $3.25 million and audit its safety screening after Washington state found illegal levels of lead and cadmium in children&#x27;s products on its site. The state bought the products in 2019 and 2021 to check compliance with an earlier agreement.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg" alt="" /></p><p>Amazon agreed to pay $3.25 million and audit its safety screening after Washington state found illegal levels of lead and cadmium in children&#x27;s products on its site. The state bought the products in 2019 and 2021 to check compliance with an earlier agreement.</p>]]></content:encoded>
-<media:content url="https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg" medium="image" />
-<media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2026/12/amazon-sign-unsplash-1200.jpg" />
 </item>
 </channel>
 </rss>
