@@ -5,8 +5,26 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 20:47:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:16:39 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Anthropic removes a Claude Desktop &quot;fraud prevention&quot; test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)</title>
+<link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rjnhzty62o</guid>
+<pubDate>Tue, 29 Dec 2026 01:42:23 +0000</pubDate>
+<description>From support.claude.com</description>
+<content:encoded><![CDATA[<p><img src="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" alt="" /></p><p>From support.claude.com</p>]]></content:encoded>
+<media:content url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" medium="image" />
+<media:thumbnail url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" />
+</item>
+<item>
+<title>Rein Security says it was able to manipulate Amazon&#x27;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)</title>
+<link>https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rgrpz44q2e</guid>
+<pubDate>Tue, 29 Dec 2026 00:51:04 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
 <item>
 <title>An attacker breached Ansible&#x27;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)</title>
 <link>https://lava.security/blog/ansible-galaxy-compromise</link>
@@ -290,10 +308,8 @@
 <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5nzir5nmo2v</guid>
 <pubDate>Sun, 27 Dec 2026 16:15:26 +0000</pubDate>
-<description>Preventing the use of Gemini for breaking widely used cryptographic schemes</description>
-<content:encoded><![CDATA[<p><img src="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" alt="" /></p><p>Preventing the use of Gemini for breaking widely used cryptographic schemes</p>]]></content:encoded>
-<media:content url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" medium="image" />
-<media:thumbnail url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" />
+<description>From deepmind.google</description>
+<content:encoded><![CDATA[<p>From deepmind.google</p>]]></content:encoded>
 </item>
 <item>
 <title>Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)</title>
@@ -862,22 +878,6 @@
 <content:encoded><![CDATA[<p><img src="https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20240624-Roblox-REUTERS.jpg?fit=2560%2C1920&amp;ssl=1&amp;quality=100&amp;w=1200&amp;h=630" alt="" /></p><p>The end to the lawsuits targeting privacy concerns against the popular online community and the Big Three automaker comes as Ken Paxton prepares to leave the attorney general’s office.</p>]]></content:encoded>
 <media:content url="https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20240624-Roblox-REUTERS.jpg?fit=2560%2C1920&amp;ssl=1&amp;quality=100&amp;w=1200&amp;h=630" medium="image" />
 <media:thumbnail url="https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/20240624-Roblox-REUTERS.jpg?fit=2560%2C1920&amp;ssl=1&amp;quality=100&amp;w=1200&amp;h=630" />
-</item>
-<item>
-<title>A letter shows the SEC pressed Anthropic to use &quot;super intelligence&quot;, Trump&#x27;s preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)</title>
-<link>https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5et2i54722g</guid>
-<pubDate>Thu, 24 Dec 2026 00:26:06 +0000</pubDate>
-<description>From www.washingtonpost.com</description>
-<content:encoded><![CDATA[<p>From www.washingtonpost.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5er3oaxrr2t</guid>
-<pubDate>Wed, 23 Dec 2026 23:50:59 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
