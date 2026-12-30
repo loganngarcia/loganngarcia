@@ -5,8 +5,162 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:08:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 14:10:43 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)</title>
+<link>https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5vbovmold2e</guid>
+<pubDate>Wed, 30 Dec 2026 13:30:40 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Christopher Curry, co-founder of Acorn Computers, which built the first ARM processor and helped establish Arm Holdings as a spinoff, died on December 5 at 80 (Mick O&#x27;Hare/The Guardian)</title>
+<link>https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5vac7bzas2g</guid>
+<pubDate>Wed, 30 Dec 2026 13:05:40 +0000</pubDate>
+<description>Founder of Acorn Computers, builder of the BBC Micro system that gave many British school pupils their first taste of computing</description>
+<content:encoded><![CDATA[<p><img src="https://i.guim.co.uk/img/media/257a05393d7c7dad794395e761c1091ce18c03f5/573_0_4172_3337/master/4172.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=fa863450ee7cf5cf4f6e98f842ce9dc8" alt="" /></p><p>Founder of Acorn Computers, builder of the BBC Micro system that gave many British school pupils their first taste of computing</p>]]></content:encoded>
+<media:content url="https://i.guim.co.uk/img/media/257a05393d7c7dad794395e761c1091ce18c03f5/573_0_4172_3337/master/4172.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=fa863450ee7cf5cf4f6e98f842ce9dc8" medium="image" />
+<media:thumbnail url="https://i.guim.co.uk/img/media/257a05393d7c7dad794395e761c1091ce18c03f5/573_0_4172_3337/master/4172.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=fa863450ee7cf5cf4f6e98f842ce9dc8" />
+</item>
+<item>
+<title>Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)</title>
+<link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5v6mo3vxf2n</guid>
+<pubDate>Wed, 30 Dec 2026 12:35:43 +0000</pubDate>
+<description>今天，阿里巴巴ATH正式发布Qwen-Image-3.5，新一代图像生成与编辑一体模型。一盘象棋，从上海的弄堂一路下到千军万马的战场。写在纸上的地址逐字变长，孩子的衣着不断变化，一枚棋子又把我们带进另一个世界。先来看这支短片。Qwen-Image-3.5支持文生图、图生图和多轮连续编辑。相比上一代，模型生成图像更快，对指令的理解更准确，也更善于保留画面中不需要改动的部分。从电商和品牌广告到影视分镜、社</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png" alt="" /></p><p>今天，阿里巴巴ATH正式发布Qwen-Image-3.5，新一代图像生成与编辑一体模型。一盘象棋，从上海的弄堂一路下到千军万马的战场。写在纸上的地址逐字变长，孩子的衣着不断变化，一枚棋子又把我们带进另一个世界。先来看这支短片。Qwen-Image-3.5支持文生图、图生图和多轮连续编辑。相比上一代，模型生成图像更快，对指令的理解更准确，也更善于保留画面中不需要改动的部分。从电商和品牌广告到影视分镜、社</p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png" medium="image" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png" />
+</item>
+<item>
+<title>US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)</title>
+<link>https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5v5jgwvtf2w</guid>
+<pubDate>Wed, 30 Dec 2026 12:16:02 +0000</pubDate>
+<description>US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones. An obvious and widely-discussed flaw in this argument is that…</description>
+<content:encoded><![CDATA[<p><img src="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the/opengraph-image?ae1c0f8de50204e1" alt="" /></p><p>US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones. An obvious and widely-discussed flaw in this argument is that…</p>]]></content:encoded>
+<media:content url="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the/opengraph-image?ae1c0f8de50204e1" medium="image" />
+<media:thumbnail url="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the/opengraph-image?ae1c0f8de50204e1" />
+</item>
+<item>
+<title>Sources and docs detail the end of Jensen Huang and Alice Huang&#x27;s affair, as the US and Singapore probed Megaspeed; Jensen left Trump&#x27;s Beijing trip to meet her (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html?unlocked_article_code=1.b1E.yNvP.qJjKsKgTDKnS&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5v2ykgqvq2w</guid>
+<pubDate>Wed, 30 Dec 2026 11:30:47 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)</title>
+<link>https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uzvnmbru2v</guid>
+<pubDate>Wed, 30 Dec 2026 11:11:16 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian)</title>
+<link>https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uyzqvi6j2l</guid>
+<pubDate>Wed, 30 Dec 2026 10:55:40 +0000</pubDate>
+<description>Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’</description>
+<content:encoded><![CDATA[<p><img src="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" alt="" /></p><p>Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’</p>]]></content:encoded>
+<media:content url="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" medium="image" />
+<media:thumbnail url="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" />
+</item>
+<item>
+<title>Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)</title>
+<link>https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uwsdgqq323</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:44 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Filing: SK Hynix plans to spend ~$7B over two years on ASML&#x27;s DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uulcke4z2r</guid>
+<pubDate>Wed, 30 Dec 2026 09:36:00 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an &quot;intelligence takeoff,&quot; open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)</title>
+<link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ut5yruha2t</guid>
+<pubDate>Wed, 30 Dec 2026 09:10:40 +0000</pubDate>
+<description>From x.com</description>
+<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
+</item>
+<item>
+<title>How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs (Sune Engel Rasmussen/Wall Street Journal)</title>
+<link>https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?st=tDsxwv&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uq3o2hm42r</guid>
+<pubDate>Wed, 30 Dec 2026 08:15:40 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Backlash over Claude Desktop fraud prevention tech tests Anthropic&#x27;s safety pitch; CrowdStrike CEO George Kurtz said, &quot;Trust. Earned in drips. Lost in buckets.&quot; (Shikhar Gupta/CNBC)</title>
+<link>https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5unl7tyko2g</guid>
+<pubDate>Wed, 30 Dec 2026 07:30:41 +0000</pubDate>
+<description>Anthropic&#x27;s undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.</description>
+<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" alt="" /></p><p>Anthropic&#x27;s undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.</p>]]></content:encoded>
+<media:content url="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" medium="image" />
+<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" />
+</item>
+<item>
+<title>Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors (Wall Street Journal)</title>
+<link>https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5umzct2m72o</guid>
+<pubDate>Wed, 30 Dec 2026 07:20:40 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&amp;P 500 companies combined (Joshua Franklin/Financial Times)</title>
+<link>https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5umhjseum2o</guid>
+<pubDate>Wed, 30 Dec 2026 07:10:44 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)</title>
+<link>https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ulwovwxh2n</guid>
+<pubDate>Wed, 30 Dec 2026 07:01:19 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)</title>
+<link>https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uldnxpcd2w</guid>
+<pubDate>Wed, 30 Dec 2026 06:50:40 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>China accuses Taiwan of betraying its own interests over a US bill to curb Beijing&#x27;s access to advanced AI chips, saying it will hurt Taiwan&#x27;s chip supply chain (Reuters)</title>
+<link>https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ul2pqq4f2v</guid>
+<pubDate>Wed, 30 Dec 2026 06:45:40 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI&#x27;s custom Jalapeño data center chips developed with Broadcom (The Information)</title>
+<link>https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uj4mlb6723</guid>
+<pubDate>Wed, 30 Dec 2026 06:10:56 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Singapore faces a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in its digitally advanced economy (Bloomberg)</title>
 <link>https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats</link>
@@ -586,8 +740,10 @@
 <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5nzir5nmo2v</guid>
 <pubDate>Sun, 27 Dec 2026 16:15:26 +0000</pubDate>
-<description>From deepmind.google</description>
-<content:encoded><![CDATA[<p>From deepmind.google</p>]]></content:encoded>
+<description>Preventing the use of Gemini for breaking widely used cryptographic schemes</description>
+<content:encoded><![CDATA[<p><img src="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" alt="" /></p><p>Preventing the use of Gemini for breaking widely used cryptographic schemes</p>]]></content:encoded>
+<media:content url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" medium="image" />
+<media:thumbnail url="https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw" />
 </item>
 <item>
 <title>Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)</title>
@@ -669,9 +825,7 @@
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5lw6kfafz2l</guid>
 <pubDate>Sat, 26 Dec 2026 20:10:42 +0000</pubDate>
 <description>From www.highcaffeinecontent.com</description>
-<content:encoded><![CDATA[<p><img src="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" alt="" /></p><p>From www.highcaffeinecontent.com</p>]]></content:encoded>
-<media:content url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" medium="image" />
-<media:thumbnail url="https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg" />
+<content:encoded><![CDATA[<p>From www.highcaffeinecontent.com</p>]]></content:encoded>
 </item>
 <item>
 <title>Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)</title>
@@ -714,162 +868,6 @@
 <pubDate>Sat, 26 Dec 2026 06:55:40 +0000</pubDate>
 <description>From www.ft.com</description>
 <content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Filing: Meta spends &quot;somewhere north of $100M in an annual run rate&quot; for news content, including an October 2024 deal worth $11.2M/year for &quot;real-time AI use&quot; (Lara O&#x27;Reilly/Business Insider)</title>
-<link>https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5kiwnjo742g</guid>
-<pubDate>Sat, 26 Dec 2026 06:40:59 +0000</pubDate>
-<description>A court filing offers a rare glimpse into what Meta pays publishers to use their journalism in its AI products.</description>
-<content:encoded><![CDATA[<p><img src="https://i.insider.com/6b2e30e33b3f4da208658551?width=1200&amp;format=jpeg" alt="" /></p><p>A court filing offers a rare glimpse into what Meta pays publishers to use their journalism in its AI products.</p>]]></content:encoded>
-<media:content url="https://i.insider.com/6b2e30e33b3f4da208658551?width=1200&amp;format=jpeg" medium="image" />
-<media:thumbnail url="https://i.insider.com/6b2e30e33b3f4da208658551?width=1200&amp;format=jpeg" />
-</item>
-<item>
-<title>Chinese state media: China&#x27;s National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5kgy5n4t32w</guid>
-<pubDate>Sat, 26 Dec 2026 06:06:02 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink&#x27;s 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)</title>
-<link>https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5kggtha332l</guid>
-<pubDate>Sat, 26 Dec 2026 05:56:21 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Investigation: hackers behind North Korea&#x27;s FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)</title>
-<link>https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&amp;reflink=desktopwebshare_permalink</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5k43kuduk2o</guid>
-<pubDate>Sat, 26 Dec 2026 02:51:05 +0000</pubDate>
-<description>From www.wsj.com</description>
-<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)</title>
-<link>https://www.thecut.com/article/confessions-broke-influencer-class.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jwruubj62g</guid>
-<pubDate>Sat, 26 Dec 2026 01:16:11 +0000</pubDate>
-<description>“I have to keep making content for now, even if I’m losing money. Otherwise I’ll look like an even bigger loser.”</description>
-<content:encoded><![CDATA[<p><img src="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" alt="" /></p><p>“I have to keep making content for now, even if I’m losing money. Otherwise I’ll look like an even bigger loser.”</p>]]></content:encoded>
-<media:content url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" medium="image" />
-<media:thumbnail url="https://pyxis.nymag.com/v1/imgs/268/8c4/aac9584bd871c8ed3c9e59453e085912ed-NY-Mag-Cut-without-glasses.1x.rsocial.w1200.jpg" />
-</item>
-<item>
-<title>A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)</title>
-<link>https://x.com/wufang40615703/status/2136311263143874671</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jo4cvx5d2s</guid>
-<pubDate>Fri, 25 Dec 2026 22:40:58 +0000</pubDate>
-<description>From x.com</description>
-<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
-</item>
-<item>
-<title>New US chip export controls could delay Xi Jinping&#x27;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)</title>
-<link>https://www.noahpinion.blog/p/export-controls-can-help-prevent</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jis7ivsh2e</guid>
-<pubDate>Fri, 25 Dec 2026 21:05:50 +0000</pubDate>
-<description>And in the long run, they will make the U.S. more resilient.</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" alt="" /></p><p>And in the long run, they will make the U.S. more resilient.</p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" medium="image" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!a3yH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9abc4e2b-95d9-475d-88ea-534932f3c8ea_1024x711.jpeg" />
-</item>
-<item>
-<title>Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)</title>
-<link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5jcezbxhw2j</guid>
-<pubDate>Fri, 25 Dec 2026 19:11:05 +0000</pubDate>
-<description>Google security researchers discovered a backdoor planted a year ago in Debian&#x27;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.</description>
-<content:encoded><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" alt="" /></p><p>Google security researchers discovered a backdoor planted a year ago in Debian&#x27;s Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.</p>]]></content:encoded>
-<media:content url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" medium="image" />
-<media:thumbnail url="https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg" />
-</item>
-<item>
-<title>China&#x27;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)</title>
-<link>https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&amp;sharetype=gift&amp;token=9562a1b8-c24d-4085-b78e-9e32594bc7e4</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5j4jgl2md23</guid>
-<pubDate>Fri, 25 Dec 2026 17:26:11 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Amazon is in talks to connect with OpenAI&#x27;s and Meta&#x27;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)</title>
-<link>https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&amp;segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&amp;shareType=enterprise&amp;shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5iwdwoedr2g</guid>
-<pubDate>Fri, 25 Dec 2026 15:35:43 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Coinbase says attackers exploited a bug to steal a &quot;small amount&quot; of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)</title>
-<link>https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5isz2pkv42j</guid>
-<pubDate>Fri, 25 Dec 2026 14:35:58 +0000</pubDate>
-<description>Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.</description>
-<content:encoded><![CDATA[<p><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" alt="" /></p><p>Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.</p>]]></content:encoded>
-<media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" medium="image" />
-<media:thumbnail url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" />
-</item>
-<item>
-<title>China threatens &quot;resolute countermeasures&quot; if Trump signs the chip controls bill; Trump earlier played down risks, saying &quot;China and I have a good relationship&quot; (Reuters)</title>
-<link>https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5is66ow5k2g</guid>
-<pubDate>Fri, 25 Dec 2026 14:20:56 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: the Frontier Model Forum is coordinating AI firms&#x27; compliance with Trump&#x27;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)</title>
-<link>https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5inxkyb5l23</guid>
-<pubDate>Fri, 25 Dec 2026 13:05:39 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)</title>
-<link>https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ijs2pcyb2e</guid>
-<pubDate>Fri, 25 Dec 2026 11:50:59 +0000</pubDate>
-<description>From www.inc.com</description>
-<content:encoded><![CDATA[<p>From www.inc.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)</title>
-<link>https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ii4gocmo2j</guid>
-<pubDate>Fri, 25 Dec 2026 11:20:59 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Pope Leo XIV warns of AI risks in his Christmas sermon, decrying &quot;the tendency to subjugate human life to economic interests and the pursuit of power&quot; (Joshua McElwee/Reuters)</title>
-<link>https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5igp4aguf2g</guid>
-<pubDate>Fri, 25 Dec 2026 10:55:39 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Anthropic&#x27;s Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)</title>
-<link>https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&amp;smid=nytcore-ios-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5iddsxqzv2a</guid>
-<pubDate>Fri, 25 Dec 2026 09:55:38 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)</title>
-<link>https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5i2fodild2l</guid>
-<pubDate>Fri, 25 Dec 2026 07:15:37 +0000</pubDate>
-<description>X Articles are now open to all users, not just Premium subscribers, with a new iPhone editor and Android next. Here&#x27;s who can earn money from them, and how.</description>
-<content:encoded><![CDATA[<p><img src="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/x-articles-free-hero.jpg?resize=1200%2C630&amp;ssl=1" alt="" /></p><p>X Articles are now open to all users, not just Premium subscribers, with a new iPhone editor and Android next. Here&#x27;s who can earn money from them, and how.</p>]]></content:encoded>
-<media:content url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/x-articles-free-hero.jpg?resize=1200%2C630&amp;ssl=1" medium="image" />
-<media:thumbnail url="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/x-articles-free-hero.jpg?resize=1200%2C630&amp;ssl=1" />
 </item>
 </channel>
 </rss>
