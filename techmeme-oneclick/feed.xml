@@ -5,8 +5,88 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:56:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:07:25 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)</title>
+<link>https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tuq5xduc2e</guid>
+<pubDate>Wed, 30 Dec 2026 00:06:03 +0000</pubDate>
+<description>From www.theinformation.com</description>
+<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
+</item>
+<item>
+<title>An analysis of Claude Desktop&#x27;s Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn&#x27;t resemble spyware (Patrick Wardle/Objective-See&#x27;s Blog)</title>
+<link>https://objective-see.org/blog/blog_0x8B.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ttuz42ex2v</guid>
+<pubDate>Tue, 29 Dec 2026 23:50:52 +0000</pubDate>
+<description>Reverse engineering Claude Desktop’s anti-fraud code on macOS</description>
+<content:encoded><![CDATA[<p><img src="https://objective-see.org/images/blog/blog_0x8B/preview.png" alt="" /></p><p>Reverse engineering Claude Desktop’s anti-fraud code on macOS</p>]]></content:encoded>
+<media:content url="https://objective-see.org/images/blog/blog_0x8B/preview.png" medium="image" />
+<media:thumbnail url="https://objective-see.org/images/blog/blog_0x8B/preview.png" />
+</item>
+<item>
+<title>Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be &quot;hard&quot; to recreate from the stolen copies (Financial Times)</title>
+<link>https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&amp;sharetype=gift&amp;token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&amp;syn-25a6b1a6=1</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tp4xestc2e</guid>
+<pubDate>Tue, 29 Dec 2026 22:25:50 +0000</pubDate>
+<description>From www.ft.com</description>
+<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
+</item>
+<item>
+<title>China&#x27;s Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom&#x27;s Hardware)</title>
+<link>https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tobrzgzs2l</guid>
+<pubDate>Tue, 29 Dec 2026 22:10:39 +0000</pubDate>
+<description>Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg" alt="" /></p><p>Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.</p>]]></content:encoded>
+<media:content url="https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg" medium="image" />
+<media:thumbnail url="https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg" />
+</item>
+<item>
+<title>A US judge blocks the CFTC&#x27;s approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)</title>
+<link>https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tnrsn4ys23</guid>
+<pubDate>Tue, 29 Dec 2026 22:01:43 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)</title>
+<link>https://glibchit.com/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tn5xj5nv2t</guid>
+<pubDate>Tue, 29 Dec 2026 21:50:37 +0000</pubDate>
+<description>For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root while testing how it reported an invalid option in UTF-7. We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it on December 8, 2026 (CVE-2026-136270).</description>
+<content:encoded><![CDATA[<p><img src="https://glibchit.com/og.png?v=943a258a23" alt="" /></p><p>For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root while testing how it reported an invalid option in UTF-7. We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it on December 8, 2026 (CVE-2026-136270).</p>]]></content:encoded>
+<media:content url="https://glibchit.com/og.png?v=943a258a23" medium="image" />
+<media:thumbnail url="https://glibchit.com/og.png?v=943a258a23" />
+</item>
+<item>
+<title>At an event this summer, Alexandr Wang said AI will create &quot;incredible abundance&quot;, build better businesses than humans, show &quot;capitalism is a false aim&quot;, more (Cade Metz/New York Times)</title>
+<link>https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tl7jxr7t2l</guid>
+<pubDate>Tue, 29 Dec 2026 21:15:42 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia&#x27;s biggest customer in SEA, aided by Jensen Huang (New York Times)</title>
+<link>https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tjspvpw423</guid>
+<pubDate>Tue, 29 Dec 2026 20:50:38 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math&#x27;s &quot;grand unified theory&quot;; an ongoing audit has found no errors (Joseph Howlett/Scientific American)</title>
+<link>https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tg6sw4jl2j</guid>
+<pubDate>Tue, 29 Dec 2026 19:45:49 +0000</pubDate>
+<description>An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program</description>
+<content:encoded><![CDATA[<p><img src="https://static.scientificamerican.com/dam/asset/ab90620c-c71b-4ee9-b6a5-da57a1e99398/shutterstock_2427934567.jpg?m=1798561702.958&amp;w=1200" alt="" /></p><p>An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making a major step toward solving the Langlands program</p>]]></content:encoded>
+<media:content url="https://static.scientificamerican.com/dam/asset/ab90620c-c71b-4ee9-b6a5-da57a1e99398/shutterstock_2427934567.jpg?m=1798561702.958&amp;w=1200" medium="image" />
+<media:thumbnail url="https://static.scientificamerican.com/dam/asset/ab90620c-c71b-4ee9-b6a5-da57a1e99398/shutterstock_2427934567.jpg?m=1798561702.958&amp;w=1200" />
+</item>
 <item>
 <title>Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a &quot;security incident&quot; (Reuters)</title>
 <link>https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/</link>
@@ -792,88 +872,6 @@
 <pubDate>Thu, 24 Dec 2026 19:26:03 +0000</pubDate>
 <description>From www.nytimes.com</description>
 <content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it &quot;can cause lots of problems&quot; (NBC News)</title>
-<link>https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gpoipbx32v</guid>
-<pubDate>Thu, 24 Dec 2026 18:31:02 +0000</pubDate>
-<description>“I’m not going to do a veto,” the president told NBC News.</description>
-<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" alt="" /></p><p>“I’m not going to do a veto,” the president told NBC News.</p>]]></content:encoded>
-<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" medium="image" />
-<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg" />
-</item>
-<item>
-<title>Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)</title>
-<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gliam7ki2a</guid>
-<pubDate>Thu, 24 Dec 2026 17:15:58 +0000</pubDate>
-<description>Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.</description>
-<content:encoded><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" alt="" /></p><p>Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.</p>]]></content:encoded>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" medium="image" />
-<media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg" />
-</item>
-<item>
-<title>OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)</title>
-<link>https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ghu2qxk42w</guid>
-<pubDate>Thu, 24 Dec 2026 16:10:59 +0000</pubDate>
-<description>OpenAI has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion.</description>
-<content:encoded><![CDATA[<p><img src="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" alt="" /></p><p>OpenAI has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion.</p>]]></content:encoded>
-<media:content url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" medium="image" />
-<media:thumbnail url="https://static.toiimg.com/thumb/msid-137009860,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg" />
-</item>
-<item>
-<title>US lawmakers are preparing bipartisan chip bills for 2027 despite Trump&#x27;s warnings they could cause a trade war and China&#x27;s threats to cut off rare earths (Ari Hawkins/Politico)</title>
-<link>https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5gcajrc6b23</guid>
-<pubDate>Thu, 24 Dec 2026 14:30:35 +0000</pubDate>
-<description>From www.politico.com</description>
-<content:encoded><![CDATA[<p>From www.politico.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance&#x27;s CEO as the head of the AI unit Seed (The Information)</title>
-<link>https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5g6vzovv22g</guid>
-<pubDate>Thu, 24 Dec 2026 13:31:01 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)</title>
-<link>https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5g25lngq42n</guid>
-<pubDate>Thu, 24 Dec 2026 12:05:46 +0000</pubDate>
-<description>From www.reuters.com</description>
-<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
-</item>
-<item>
-<title>OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)</title>
-<link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fy6qe37b2t</guid>
-<pubDate>Thu, 24 Dec 2026 11:30:38 +0000</pubDate>
-<description>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</description>
-<content:encoded><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png" alt="" /></p><p>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</p>]]></content:encoded>
-<media:content url="https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png" medium="image" />
-<media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png" />
-</item>
-<item>
-<title>Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT 6.3 Astra that have &quot;substantially different creative writing styles&quot; (Pangram)</title>
-<link>https://www.pangram.com/research/model-card/pangram-4-2</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fx3jutox2l</guid>
-<pubDate>Thu, 24 Dec 2026 11:10:56 +0000</pubDate>
-<description>Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is an update to Pangram 4.1, shipping some minor bug fixes as well as a large augment to our synthetic training data set with generations from the latest frontier AI models.</description>
-<content:encoded><![CDATA[<p><img src="https://www.pangram.com/api/og/model-card/pangram-4-2" alt="" /></p><p>Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is an update to Pangram 4.1, shipping some minor bug fixes as well as a large augment to our synthetic training data set with generations from the latest frontier AI models.</p>]]></content:encoded>
-<media:content url="https://www.pangram.com/api/og/model-card/pangram-4-2" medium="image" />
-<media:thumbnail url="https://www.pangram.com/api/og/model-card/pangram-4-2" />
-</item>
-<item>
-<title>Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5fubjqtme2l</guid>
-<pubDate>Thu, 24 Dec 2026 10:20:36 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
