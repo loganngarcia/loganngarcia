@@ -5,8 +5,92 @@
 <link>https://www.techmeme.com/</link>
 <description>Combined direct-link feed: Techmeme, Humanoids Daily, Sherwood News, The AI Timeline by bycloud, and Qwen Research.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:28:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:51:46 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bebecbfcc8627fa81a80.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5wgutn4tu2w</guid>
+<pubDate>Thu, 31 Dec 2026 00:36:07 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/" rel="related" type="text/html" />
+<description>Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard they believe some U.S. critical infrastructure operators may still rely on.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg" alt="" /></p><p>Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard they believe some U.S. critical infrastructure operators may still rely on.</p><p><a href="https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg" />
+<enclosure url="https://cdn.nextgov.com/media/img/cd/2026/12/30/GettyImages_2283773175/open-graph.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3dc5df320307e19e8dca.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5wedpbq752g</guid>
+<pubDate>Wed, 30 Dec 2026 23:50:45 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/" rel="related" type="text/html" />
+<description>A federal judge on Wednesday rejected requests by Google , Meta Platforms and TikTok to block ‌California from enforcing a new state law intended to limit the risk of addicting children under age 16 t...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQ75AVNJUQNJGJKDIPY25LIXUFU.jpg%3Fauth%3D34aba9c3e6ca5b8c6f52673a07fbbad454a5a649145d64d5cbc423eb040064b5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>A federal judge on Wednesday rejected requests by Google , Meta Platforms and TikTok to block ‌California from enforcing a new state law intended to limit the risk of addicting children under age 16 t...</p><p><a href="https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQ75AVNJUQNJGJKDIPY25LIXUFU.jpg%3Fauth%3D34aba9c3e6ca5b8c6f52673a07fbbad454a5a649145d64d5cbc423eb040064b5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQ75AVNJUQNJGJKDIPY25LIXUFU.jpg%3Fauth%3D34aba9c3e6ca5b8c6f52673a07fbbad454a5a649145d64d5cbc423eb040064b5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQ75AVNJUQNJGJKDIPY25LIXUFU.jpg%3Fauth%3D34aba9c3e6ca5b8c6f52673a07fbbad454a5a649145d64d5cbc423eb040064b5%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8a8a674b0bda7363077d.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5wd7wbmvm2j</guid>
+<pubDate>Wed, 30 Dec 2026 23:30:44 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds" rel="related" type="text/html" />
+<description>The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" alt="" /></p><p>The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.</p><p><a href="https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" />
+<enclosure url="https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;w=1200&amp;h=675&amp;q=75" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/43ccc1c2ccd2efa37f19.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5w7va23gi2g</guid>
+<pubDate>Wed, 30 Dec 2026 22:31:04 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/" rel="related" type="text/html" />
+<description>The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries, urging ‌organizations to quickly ditch them in favor ...</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRDELLIRBJVK4FNNZGZFUTLWOSM.jpg%3Fauth%3D207d0ab0af655a06d5dda15903e5aafd2c127f658fd7bedb60de0dc0826d88f2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries, urging ‌organizations to quickly ditch them in favor ...</p><p><a href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRDELLIRBJVK4FNNZGZFUTLWOSM.jpg%3Fauth%3D207d0ab0af655a06d5dda15903e5aafd2c127f658fd7bedb60de0dc0826d88f2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRDELLIRBJVK4FNNZGZFUTLWOSM.jpg%3Fauth%3D207d0ab0af655a06d5dda15903e5aafd2c127f658fd7bedb60de0dc0826d88f2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FRDELLIRBJVK4FNNZGZFUTLWOSM.jpg%3Fauth%3D207d0ab0af655a06d5dda15903e5aafd2c127f658fd7bedb60de0dc0826d88f2%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8732c0572849e58eb004.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5w6quanvl2s</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:44 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future" rel="related" type="text/html" />
+<description>Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.</description>
+<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" alt="" /></p><p>Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.</p><p><a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" />
+<enclosure url="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/fa226343ae4076b04fd8.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5w2uzuevj2g</guid>
+<pubDate>Wed, 30 Dec 2026 21:01:29 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts" rel="related" type="text/html" />
+<description>Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" alt="" /></p><p>Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3ea13b90232cc0e2af45.html</link>
@@ -810,11 +894,11 @@
 <source url="https://www.techmeme.com/">Techmeme</source>
 <category>Techmeme</category>
 <atom:link href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html" rel="related" type="text/html" />
-<description>[Skip to content](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html#site-content)[Skip to site index](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html#site-index)Search &amp; Section Navigation Section Navigation</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-largeHorizontalJumbo-v2.jpg" alt="" /></p><p>[Skip to content](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html#site-content)[Skip to site index](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html#site-index)Search &amp; Section Navigation Section Navigation</p><p><a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-largeHorizontalJumbo-v2.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-largeHorizontalJumbo-v2.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-largeHorizontalJumbo-v2.jpg" type="image/jpeg" length="0" />
+<description>In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-facebookJumbo-v2.jpg" alt="" /></p><p>In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.</p><p><a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-facebookJumbo-v2.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-facebookJumbo-v2.jpg" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2026%2F12%2F29%2Fmultimedia%2F29-tech-congress-promo%2F29-tech-congress-promo-facebookJumbo-v2.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code (Google)</title>
@@ -873,34 +957,6 @@
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiNtyfEjOMVNw%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
 </item>
 <item>
-<title>Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/b9d825587d9b69dc4a93.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5shyuqgux2r</guid>
-<pubDate>Tue, 29 Dec 2026 10:45:37 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value" rel="related" type="text/html" />
-<description>Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can ...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" alt="" /></p><p>Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can ...</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiQdFWQDWpxno%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/89f26e2a44491c10a8c6.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sef4zzx72t</guid>
-<pubDate>Tue, 29 Dec 2026 09:40:54 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html" rel="related" type="text/html" />
-<description>More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD switches, cut audio, and a joking note about Gabe Newell.</description>
-<content:encoded><![CDATA[<p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" alt="" /></p><p>More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump. The largely untouched Build 103 tree still compiles into a working standalone OS and includes hidden MSD switches, cut audio, and a joking note about Gabe Newell.</p><p><a href="https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" />
-<enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows3.1-Splash-Screen.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
 <title>Ant Group's Robbyant Raises RMB 6 Billion Series A for Robot AI Models</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/8f031adb0198bb69b390.html</link>
 <guid isPermaLink="false">https://www.humanoidsdaily.com/news/robbyant-rmb-6-billion-series-a</guid>
@@ -915,20 +971,6 @@
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/lingbot-touch-launch-video-padlock-tN918OGM8NCrjXEkCXg8xM6HGeyYav.webp" type="image/webp" length="0" />
 </item>
 <item>
-<title>A look at Ohio State's bet on an "AI first" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3c3ec04cdc6d121f2b6b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5s3ywnzb62w</guid>
-<pubDate>Tue, 29 Dec 2026 07:10:54 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22" rel="related" type="text/html" />
-<description>Universities say they need to embrace AI to stay relevant. Students and faculty struggle to figure out what that means for learning.</description>
-<content:encoded><![CDATA[<p><img src="https://images.wsj.net/im-71650390/social" alt="" /></p><p>Universities say they need to embrace AI to stay relevant. Students and faculty struggle to figure out what that means for learning.</p><p><a href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://images.wsj.net/im-71650390/social" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://images.wsj.net/im-71650390/social" />
-<enclosure url="https://images.wsj.net/im-71650390/social" type="image/jpeg" length="0" />
-</item>
-<item>
 <title>AGIBOT Unveils NORA, a Humanoid Performer With Up to 103 Degrees of Freedom</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ebe2c591bf48e934da5e.html</link>
 <guid isPermaLink="false">https://www.humanoidsdaily.com/news/agibot-unveils-nora-humanoid-performer</guid>
@@ -941,48 +983,6 @@
 <media:content url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" medium="image" type="image/webp" />
 <media:thumbnail url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" />
 <enclosure url="https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/agibot-nora-share-image-HiRuoksY1JIeDmFFy9TKMXg0MRXnRJ.webp" type="image/webp" length="0" />
-</item>
-<item>
-<title>Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2bbcaa5989d9a33de5a1.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rqjpvvod25</guid>
-<pubDate>Tue, 29 Dec 2026 03:45:33 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/" rel="related" type="text/html" />
-<description>Chinese AI ​company Robbyant, founded by fintech firm Ant Group, ‌said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Chinese AI ​company Robbyant, founded by fintech firm Ant Group, ‌said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.</p><p><a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FK23ERA7LANMABN6O5VG2PXDWAA.jpg%3Fauth%3D2882b70f4b17edd1653605ee347fa8d914335341acf35bc5fc5c743bc591922d%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/02098b1a61cb41f2b295.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rjnhzty62o</guid>
-<pubDate>Tue, 29 Dec 2026 01:42:23 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" rel="related" type="text/html" />
-<description>We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.</description>
-<content:encoded><![CDATA[<p><img src="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" alt="" /></p><p>We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.</p><p><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" medium="image" type="image/png" />
-<media:thumbnail url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" />
-<enclosure url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e9a076c9b18d25182a8e.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5rgrpz44q2e</guid>
-<pubDate>Tue, 29 Dec 2026 00:51:04 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1" rel="related" type="text/html" />
-<description>Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers</p><p><a href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&amp;sharetype=gift&amp;token=7c110fc0-0ca1-4912-9081-4922bc14786f&amp;syn-25a6b1a6=1">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F7fa710fc-1f0d-4b57-9b0a-8f43fb724f48.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>1X Shows NEO Running Across Salt Flats for Five Minutes Without a Cut</title>
@@ -2035,6 +2035,20 @@
 <enclosure url="https://img.alicdn.com/imgextra/i3/O1CN01jzXzt71RYqOIWUmj4_!!6000000002124-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
+<title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
+<guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
+<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+<source url="https://qwen.ai/research">Qwen Research</source>
+<category>Qwen Research</category>
+<atom:link href="https://qwen.ai/blog?id=qwen-robotworld" rel="related" type="text/html" />
+<description>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</description>
+<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" alt="" /></p><p>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</p><p><a href="https://qwen.ai/blog?id=qwen-robotworld">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
+<media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
+<enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
+</item>
+<item>
 <title>Qwen-RobotManip: Alignment Unlocks Scale for Robotic Manipulation Foundation Models</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/7811be57258b7e177b45.html</link>
 <guid isPermaLink="false">combined:db3b2372f7c42dac69f51340c87df46dd96a6137</guid>
@@ -2061,20 +2075,6 @@
 <media:content url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" medium="image" type="image/png" />
 <media:thumbnail url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" />
 <enclosure url="https://img.alicdn.com/imgextra/i4/O1CN01ttKuLR1VWn4v7hWsE_!!6000000002661-2-tps-1590-954.png" type="image/png" length="0" />
-</item>
-<item>
-<title>Qwen-RobotWorld: Boundless Worlds for Embodied Agents</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/5cd8df4a590004511ca9.html</link>
-<guid isPermaLink="false">combined:e8f16f2fa622f98dd99baf88ab2a1a5ad7d962b9</guid>
-<pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-<source url="https://qwen.ai/research">Qwen Research</source>
-<category>Qwen Research</category>
-<atom:link href="https://qwen.ai/blog?id=qwen-robotworld" rel="related" type="text/html" />
-<description>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</description>
-<content:encoded><![CDATA[<p><img src="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" alt="" /></p><p>Embodied intelligence requires agents to perceive, reason about, and act within physical environments. World models offer a scalable path forward — but current approaches face a fundamental tension. General video generation models learn rich visual priors but lack the ability to model embodied physics. Domain-specific embodied models are tailored to individual scenarios and cannot generalize acros</p><p><a href="https://qwen.ai/blog?id=qwen-robotworld">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" medium="image" type="image/png" />
-<media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" />
-<enclosure url="https://img.alicdn.com/imgextra/i2/O1CN01tVjHlI24sKFloAjuy_!!6000000007446-2-tps-1590-954.png" type="image/png" length="0" />
 </item>
 <item>
 <title>Qwen3.7-Plus: Multimodal Agent Intelligence</title>
