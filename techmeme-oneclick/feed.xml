@@ -5,8 +5,50 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:17:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:31:14 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>France&#x27;s Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5y3y4qy5q2a</guid>
+<pubDate>Thu, 31 Dec 2026 16:26:26 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler&#x27;s data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)</title>
+<link>https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5xycunt7r2e</guid>
+<pubDate>Thu, 31 Dec 2026 15:20:51 +0000</pubDate>
+<description>From www.reuters.com</description>
+<content:encoded><![CDATA[<p>From www.reuters.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&#x27;t work on the bots (Christopher Otts/Wall Street Journal)</title>
+<link>https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&amp;reflink=desktopwebshare_permalink</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5xok4cxtj23</guid>
+<pubDate>Thu, 31 Dec 2026 12:25:57 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
+<item>
+<title>37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)</title>
+<link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5xl73qfa323</guid>
+<pubDate>Thu, 31 Dec 2026 11:26:06 +0000</pubDate>
+<description>37signals today confirmed that someone accessed details from about 76,000 accounts across its products. Here are the details.</description>
+<content:encoded><![CDATA[<p><img src="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&amp;strip=all&amp;resize=1200,628" alt="" /></p><p>37signals today confirmed that someone accessed details from about 76,000 accounts across its products. Here are the details.</p>]]></content:encoded>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&amp;strip=all&amp;resize=1200,628" medium="image" />
+<media:thumbnail url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&amp;strip=all&amp;resize=1200,628" />
+</item>
+<item>
+<title>Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)</title>
+<link>https://x.com/davidrbellamy/status/2138458339247833340</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5xixswnv62a</guid>
+<pubDate>Thu, 31 Dec 2026 10:46:14 +0000</pubDate>
+<description>From x.com</description>
+<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
+</item>
 <item>
 <title>OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)</title>
 <link>https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&amp;sharetype=gift&amp;token=235bf89c-8a3a-462e-8bb7-da41d48acf31</link>
@@ -656,8 +698,8 @@
 <link>https://lava.security/blog/ansible-galaxy-compromise</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5qyju33ta2a</guid>
 <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
-<description>Lava uncovered an exploited zero-day in Ansible’s official registry, a supply chain risk for organizations worldwide. See how to verify your collections.</description>
-<content:encoded><![CDATA[<p><img src="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" alt="" /></p><p>Lava uncovered an exploited zero-day in Ansible’s official registry, a supply chain risk for organizations worldwide. See how to verify your collections.</p>]]></content:encoded>
+<description>Lava discovered a zero-day breach of Ansible Galaxy’s infrastructure. Learn what happened and how to verify collection integrity.</description>
+<content:encoded><![CDATA[<p><img src="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" alt="" /></p><p>Lava discovered a zero-day breach of Ansible Galaxy’s infrastructure. Learn what happened and how to verify collection integrity.</p>]]></content:encoded>
 <media:content url="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" medium="image" />
 <media:thumbnail url="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" />
 </item>
@@ -822,52 +864,6 @@
 <content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&amp;w=1920&amp;h=1080" alt="" /></p><p>Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.</p>]]></content:encoded>
 <media:content url="https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&amp;w=1920&amp;h=1080" medium="image" />
 <media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&amp;w=1920&amp;h=1080" />
-</item>
-<item>
-<title>Hong Kong&#x27;s $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year&#x27;s 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5petp2i4m2w</guid>
-<pubDate>Mon, 28 Dec 2026 05:11:03 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)</title>
-<link>https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5pclencb72e</guid>
-<pubDate>Mon, 28 Dec 2026 04:30:36 +0000</pubDate>
-<description>As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics.</description>
-<content:encoded><![CDATA[<p><img src="https://media.cnn.com/api/v1/images/stellar/prod/ai-china-degrees-hp.jpg?c=16x9&amp;q=w_800,c_fill" alt="" /></p><p>As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in America shudder to imagine a future when universities give up on things like art, literature or politics.</p>]]></content:encoded>
-<media:content url="https://media.cnn.com/api/v1/images/stellar/prod/ai-china-degrees-hp.jpg?c=16x9&amp;q=w_800,c_fill" medium="image" />
-<media:thumbnail url="https://media.cnn.com/api/v1/images/stellar/prod/ai-china-degrees-hp.jpg?c=16x9&amp;q=w_800,c_fill" />
-</item>
-<item>
-<title>ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)</title>
-<link>https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5pandrilb2v</guid>
-<pubDate>Mon, 28 Dec 2026 03:55:55 +0000</pubDate>
-<description>From www.theinformation.com</description>
-<content:encoded><![CDATA[<p>From www.theinformation.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)</title>
-<link>https://www.bbc.com/news/articles/c6wyy9080x2mo</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5p6574vak2v</guid>
-<pubDate>Mon, 28 Dec 2026 03:11:06 +0000</pubDate>
-<description>The firm is under scrutiny over alleged chip smuggling and an ex-executive&#x27;s affair with Jensen Huang.</description>
-<content:encoded><![CDATA[<p><img src="https://ichef.bbci.co.uk/news/1024/branded_news/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg" alt="" /></p><p>The firm is under scrutiny over alleged chip smuggling and an ex-executive&#x27;s affair with Jensen Huang.</p>]]></content:encoded>
-<media:content url="https://ichef.bbci.co.uk/news/1024/branded_news/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg" medium="image" />
-<media:thumbnail url="https://ichef.bbci.co.uk/news/1024/branded_news/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg" />
-</item>
-<item>
-<title>YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)</title>
-<link>https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5p4pgws5z2v</guid>
-<pubDate>Mon, 28 Dec 2026 02:45:31 +0000</pubDate>
-<description>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology</description>
-<content:encoded><![CDATA[<p><img src="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=6718bd58d8072954b845caf6fb60e413" alt="" /></p><p>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology</p>]]></content:encoded>
-<media:content url="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=6718bd58d8072954b845caf6fb60e413" medium="image" />
-<media:thumbnail url="https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=6718bd58d8072954b845caf6fb60e413" />
 </item>
 </channel>
 </rss>
