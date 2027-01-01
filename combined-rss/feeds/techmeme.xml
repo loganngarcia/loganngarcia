@@ -5,8 +5,106 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 11:19:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 18:56:14 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/bcf10d82564d9d4678c4.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n62rsnuf7m25</guid>
+<pubDate>Fri, 01 Jan 2027 18:02:24 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/" rel="related" type="text/html" />
+<description>The breach was discovered on December 15.</description>
+<content:encoded><![CDATA[<p><img src="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" alt="" /></p><p>The breach was discovered on December 15.</p><p><a href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" />
+<enclosure url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/339c32c64d932e515f2e.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n62qd6vq4c25</guid>
+<pubDate>Fri, 01 Jan 2027 17:35:51 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" rel="related" type="text/html" />
+<description>We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.</description>
+<content:encoded><![CDATA[<p><img src="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" alt="" /></p><p>We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.</p><p><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" medium="image" type="image/png" />
+<media:thumbnail url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" />
+<enclosure url="https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png" type="image/png" length="0" />
+</item>
+<item>
+<title>Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development "until we can center the safety of the American people and humanity" (Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e0d2425ce9ea959a3fdc.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n62nkrgdam2e</guid>
+<pubDate>Fri, 01 Jan 2027 16:46:25 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38" rel="related" type="text/html" />
+<description>Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fbb491a4c-47c2-458e-ae03-2f1bffc63f29.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’</p><p><a href="https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fbb491a4c-47c2-458e-ae03-2f1bffc63f29.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fbb491a4c-47c2-458e-ae03-2f1bffc63f29.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252Fbb491a4c-47c2-458e-ae03-2f1bffc63f29.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Virginia declares an emergency over "escalating cyber threats", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/02b323590b801dc2bf8f.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n62lvlbygk2a</guid>
+<pubDate>Fri, 01 Jan 2027 16:16:40 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261" rel="related" type="text/html" />
+<description>Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-related cybersecurity threats.</description>
+<content:encoded><![CDATA[<p><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-Abigail-Spanberger-ch-1302-c3c9eb.jpg" alt="" /></p><p>Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-related cybersecurity threats.</p><p><a href="https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-Abigail-Spanberger-ch-1302-c3c9eb.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-Abigail-Spanberger-ch-1302-c3c9eb.jpg" />
+<enclosure url="https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-Abigail-Spanberger-ch-1302-c3c9eb.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Some US data center developers are offering cash payments and "rebates" to residents to back their projects, as well as hiring "local liaisons" to persuade them (Zehra Munir/Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/40fe0fc0665a0036f81b.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n62eej2w3e2o</guid>
+<pubDate>Fri, 01 Jan 2027 14:01:51 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5" rel="related" type="text/html" />
+<description>Groups are increasingly offering cheques to households or bringing residents on payroll as advocates</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F6b61c83e-e2f2-48b0-b04b-60fe39d6f077.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Groups are increasingly offering cheques to households or bringing residents on payroll as advocates</p><p><a href="https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F6b61c83e-e2f2-48b0-b04b-60fe39d6f077.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F6b61c83e-e2f2-48b0-b04b-60fe39d6f077.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F6b61c83e-e2f2-48b0-b04b-60fe39d6f077.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>A draft for China's new AI law says "critical AI", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/d0dd299b0d3022da6724.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n622bwoaqz2l</guid>
+<pubDate>Fri, 01 Jan 2027 11:01:27 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77" rel="related" type="text/html" />
+<description>China has released a draft proposal for a new law to regulate artificial intelligence that sets penalties for misuse and requires companies to control their models.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fdims.apnews.com%2Fdims4%2Fdefault%2F929a303%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6360x4240%2B0%2B0%2Fresize%2F1200x800%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fassets.apnews.com%252F4e%252Fc0%252Fbe4284ba4ceae5a264961f76e6f8%252F8340bb0958ea40ccb5f4d0bfb6b2db1d" alt="" /></p><p>China has released a draft proposal for a new law to regulate artificial intelligence that sets penalties for misuse and requires companies to control their models.</p><p><a href="https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fdims.apnews.com%2Fdims4%2Fdefault%2F929a303%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6360x4240%2B0%2B0%2Fresize%2F1200x800%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fassets.apnews.com%252F4e%252Fc0%252Fbe4284ba4ceae5a264961f76e6f8%252F8340bb0958ea40ccb5f4d0bfb6b2db1d" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fdims.apnews.com%2Fdims4%2Fdefault%2F929a303%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6360x4240%2B0%2B0%2Fresize%2F1200x800%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fassets.apnews.com%252F4e%252Fc0%252Fbe4284ba4ceae5a264961f76e6f8%252F8340bb0958ea40ccb5f4d0bfb6b2db1d" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fdims.apnews.com%2Fdims4%2Fdefault%2F929a303%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F6360x4240%2B0%2B0%2Fresize%2F1200x800%21%2Fquality%2F90%2F%3Furl%3Dhttps%253A%252F%252Fassets.apnews.com%252F4e%252Fc0%252Fbe4284ba4ceae5a264961f76e6f8%252F8340bb0958ea40ccb5f4d0bfb6b2db1d" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/849d9facee1bee0f5780.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5zyby3qxa2t</guid>
+<pubDate>Fri, 01 Jan 2027 10:25:41 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c" rel="related" type="text/html" />
+<description>Tinder, Bumble and Feeld are bringing singles together at gigs and socials rather than arranging one-on-one meets</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F28ba8f86-14e7-4ee2-ab13-7cc3ec289c0b.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" alt="" /></p><p>Tinder, Bumble and Feeld are bringing singles together at gigs and socials rather than arranging one-on-one meets</p><p><a href="https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F28ba8f86-14e7-4ee2-ab13-7cc3ec289c0b.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F28ba8f86-14e7-4ee2-ab13-7cc3ec289c0b.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.ft.com%2Fv3%2Fimage%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F28ba8f86-14e7-4ee2-ab13-7cc3ec289c0b.jpg%3Fsource%3Dnext-barrier-page%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>Many longtime skeptics now say AI can create new ideas, like "tensor geometry", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/955365d4b9065c425392.html</link>
@@ -343,7 +441,10 @@
 <category>Techmeme</category>
 <atom:link href="https://x.com/davidrbellamy/status/2138458339247833340" rel="related" type="text/html" />
 <description>I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (http://s-cdn.anthropic.com/). My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private…</description>
-<content:encoded><![CDATA[<p>I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (http://s-cdn.anthropic.com/). My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private…</p><p><a href="https://x.com/davidrbellamy/status/2138458339247833340">Open Original Article</a></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/card_img/2138497309445070848/R69y5aRb?format=jpg&amp;name=medium" alt="" /></p><p>I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (http://s-cdn.anthropic.com/). My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private…</p><p><a href="https://x.com/davidrbellamy/status/2138458339247833340">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://pbs.twimg.com/card_img/2138497309445070848/R69y5aRb?format=jpg&amp;name=medium" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://pbs.twimg.com/card_img/2138497309445070848/R69y5aRb?format=jpg&amp;name=medium" />
+<enclosure url="https://pbs.twimg.com/card_img/2138497309445070848/R69y5aRb?format=jpg&amp;name=medium" type="image/jpeg" length="0" />
 </item>
 <item>
 <title>OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)</title>
@@ -733,101 +834,6 @@
 <media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2027%2F01%2F03%2Fbusiness%2F30biz-jensen-alice-fall-lead%2F30biz-jensen-alice-fall-lead-facebookJumbo.jpg%3Fgift%3D1" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2027%2F01%2F03%2Fbusiness%2F30biz-jensen-alice-fall-lead%2F30biz-jensen-alice-fall-lead-facebookJumbo.jpg%3Fgift%3D1" />
 <enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2027%2F01%2F03%2Fbusiness%2F30biz-jensen-alice-fall-lead%2F30biz-jensen-alice-fall-lead-facebookJumbo.jpg%3Fgift%3D1" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ba84636ec67c0b5cbe2a.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uzvnmbru2v</guid>
-<pubDate>Wed, 30 Dec 2026 11:11:16 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV" rel="related" type="text/html" />
-<description>The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-72585936%2Fsocial" alt="" /></p><p>The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor.</p><p><a href="https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-72585936%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-72585936%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-72585936%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/f81ceaf7f01b3fdba6e1.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uyzqvi6j2l</guid>
-<pubDate>Wed, 30 Dec 2026 10:55:40 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack" rel="related" type="text/html" />
-<description>Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’</description>
-<content:encoded><![CDATA[<p><img src="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" alt="" /></p><p>Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’</p><p><a href="https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" />
-<enclosure url="https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=2f865906fa8d8c15718843fe46d7ae05" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/998d34d40e82327fc7e5.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uwsdgqq323</guid>
-<pubDate>Wed, 30 Dec 2026 10:15:44 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
-<description>This was the year math changed forever. So what did AI prove?</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-58144343%2Fsocial" alt="" /></p><p>This was the year math changed forever. So what did AI prove?</p><p><a href="https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-58144343%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-58144343%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-58144343%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/ef2f99e454747e6be0a9.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uulcke4z2r</guid>
-<pubDate>Wed, 30 Dec 2026 09:36:00 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear" rel="related" type="text/html" />
-<description>SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsung Electronics Co.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiT2qVIxxdpto%2Fv1%2F1200x800.jpg" alt="" /></p><p>SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsung Electronics Co.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiT2qVIxxdpto%2Fv1%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiT2qVIxxdpto%2Fv1%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiT2qVIxxdpto%2Fv1%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an "intelligence takeoff," open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/48df318a4ebf3dbeb8bd.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ut5yruha2t</guid>
-<pubDate>Wed, 30 Dec 2026 09:10:40 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://x.com/mustafasuleyman/status/2137942334503370810" rel="related" type="text/html" />
-<description>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it</description>
-<content:encoded><![CDATA[<p>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it</p><p><a href="https://x.com/mustafasuleyman/status/2137942334503370810">Open Original Article</a></p>]]></content:encoded>
-</item>
-<item>
-<title>How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs (Sune Engel Rasmussen/Wall Street Journal)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3df1db507c04bfe74743.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5uq3o2hm42r</guid>
-<pubDate>Wed, 30 Dec 2026 08:15:40 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?st=tDsxwv&amp;reflink=desktopwebshare_permalink" rel="related" type="text/html" />
-<description>Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-63302090%2Fsocial" alt="" /></p><p>Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses.</p><p><a href="https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?st=tDsxwv&amp;reflink=desktopwebshare_permalink">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-63302090%2Fsocial" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-63302090%2Fsocial" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-63302090%2Fsocial" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, "Trust. Earned in drips. Lost in buckets." (Shikhar Gupta/CNBC)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/e3fba8dc62d41fd5e62b.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5unl7tyko2g</guid>
-<pubDate>Wed, 30 Dec 2026 07:30:41 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html" rel="related" type="text/html" />
-<description>Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.</description>
-<content:encoded><![CDATA[<p><img src="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" alt="" /></p><p>Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.</p><p><a href="https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" />
-<enclosure url="https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&amp;w=1920&amp;h=1080" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
