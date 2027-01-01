@@ -5,8 +5,48 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 18:19:28 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:52:58 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>China&#x27;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)</title>
+<link>https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n63fbsumgi2g</guid>
+<pubDate>Fri, 01 Jan 2027 23:50:54 +0000</pubDate>
+<description>Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing</description>
+<content:encoded><![CDATA[<p><img src="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=f1641027ee06c09305a438e49071989f" alt="" /></p><p>Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing</p>]]></content:encoded>
+<media:content url="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=f1641027ee06c09305a438e49071989f" medium="image" />
+<media:thumbnail url="https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=f1641027ee06c09305a438e49071989f" />
+</item>
+<item>
+<title>PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)</title>
+<link>https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n637ou73cy2a</guid>
+<pubDate>Fri, 01 Jan 2027 22:10:49 +0000</pubDate>
+<description>Blue Origin, Jeff Bezos&#x27; space company, raised $10 billion in the fourth quarter, accounting for more than half of the growth in U.S. startup funding from a year earlier, PitchBook data shows. U.S. startups raised a record $618.5 billion in 2026, with AI companies taking 80%.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.geekwire.com/wp-content/uploads/2027/01/blue-origin-new-glenn-booster-jacklyn-april-2026.jpg" alt="" /></p><p>Blue Origin, Jeff Bezos&#x27; space company, raised $10 billion in the fourth quarter, accounting for more than half of the growth in U.S. startup funding from a year earlier, PitchBook data shows. U.S. startups raised a record $618.5 billion in 2026, with AI companies taking 80%.</p>]]></content:encoded>
+<media:content url="https://cdn.geekwire.com/wp-content/uploads/2027/01/blue-origin-new-glenn-booster-jacklyn-april-2026.jpg" medium="image" />
+<media:thumbnail url="https://cdn.geekwire.com/wp-content/uploads/2027/01/blue-origin-new-glenn-booster-jacklyn-april-2026.jpg" />
+</item>
+<item>
+<title>US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)</title>
+<link>https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n632yo7klw2g</guid>
+<pubDate>Fri, 01 Jan 2027 20:46:50 +0000</pubDate>
+<description>Inside Arcee’s second-gen open base models: 13.2B looped activations, 65T training tokens, 512K context, and custom NVFP4/MXFP8 kernels on GB300 NVL72.</description>
+<content:encoded><![CDATA[<p><img src="https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png?rect=172,0,2057,1080&amp;w=1200&amp;h=630&amp;q=80&amp;auto=format" alt="" /></p><p>Inside Arcee’s second-gen open base models: 13.2B looped activations, 65T training tokens, 512K context, and custom NVFP4/MXFP8 kernels on GB300 NVL72.</p>]]></content:encoded>
+<media:content url="https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png?rect=172,0,2057,1080&amp;w=1200&amp;h=630&amp;q=80&amp;auto=format" medium="image" />
+<media:thumbnail url="https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png?rect=172,0,2057,1080&amp;w=1200&amp;h=630&amp;q=80&amp;auto=format" />
+</item>
+<item>
+<title>A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&#x27; feeds in New York (The Verge)</title>
+<link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n62vxdxtvi2n</guid>
+<pubDate>Fri, 01 Jan 2027 19:16:37 +0000</pubDate>
+<description>Federal lawmakers are likely to follow how they play out.</description>
+<content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>Federal lawmakers are likely to follow how they play out.</p>]]></content:encoded>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
+<media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
+</item>
 <item>
 <title>AI notetaking startup Plaud says an unauthorized actor accessed some customers&#x27; recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)</title>
 <link>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/</link>
@@ -836,42 +876,6 @@
 <pubDate>Tue, 29 Dec 2026 15:51:03 +0000</pubDate>
 <description>From x.com</description>
 <content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
-</item>
-<item>
-<title>The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)</title>
-<link>https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sx3s3xch2g</guid>
-<pubDate>Tue, 29 Dec 2026 15:15:41 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code (Google)</title>
-<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5svuomwtp2g</guid>
-<pubDate>Tue, 29 Dec 2026 14:53:49 +0000</pubDate>
-<description>Security teams recently identified unauthorized external access to a standalone testing environment. Here&#x27;s what we know.</description>
-<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" alt="" /></p><p>Security teams recently identified unauthorized external access to a standalone testing environment. Here&#x27;s what we know.</p>]]></content:encoded>
-<media:content url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" medium="image" />
-<media:thumbnail url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg" />
-</item>
-<item>
-<title>MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed &quot;penetration speed far exceeding expectations&quot; (Minxiao Chang/South China Morning Post)</title>
-<link>https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5su4basy42v</guid>
-<pubDate>Tue, 29 Dec 2026 14:22:16 +0000</pubDate>
-<description>The Shanghai-based company says simulations of automated AI-powered cyberattacks demonstrated ‘penetration speed far exceeding expectations’.</description>
-<content:encoded><![CDATA[<p><img src="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=V3HdyWKU&amp;v=1798542552" alt="" /></p><p>The Shanghai-based company says simulations of automated AI-powered cyberattacks demonstrated ‘penetration speed far exceeding expectations’.</p>]]></content:encoded>
-<media:content url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=V3HdyWKU&amp;v=1798542552" medium="image" />
-<media:thumbnail url="https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/a88be783-fce5-4c4f-9e23-a9637ddd3dec_3e64d151.jpg?itok=V3HdyWKU&amp;v=1798542552" />
-</item>
-<item>
-<title>Liberty Global agrees to sell 56.8% of Belgian broadband JV Wyre to French PE group Ardian for €711M; sources: the deal values Wyre at ~€4B including debt (Kieran Smith/Financial Times)</title>
-<link>https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5srsjfg5l2g</guid>
-<pubDate>Tue, 29 Dec 2026 13:41:02 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
