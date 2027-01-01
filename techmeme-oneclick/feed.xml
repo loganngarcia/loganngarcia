@@ -5,8 +5,34 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 31 Dec 2026 22:10:11 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 02:43:06 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>DNI Jay Clayton says the signatories of the White House&#x27;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)</title>
+<link>https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5z2pb4g6y2s</guid>
+<pubDate>Fri, 01 Jan 2027 01:36:14 +0000</pubDate>
+<description>OpenAI, Anthropic, and Meta are among tech companies that agreed to police themselves under a voluntary agreement with the Trump administration.</description>
+<content:encoded><![CDATA[<p><img src="https://img.semafor.com/981985f833e9d77b362cc051819cbabfd87c5abf-5268x3550.jpg?rect=0,392,5268,2766&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" alt="" /></p><p>OpenAI, Anthropic, and Meta are among tech companies that agreed to police themselves under a voluntary agreement with the Trump administration.</p>]]></content:encoded>
+<media:content url="https://img.semafor.com/981985f833e9d77b362cc051819cbabfd87c5abf-5268x3550.jpg?rect=0,392,5268,2766&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" medium="image" />
+<media:thumbnail url="https://img.semafor.com/981985f833e9d77b362cc051819cbabfd87c5abf-5268x3550.jpg?rect=0,392,5268,2766&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format" />
+</item>
+<item>
+<title>How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5yust2inw2o</guid>
+<pubDate>Thu, 31 Dec 2026 23:50:51 +0000</pubDate>
+<description>From www.bloomberg.com</description>
+<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)</title>
+<link>https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5ys2pk4qk2j</guid>
+<pubDate>Thu, 31 Dec 2026 23:01:35 +0000</pubDate>
+<description>From www.forbes.com</description>
+<content:encoded><![CDATA[<p>From www.forbes.com</p>]]></content:encoded>
+</item>
 <item>
 <title>Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)</title>
 <link>https://artificialanalysis.ai/articles/grok-5</link>
@@ -844,32 +870,6 @@
 <pubDate>Mon, 28 Dec 2026 14:50:47 +0000</pubDate>
 <description>From www.wsj.com</description>
 <content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls &quot;a serious alignment issue&quot; (Zvi Mowshowitz/Don&#x27;t Worry About the Vase)</title>
-<link>https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5qc6dgnbo2a</guid>
-<pubDate>Mon, 28 Dec 2026 13:55:59 +0000</pubDate>
-<description>I am a fan of both Opus 5.6 and Astra 6.3.</description>
-<content:encoded><![CDATA[<p><img src="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" alt="" /></p><p>I am a fan of both Opus 5.6 and Astra 6.3.</p>]]></content:encoded>
-<media:content url="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" medium="image" />
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!wL__!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png" />
-</item>
-<item>
-<title>Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)</title>
-<link>https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&amp;sharetype=gift&amp;token=eb633f90-86cf-4368-ad49-0d7955a5122a&amp;syn-25a6b1a6=1</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5qais6sw62s</guid>
-<pubDate>Mon, 28 Dec 2026 13:26:02 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Inside Ukraine&#x27;s $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times)</title>
-<link>https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&amp;sharetype=gift&amp;token=6d884d70-8928-402a-a411-3bf943647982</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5q6b5mm4h2r</guid>
-<pubDate>Mon, 28 Dec 2026 12:45:58 +0000</pubDate>
-<description>From www.ft.com</description>
-<content:encoded><![CDATA[<p>From www.ft.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
