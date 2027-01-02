@@ -5,8 +5,34 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 23:52:58 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:45:55 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times)</title>
+<link>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&amp;smid=url-share</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n63u5ehl5l2j</guid>
+<pubDate>Sat, 02 Jan 2027 04:16:51 +0000</pubDate>
+<description>From www.nytimes.com</description>
+<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
+</item>
+<item>
+<title>Tech analyst Dan Wang reflects on becoming &quot;illegible&quot; to AI, resisting the handover of power to AI, China&#x27;s tech boom amid a weak economy, US dynamism, more (Dan Wang)</title>
+<link>https://danwang.co/2026-letter/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n63s4ioqec2g</guid>
+<pubDate>Sat, 02 Jan 2027 03:40:34 +0000</pubDate>
+<description>Ambergris; angels; aleatory; Wallfacers; learning to love potatoes; fools; Pleasures and Days; intercession; I Ching; handover; basilisk; Yuja</description>
+<content:encoded><![CDATA[<p><img src="https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png" alt="" /></p><p>Ambergris; angels; aleatory; Wallfacers; learning to love potatoes; fools; Pleasures and Days; intercession; I Ching; handover; basilisk; Yuja</p>]]></content:encoded>
+<media:content url="https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png" medium="image" />
+<media:thumbnail url="https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png" />
+</item>
+<item>
+<title>How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)</title>
+<link>https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n63lfva44r2o</guid>
+<pubDate>Sat, 02 Jan 2027 01:40:33 +0000</pubDate>
+<description>From apnews.com</description>
+<content:encoded><![CDATA[<p>From apnews.com</p>]]></content:encoded>
+</item>
 <item>
 <title>China&#x27;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)</title>
 <link>https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact</link>
@@ -850,32 +876,6 @@
 <content:encoded><![CDATA[<p><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" alt="" /></p><p>The policy update took effect in September and doesn’t give gamers a clear way to opt out.</p>]]></content:encoded>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" medium="image" />
 <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200" />
-</item>
-<item>
-<title>Anthropic says Claude Desktop&#x27;s fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)</title>
-<link>https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5t2zjmiat2a</guid>
-<pubDate>Tue, 29 Dec 2026 16:26:00 +0000</pubDate>
-<description>Anthropic released an update for Claude Desktop that removes a device fingerprinting mechanism and says it will delete the data it collected.</description>
-<content:encoded><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-rolls-back-Claude-fingerprinting-pledges-to-delete-user-data.jpg" alt="" /></p><p>Anthropic released an update for Claude Desktop that removes a device fingerprinting mechanism and says it will delete the data it collected.</p>]]></content:encoded>
-<media:content url="https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-rolls-back-Claude-fingerprinting-pledges-to-delete-user-data.jpg" medium="image" />
-<media:thumbnail url="https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-rolls-back-Claude-fingerprinting-pledges-to-delete-user-data.jpg" />
-</item>
-<item>
-<title>Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5szv2w3cd2r</guid>
-<pubDate>Tue, 29 Dec 2026 16:05:37 +0000</pubDate>
-<description>From www.bloomberg.com</description>
-<content:encoded><![CDATA[<p>From www.bloomberg.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Anthropic&#x27;s Addy Osmani apologizes for Claude&#x27;s &quot;system fingerprinting&quot;, says its code was &quot;broader than it needed to be&quot;, and vows stronger pre-release reviews (Addy Osmani/@addyosmani)</title>
-<link>https://x.com/addyosmani/status/2137782466043654191</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5sz2z3x5y2r</guid>
-<pubDate>Tue, 29 Dec 2026 15:51:03 +0000</pubDate>
-<description>From x.com</description>
-<content:encoded><![CDATA[<p>From x.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
