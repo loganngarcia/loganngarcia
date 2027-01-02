@@ -5,8 +5,36 @@
 <link>https://www.techmeme.com/</link>
 <description>Techmeme stories with direct publisher links, rich descriptions, and article images.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 02 Jan 2027 14:19:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 19:31:51 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/combined-rss/feeds/techmeme.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Xbox's Asha Sharma says AI tools are lowering barriers to making games, gaming "continues to advance superintelligence," and hardware could get cheaper (Dean Takahashi/GamesBeat)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/833f53faac607e8924a6.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n656b4wynb2e</guid>
+<pubDate>Sat, 02 Jan 2027 16:50:34 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://gamesbeat.com/xbox-ceo-asha-sharma-praises-ai-game-tools-for-lowering-barriers-to-game-development/" rel="related" type="text/html" />
+<description>In a New Year's Day tweet, Xbox CEO Asha Sharma praised AI game tools for lowering the barrier to the creation of new games.</description>
+<content:encoded><![CDATA[<p><img src="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" alt="" /></p><p>In a New Year's Day tweet, Xbox CEO Asha Sharma praised AI game tools for lowering the barrier to the creation of new games.</p><p><a href="https://gamesbeat.com/xbox-ceo-asha-sharma-praises-ai-game-tools-for-lowering-barriers-to-game-development/">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" />
+<enclosure url="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" type="image/jpeg" length="0" />
+</item>
+<item>
+<title>Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&amp;A deals, and more (Erin Mulvaney/Wall Street Journal)</title>
+<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2adf951c379069a1d82b.html</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n64zs4qj4k2s</guid>
+<pubDate>Sat, 02 Jan 2027 15:30:36 +0000</pubDate>
+<source url="https://www.techmeme.com/">Techmeme</source>
+<category>Techmeme</category>
+<atom:link href="https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?st=tAWHQU" rel="related" type="text/html" />
+<description>From copyright disputes to new data centers, one lawyer described AI work as an “all-you-can-eat buffet,” even as some warning signs are still flashing.</description>
+<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-39632722%2Fsocial" alt="" /></p><p>From copyright disputes to new data centers, one lawyer described AI work as an “all-you-can-eat buffet,” even as some warning signs are still flashing.</p><p><a href="https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?st=tAWHQU">Open Original Article</a></p>]]></content:encoded>
+<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-39632722%2Fsocial" medium="image" type="image/jpeg" />
+<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-39632722%2Fsocial" />
+<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fimages.wsj.net%2Fim-39632722%2Fsocial" type="image/jpeg" length="0" />
+</item>
 <item>
 <title>A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)</title>
 <link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/2e54891968f1217a7937.html</link>
@@ -489,10 +517,7 @@
 <category>Techmeme</category>
 <atom:link href="https://x.com/thsottiaux/status/2138705110570336332" rel="related" type="text/html" />
 <description>On https://github.com/openai/codex/issues/71902 First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well. Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code…</description>
-<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/card_img/2138668186308341760/RkkwyXDB?format=jpg&amp;name=medium" alt="" /></p><p>On https://github.com/openai/codex/issues/71902 First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well. Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code…</p><p><a href="https://x.com/thsottiaux/status/2138705110570336332">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://pbs.twimg.com/card_img/2138668186308341760/RkkwyXDB?format=jpg&amp;name=medium" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://pbs.twimg.com/card_img/2138668186308341760/RkkwyXDB?format=jpg&amp;name=medium" />
-<enclosure url="https://pbs.twimg.com/card_img/2138668186308341760/RkkwyXDB?format=jpg&amp;name=medium" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p>On https://github.com/openai/codex/issues/71902 First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well. Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code…</p><p><a href="https://x.com/thsottiaux/status/2138705110570336332">Open Original Article</a></p>]]></content:encoded>
 </item>
 <item>
 <title>Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)</title>
@@ -806,34 +831,6 @@
 <media:content url="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" medium="image" type="image/jpeg" />
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" />
 <enclosure url="https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/fa226343ae4076b04fd8.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5w2uzuevj2g</guid>
-<pubDate>Wed, 30 Dec 2026 21:01:29 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts" rel="related" type="text/html" />
-<description>Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" alt="" /></p><p>Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.</p><p><a href="https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fassets.bwbx.io%2Fimages%2Fusers%2FiqjWHBFdfxIU%2FiHDof59STwGQ%2Fv0%2F1200x800.jpg" type="image/jpeg" length="0" />
-</item>
-<item>
-<title>Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)</title>
-<link>https://cdn.jsdelivr.net/gh/loganngarcia/loganngarcia@main/combined-rss/reader/3ea13b90232cc0e2af45.html</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5vug47sp22v</guid>
-<pubDate>Wed, 30 Dec 2026 19:05:46 +0000</pubDate>
-<source url="https://www.techmeme.com/">Techmeme</source>
-<category>Techmeme</category>
-<atom:link href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/" rel="related" type="text/html" />
-<description>Anthropic detected and foiled attempts to break into its systems ‌similar to those disclosed by Google on Tuesday, a person familiar with the matter said on Wednesday, suggesting that the effort to st...</description>
-<content:encoded><![CDATA[<p><img src="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQSKWEUGTZ5MTJCVV4GYK7DGZPA.jpg%3Fauth%3D4c67e493540627a65c34017fa66c45801db8d8efbb327903620febd37fc857e8%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" alt="" /></p><p>Anthropic detected and foiled attempts to break into its systems ‌similar to those disclosed by Google on Tuesday, a person familiar with the matter said on Wednesday, suggesting that the effort to st...</p><p><a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">Open Original Article</a></p>]]></content:encoded>
-<media:content url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQSKWEUGTZ5MTJCVV4GYK7DGZPA.jpg%3Fauth%3D4c67e493540627a65c34017fa66c45801db8d8efbb327903620febd37fc857e8%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" medium="image" type="image/jpeg" />
-<media:thumbnail url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQSKWEUGTZ5MTJCVV4GYK7DGZPA.jpg%3Fauth%3D4c67e493540627a65c34017fa66c45801db8d8efbb327903620febd37fc857e8%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" />
-<enclosure url="https://cardyb.bsky.app/v1/image?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FQSKWEUGTZ5MTJCVV4GYK7DGZPA.jpg%3Fauth%3D4c67e493540627a65c34017fa66c45801db8d8efbb327903620febd37fc857e8%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue" type="image/jpeg" length="0" />
 </item>
 </channel>
 </rss>
