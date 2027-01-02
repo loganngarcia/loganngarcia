@@ -5,8 +5,26 @@
 <link>https://www.techmeme.com/river</link>
 <description>Techmeme headlines that open the original publisher directly, with article previews.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 02 Jan 2027 11:47:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 17:35:00 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/loganngarcia/loganngarcia/main/techmeme-oneclick/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Xbox&#x27;s Asha Sharma says AI tools are lowering barriers to making games, gaming &quot;continues to advance superintelligence,&quot; and hardware could get cheaper (Dean Takahashi/GamesBeat)</title>
+<link>https://gamesbeat.com/xbox-ceo-asha-sharma-praises-ai-game-tools-for-lowering-barriers-to-game-development/</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n656b4wynb2e</guid>
+<pubDate>Sat, 02 Jan 2027 16:50:34 +0000</pubDate>
+<description>In a New Year&#x27;s Day tweet, Xbox CEO Asha Sharma praised AI game tools for lowering the barrier to the creation of new games.</description>
+<content:encoded><![CDATA[<p><img src="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" alt="" /></p><p>In a New Year&#x27;s Day tweet, Xbox CEO Asha Sharma praised AI game tools for lowering the barrier to the creation of new games.</p>]]></content:encoded>
+<media:content url="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" medium="image" />
+<media:thumbnail url="https://gamesbeat.com/wp-content/uploads/2026/02/xbox-ceo.jpg" />
+</item>
+<item>
+<title>Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&amp;A deals, and more (Erin Mulvaney/Wall Street Journal)</title>
+<link>https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?st=tAWHQU</link>
+<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n64zs4qj4k2s</guid>
+<pubDate>Sat, 02 Jan 2027 15:30:36 +0000</pubDate>
+<description>From www.wsj.com</description>
+<content:encoded><![CDATA[<p>From www.wsj.com</p>]]></content:encoded>
+</item>
 <item>
 <title>A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean&#x27;s Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)</title>
 <link>https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/</link>
@@ -66,10 +84,8 @@
 <link>https://danwang.co/2026-letter/</link>
 <guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n63s4ioqec2g</guid>
 <pubDate>Sat, 02 Jan 2027 03:40:34 +0000</pubDate>
-<description>Ambergris; angels; aleatory; Wallfacers; learning to love potatoes; fools; Pleasures and Days; intercession; I Ching; handover; basilisk; Yuja</description>
-<content:encoded><![CDATA[<p><img src="https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png" alt="" /></p><p>Ambergris; angels; aleatory; Wallfacers; learning to love potatoes; fools; Pleasures and Days; intercession; I Ching; handover; basilisk; Yuja</p>]]></content:encoded>
-<media:content url="https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png" medium="image" />
-<media:thumbnail url="https://danwang.co/wp-content/uploads/2027/01/kent-moby-dick-700x999.png" />
+<description>From danwang.co</description>
+<content:encoded><![CDATA[<p>From danwang.co</p>]]></content:encoded>
 </item>
 <item>
 <title>How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)</title>
@@ -862,22 +878,6 @@
 <content:encoded><![CDATA[<p><img src="https://glibchit.com/og.png?v=943a258a23" alt="" /></p><p>For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root while testing how it reported an invalid option in UTF-7. We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it on December 8, 2026 (CVE-2026-136270).</p>]]></content:encoded>
 <media:content url="https://glibchit.com/og.png?v=943a258a23" medium="image" />
 <media:thumbnail url="https://glibchit.com/og.png?v=943a258a23" />
-</item>
-<item>
-<title>At an event this summer, Alexandr Wang said AI will create &quot;incredible abundance&quot;, build better businesses than humans, show &quot;capitalism is a false aim&quot;, more (Cade Metz/New York Times)</title>
-<link>https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tl7jxr7t2l</guid>
-<pubDate>Tue, 29 Dec 2026 21:15:42 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
-</item>
-<item>
-<title>Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia&#x27;s biggest customer in SEA, aided by Jensen Huang (New York Times)</title>
-<link>https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&amp;smid=url-share</link>
-<guid isPermaLink="false">at://did:plc:pv7fudnt4dspurzdnyq73pfe/app.bsky.feed.post/3n5tjspvpw423</guid>
-<pubDate>Tue, 29 Dec 2026 20:50:38 +0000</pubDate>
-<description>From www.nytimes.com</description>
-<content:encoded><![CDATA[<p>From www.nytimes.com</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
